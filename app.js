@@ -164,6 +164,33 @@ async function enhanceDocsSearch(form) {
   form.hidden = false;
 }
 
+// The introduction film (docs/decisions/0027-serve-the-introduction-film-from-the-site.md).
+// Without scripts its play link opens the film itself. Here the link becomes a
+// button that plays the film in place, with the browser's own controls.
+function enhanceFilm(frame) {
+  const video = frame.querySelector('video');
+  const link = frame.querySelector('a[data-film-play]');
+  if (!video || !link || !video.canPlayType('video/mp4')) return;
+  const play = document.createElement('button');
+  play.type = 'button';
+  play.className = link.className;
+  play.append(...link.childNodes);
+  link.replaceWith(play);
+  play.addEventListener(
+    'click',
+    () => {
+      video.controls = true;
+      play.remove();
+      video.focus();
+      video.play()?.catch(() => {});
+    },
+    { once: true },
+  );
+}
+
+const film = document.querySelector('[data-film]');
+if (film) enhanceFilm(film);
+
 const docsSearch = document.querySelector('[data-docs-search]');
 if (docsSearch) void enhanceDocsSearch(docsSearch);
 
