@@ -1,8 +1,6 @@
 // Public listing model: field validation, categories, statuses and search.
 export const categories = Object.freeze({ market: 'Зах зээлийн мэдээлэл', research: 'Компанийн судалгаа' });
 export const statuses = Object.freeze({ live: 'Нээлтээ хийсэн', concept: 'Тун удахгүй' });
-// Illustrations a listing may reference explicitly.
-export const illustrations = Object.freeze(['ownership-chain']);
 // Interface languages a listing may state.
 export const languages = Object.freeze({ mn: 'Монгол', en: 'Англи' });
 // Verified technical relation of a listing to T21; only for available products.
@@ -30,10 +28,8 @@ export function publicEntry(source) {
     if (source.status !== 'live') throw new Error('relation: only for available products');
     entry.t21Relation = source.t21Relation;
   }
-  if (source.illustration !== undefined) {
-    if (!illustrations.includes(source.illustration)) throw new Error('illustration: unknown');
-    entry.illustration = source.illustration;
-  }
+  // Project profiles carry no explanatory illustrations (docs/decisions/0030).
+  if (source.illustration !== undefined) throw new Error('illustration: not supported');
   if (source.languages !== undefined) {
     if (!Array.isArray(source.languages) || !source.languages.length || source.languages.some(code => !Object.hasOwn(languages, code))) throw new Error('languages: invalid');
     entry.languages = Object.freeze([...source.languages]);
