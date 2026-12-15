@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://t21.one/</loc></url>
-  <url><loc>https://t21.one/products/</loc></url>
+  <url><loc>https://t21.one/ecosystem/</loc></url>
   <url><loc>https://t21.one/about/</loc></url>
   <url><loc>https://t21.one/data/</loc></url>
   <url><loc>https://t21.one/data/reference/</loc></url>
@@ -36,9 +36,7 @@
   <url><loc>https://t21.one/data/official-statistics/</loc></url>
   <url><loc>https://t21.one/data/research-catalog/</loc></url>
   <url><loc>https://t21.one/categories/market/</loc></url>
-  <url><loc>https://t21.one/categories/research/</loc></url>
-  <url><loc>https://t21.one/products/mmi/</loc></url>
-  <url><loc>https://t21.one/products/capital-atlas/</loc></url>
+  <url><loc>https://t21.one/ecosystem/projects/mmi/</loc></url>
   <url><loc>https://t21.one/developers/</loc></url>
   <url><loc>https://t21.one/contact/</loc></url>
   <url><loc>https://t21.one/en/</loc></url>
