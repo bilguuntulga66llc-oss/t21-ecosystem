@@ -18,12 +18,23 @@ The site is published in Mongolian at https://t21.one/ and in English at https:/
 - [Dataset catalog](https://t21.one/docs/datasets.json): DCAT JSON-LD description of every dataset, with its API routes and access scopes.
 
 ## Access
-- [Public statistics](https://api.t21.one/v1/macro/statistics) and [live metadata](https://api.t21.one/v1/system/datasets) are available without credentials. Cite the original source and capture time. Public metadata does not confer redistribution rights.
 
-- Every account signed in to the Developer Platform with GitHub holds the open tier (`open:read`): securities and identifiers, company profiles, market capitalisation, announcements and corporate events in full; daily prices, candles, trades, indices, dividends and the dividend register for the last 90 days; each issuer's latest financial statement; the current ownership and governance. Details: https://t21.one/en/developers/
-- The full tier adds the complete history and the calculations. T21 grants its scopes on request in the Developer Platform.
-- The National Statistics Office's tables are served with no credential: `GET https://api.t21.one/v1/macro/statistics`.
+- [Public statistics](https://api.t21.one/v1/macro/statistics) and [live metadata](https://api.t21.one/v1/system/datasets) are available without credentials. Cite the original source and capture time. Public metadata does not confer redistribution rights.
+- Every account signed in to the Developer Platform with GitHub holds the open tier (`open:read`): securities and identifiers, company profiles, market capitalization, announcements and corporate events in full; daily prices, candles, trades, indices, dividends and the dividend register for the last 90 days; each issuer’s latest financial statement; the current ownership and governance. Details: https://t21.one/en/developers/
+- The full tier adds the complete stored history (executive management is read from the source on each request and not kept as history) and the calculations. T21 grants its scopes on request in the Developer Platform.
+- The National Statistics Office’s tables are served with no credential: `GET https://api.t21.one/v1/macro/statistics`.
 - The T21 API accepts an access token as a bearer token. The authenticated MCP endpoints accept the same token. Each protected tool requires the data scope bound to that tool, for example `market:read`.
+
+## Concepts and reference
+
+- [Documentation (English)](https://t21.one/en/docs/): Concepts and changelog.
+- [Point-in-time](https://t21.one/en/docs/concepts/point-in-time/): Trading day, publication date and observation time.
+- [Provenance](https://t21.one/en/docs/concepts/provenance/): Source, file hash and reading version.
+- [Data quality](https://t21.one/en/docs/concepts/data-quality/): Price row states and missing and zero values.
+- [Data integrity](https://t21.one/en/docs/concepts/data-integrity/): Storage checks, append-only history and reconciliation.
+- [Data contracts](https://t21.one/en/docs/concepts/data-contracts/): Response envelope, schema versions and compatibility policy.
+- [Access (Mongolian)](https://t21.one/docs/access/): Authentication, scopes, rate limits and error codes.
+- [Data catalog (Mongolian)](https://t21.one/docs/data-catalog/): Endpoint, scope and status for each data group.
 
 ## Terms
 
