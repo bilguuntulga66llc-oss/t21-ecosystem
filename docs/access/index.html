@@ -21,14 +21,14 @@
 <tr><td data-label="Scope"><code>open:read</code></td><td data-label="Хамрах өгөгдөл">Доорх хүснэгтэд заасан хүрээ (нээлттэй түвшин)</td></tr>
 </tbody></table>
 <p>Хамгаалагдсан endpoint бүр нэг scope шаардана. Тухайн scope байхгүй ч <code>open:read</code>-тэй token-д endpoint нээлттэй түвшний дүрмээр хариулна.</p>
-<h2>Хоёр түвшин</h2>
-<p><code>open:read</code> scope-оор авах өгөгдлийг доорх хүснэгтэд харуулав. Бусад scope нь тухайн өгөгдлийн түүхийг бүрэн унших эрх олгоно.</p>
-<table class="doc-table" tabindex="0"><thead><tr><th>Өгөгдөл</th><th><code>open:read</code></th></tr></thead><tbody>
-<tr><td data-label="Өгөгдөл">Үнэт цаас, таних код, компанийн танилцуулга, зах зээлийн үнэлгээ, мэдэгдэл, компанийн үйл явдал</td><td data-label="&lt;code&gt;open:read&lt;/code&gt;">Бүгд</td></tr>
-<tr><td data-label="Өгөгдөл">Өдрийн ханш, candle, арилжаа, индекс, ногдол ашиг, ногдол ашгийн бүртгэл</td><td data-label="&lt;code&gt;open:read&lt;/code&gt;">Сүүлийн 90 хоног</td></tr>
-<tr><td data-label="Өгөгдөл">Санхүүгийн тайлан</td><td data-label="&lt;code&gt;open:read&lt;/code&gt;">Компани бүрийн хамгийн сүүлийн тайлан</td></tr>
-<tr><td data-label="Өгөгдөл">Хувь эзэмшил, засаглал</td><td data-label="&lt;code&gt;open:read&lt;/code&gt;">Одоогийн төлөв</td></tr>
-<tr><td data-label="Өгөгдөл">Тооцоолол, эрсдэлийн хэмжүүр, үнэлгээний түүх, тулгалт, судалгааны өгөгдөл</td><td data-label="&lt;code&gt;open:read&lt;/code&gt;">Хамаарахгүй</td></tr>
+<h2>Хандалтын түвшин</h2>
+<p><code>open:read</code> scope-оор авах өгөгдлийг доорх хүснэгтэд харуулав. Бусад scope нь тухайн өгөгдөлд бүрэн түвшний эрх олгоно.</p>
+<table class="doc-table" tabindex="0"><thead><tr><th>Өгөгдөл</th><th><code>open:read</code></th><th>Бүрэн түвшин</th></tr></thead><tbody>
+<tr><td data-label="Өгөгдөл">Үнэт цаас, таних код, компанийн танилцуулга, зах зээлийн үнэлгээ, мэдэгдэл, компанийн үйл явдал</td><td data-label="open:read">Бүгд</td><td data-label="Бүрэн түвшин">Бүгд</td></tr>
+<tr><td data-label="Өгөгдөл">Өдрийн ханш, candle, арилжаа, индекс, ногдол ашиг, ногдол ашгийн бүртгэл</td><td data-label="open:read">Сүүлийн 90 хоног</td><td data-label="Бүрэн түвшин">Хадгалсан түүх</td></tr>
+<tr><td data-label="Өгөгдөл">Санхүүгийн тайлан</td><td data-label="open:read">Компани бүрийн хамгийн сүүлийн тайлан</td><td data-label="Бүрэн түвшин">Хадгалсан түүх</td></tr>
+<tr><td data-label="Өгөгдөл">Хувь эзэмшил, засаглал</td><td data-label="open:read">Одоогийн төлөв</td><td data-label="Бүрэн түвшин">Хадгалсан түүх (гүйцэтгэх удирдлагыг түүх болгон хадгалахгүй)</td></tr>
+<tr><td data-label="Өгөгдөл">Тооцоолол, эрсдэлийн хэмжүүр, үнэлгээний түүх, тулгалт, судалгааны өгөгдөл</td><td data-label="open:read">Хамаарахгүй</td><td data-label="Бүрэн түвшин">Хамаарна</td></tr>
 </tbody></table>
 <p>T21-д хадгалсан арилжааны хамгийн сүүлийн өдрийг оролцуулан өмнөх 90 хоногийг тооцно.</p>
 <p>Platform-ийн token-оор авсан хариу бүр <code>access</code> талбартай. Бүрэн түвшинд <code>{"tier": "full"}</code>, нээлттэй түвшинд <code>rule</code> нь хэрэглэсэн дүрмийг заана. 90 хоногийн дүрэмд <code>from</code>, <code>to</code> нь хугацааны хоёр захыг, <code>outside_window</code> нь хугацаанаас гадуурх тул оруулаагүй мөрийн тоог заана. Мөрийг бүтнээр нь өгнө, эсвэл оруулахгүй. Утгыг өөрчлөхгүй.</p>

@@ -73,3 +73,4 @@
 :is(.developer-layout,.docs-nav) a[href^="https:"]>span[aria-hidden="true"]::before{width:9px;height:9px;border-top:1.5px solid;border-right:1.5px solid}
 :is(.developer-layout,.docs-nav) a[href^="https:"]>span[aria-hidden="true"]::after{width:15px;border-top:1.5px solid;transform:rotate(-45deg);transform-origin:top right}
 @media(min-width:701px) and (max-width:900px){.developer-layout{grid-template-columns:minmax(0,1fr)}}
+.not-found-alt{margin-top:24px;color:var(--muted);font-size:.92rem}
