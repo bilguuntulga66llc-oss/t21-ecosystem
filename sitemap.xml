@@ -1,101 +1,111 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://t21.one/</loc></url>
-  <url><loc>https://t21.one/ecosystem/</loc></url>
-  <url><loc>https://t21.one/about/</loc></url>
-  <url><loc>https://t21.one/data/</loc></url>
-  <url><loc>https://t21.one/data/reference/</loc></url>
-  <url><loc>https://t21.one/data/market/</loc></url>
-  <url><loc>https://t21.one/data/financial-statements/</loc></url>
-  <url><loc>https://t21.one/data/ownership-governance/</loc></url>
-  <url><loc>https://t21.one/data/corporate-actions/</loc></url>
-  <url><loc>https://t21.one/data/macro/</loc></url>
-  <url><loc>https://t21.one/data/calculations/</loc></url>
-  <url><loc>https://t21.one/data/risk/</loc></url>
-  <url><loc>https://t21.one/data/research/</loc></url>
-  <url><loc>https://t21.one/data/companies/</loc></url>
-  <url><loc>https://t21.one/data/securities/</loc></url>
-  <url><loc>https://t21.one/data/company-profiles/</loc></url>
-  <url><loc>https://t21.one/data/prices/</loc></url>
-  <url><loc>https://t21.one/data/intraday-prices/</loc></url>
-  <url><loc>https://t21.one/data/indices/</loc></url>
-  <url><loc>https://t21.one/data/market-capitalisation/</loc></url>
-  <url><loc>https://t21.one/data/trades/</loc></url>
-  <url><loc>https://t21.one/data/statements/</loc></url>
-  <url><loc>https://t21.one/data/major-shareholders/</loc></url>
-  <url><loc>https://t21.one/data/board-officials/</loc></url>
-  <url><loc>https://t21.one/data/announcements/</loc></url>
-  <url><loc>https://t21.one/data/dividends/</loc></url>
-  <url><loc>https://t21.one/data/issuer-publications/</loc></url>
-  <url><loc>https://t21.one/data/financial-ratios/</loc></url>
-  <url><loc>https://t21.one/data/valuation-history/</loc></url>
-  <url><loc>https://t21.one/data/ownership-concentration/</loc></url>
-  <url><loc>https://t21.one/data/risk-measures/</loc></url>
-  <url><loc>https://t21.one/data/total-return/</loc></url>
-  <url><loc>https://t21.one/data/statement-reconciliation/</loc></url>
-  <url><loc>https://t21.one/data/official-statistics/</loc></url>
-  <url><loc>https://t21.one/data/research-catalog/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://t21.one/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/"/></url>
+  <url><loc>https://t21.one/ecosystem/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/ecosystem/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/ecosystem/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/ecosystem/"/></url>
+  <url><loc>https://t21.one/about/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/about/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/about/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/about/"/></url>
+  <url><loc>https://t21.one/data/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/"/></url>
+  <url><loc>https://t21.one/data/reference/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/reference/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/reference/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/reference/"/></url>
+  <url><loc>https://t21.one/data/market/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/market/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/market/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/market/"/></url>
+  <url><loc>https://t21.one/data/financial-statements/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/financial-statements/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/financial-statements/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/financial-statements/"/></url>
+  <url><loc>https://t21.one/data/ownership-governance/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/ownership-governance/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/ownership-governance/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/ownership-governance/"/></url>
+  <url><loc>https://t21.one/data/corporate-actions/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/corporate-actions/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/corporate-actions/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/corporate-actions/"/></url>
+  <url><loc>https://t21.one/data/macro/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/macro/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/macro/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/macro/"/></url>
+  <url><loc>https://t21.one/data/calculations/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/calculations/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/calculations/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/calculations/"/></url>
+  <url><loc>https://t21.one/data/risk/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/risk/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/risk/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/risk/"/></url>
+  <url><loc>https://t21.one/data/research/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/research/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/research/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/research/"/></url>
+  <url><loc>https://t21.one/data/companies/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/companies/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/companies/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/companies/"/></url>
+  <url><loc>https://t21.one/data/securities/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/securities/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/securities/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/securities/"/></url>
+  <url><loc>https://t21.one/data/company-profiles/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/company-profiles/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/company-profiles/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/company-profiles/"/></url>
+  <url><loc>https://t21.one/data/prices/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/prices/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/prices/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/prices/"/></url>
+  <url><loc>https://t21.one/data/intraday-prices/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/intraday-prices/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/intraday-prices/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/intraday-prices/"/></url>
+  <url><loc>https://t21.one/data/indices/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/indices/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/indices/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/indices/"/></url>
+  <url><loc>https://t21.one/data/market-capitalisation/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/market-capitalisation/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/market-capitalisation/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/market-capitalisation/"/></url>
+  <url><loc>https://t21.one/data/trades/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/trades/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/trades/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/trades/"/></url>
+  <url><loc>https://t21.one/data/statements/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/statements/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/statements/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/statements/"/></url>
+  <url><loc>https://t21.one/data/major-shareholders/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/major-shareholders/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/major-shareholders/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/major-shareholders/"/></url>
+  <url><loc>https://t21.one/data/board-officials/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/board-officials/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/board-officials/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/board-officials/"/></url>
+  <url><loc>https://t21.one/data/announcements/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/announcements/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/announcements/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/announcements/"/></url>
+  <url><loc>https://t21.one/data/dividends/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/dividends/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/dividends/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/dividends/"/></url>
+  <url><loc>https://t21.one/data/issuer-publications/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/issuer-publications/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/issuer-publications/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/issuer-publications/"/></url>
+  <url><loc>https://t21.one/data/financial-ratios/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/financial-ratios/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/financial-ratios/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/financial-ratios/"/></url>
+  <url><loc>https://t21.one/data/valuation-history/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/valuation-history/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/valuation-history/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/valuation-history/"/></url>
+  <url><loc>https://t21.one/data/ownership-concentration/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/ownership-concentration/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/ownership-concentration/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/ownership-concentration/"/></url>
+  <url><loc>https://t21.one/data/risk-measures/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/risk-measures/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/risk-measures/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/risk-measures/"/></url>
+  <url><loc>https://t21.one/data/total-return/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/total-return/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/total-return/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/total-return/"/></url>
+  <url><loc>https://t21.one/data/statement-reconciliation/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/statement-reconciliation/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/statement-reconciliation/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/statement-reconciliation/"/></url>
+  <url><loc>https://t21.one/data/official-statistics/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/official-statistics/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/official-statistics/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/official-statistics/"/></url>
+  <url><loc>https://t21.one/data/research-catalog/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/research-catalog/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/research-catalog/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/research-catalog/"/></url>
   <url><loc>https://t21.one/categories/market/</loc></url>
   <url><loc>https://t21.one/ecosystem/projects/mmi/</loc></url>
-  <url><loc>https://t21.one/developers/</loc></url>
-  <url><loc>https://t21.one/contact/</loc></url>
-  <url><loc>https://t21.one/en/</loc></url>
-  <url><loc>https://t21.one/en/about/</loc></url>
-  <url><loc>https://t21.one/en/data/</loc></url>
-  <url><loc>https://t21.one/en/data/reference/</loc></url>
-  <url><loc>https://t21.one/en/data/market/</loc></url>
-  <url><loc>https://t21.one/en/data/financial-statements/</loc></url>
-  <url><loc>https://t21.one/en/data/ownership-governance/</loc></url>
-  <url><loc>https://t21.one/en/data/corporate-actions/</loc></url>
-  <url><loc>https://t21.one/en/data/macro/</loc></url>
-  <url><loc>https://t21.one/en/data/calculations/</loc></url>
-  <url><loc>https://t21.one/en/data/risk/</loc></url>
-  <url><loc>https://t21.one/en/data/research/</loc></url>
-  <url><loc>https://t21.one/en/data/companies/</loc></url>
-  <url><loc>https://t21.one/en/data/securities/</loc></url>
-  <url><loc>https://t21.one/en/data/company-profiles/</loc></url>
-  <url><loc>https://t21.one/en/data/prices/</loc></url>
-  <url><loc>https://t21.one/en/data/intraday-prices/</loc></url>
-  <url><loc>https://t21.one/en/data/indices/</loc></url>
-  <url><loc>https://t21.one/en/data/market-capitalisation/</loc></url>
-  <url><loc>https://t21.one/en/data/trades/</loc></url>
-  <url><loc>https://t21.one/en/data/statements/</loc></url>
-  <url><loc>https://t21.one/en/data/major-shareholders/</loc></url>
-  <url><loc>https://t21.one/en/data/board-officials/</loc></url>
-  <url><loc>https://t21.one/en/data/announcements/</loc></url>
-  <url><loc>https://t21.one/en/data/dividends/</loc></url>
-  <url><loc>https://t21.one/en/data/issuer-publications/</loc></url>
-  <url><loc>https://t21.one/en/data/financial-ratios/</loc></url>
-  <url><loc>https://t21.one/en/data/valuation-history/</loc></url>
-  <url><loc>https://t21.one/en/data/ownership-concentration/</loc></url>
-  <url><loc>https://t21.one/en/data/risk-measures/</loc></url>
-  <url><loc>https://t21.one/en/data/total-return/</loc></url>
-  <url><loc>https://t21.one/en/data/statement-reconciliation/</loc></url>
-  <url><loc>https://t21.one/en/data/official-statistics/</loc></url>
-  <url><loc>https://t21.one/en/data/research-catalog/</loc></url>
-  <url><loc>https://t21.one/en/developers/</loc></url>
-  <url><loc>https://t21.one/en/contact/</loc></url>
-  <url><loc>https://t21.one/en/docs/</loc></url>
-  <url><loc>https://t21.one/en/docs/access/</loc></url>
-  <url><loc>https://t21.one/en/docs/changelog/</loc></url>
-  <url><loc>https://t21.one/en/docs/concepts/architecture/</loc></url>
-  <url><loc>https://t21.one/en/docs/concepts/point-in-time/</loc></url>
-  <url><loc>https://t21.one/en/docs/concepts/provenance/</loc></url>
-  <url><loc>https://t21.one/en/docs/concepts/data-quality/</loc></url>
-  <url><loc>https://t21.one/en/docs/concepts/data-integrity/</loc></url>
-  <url><loc>https://t21.one/en/docs/concepts/data-contracts/</loc></url>
-  <url><loc>https://t21.one/docs/</loc></url>
+  <url><loc>https://t21.one/developers/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/developers/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/developers/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/developers/"/></url>
+  <url><loc>https://t21.one/contact/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/contact/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/contact/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/contact/"/></url>
+  <url><loc>https://t21.one/en/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/"/></url>
+  <url><loc>https://t21.one/en/about/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/about/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/about/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/about/"/></url>
+  <url><loc>https://t21.one/en/data/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/"/></url>
+  <url><loc>https://t21.one/en/data/reference/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/reference/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/reference/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/reference/"/></url>
+  <url><loc>https://t21.one/en/data/market/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/market/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/market/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/market/"/></url>
+  <url><loc>https://t21.one/en/data/financial-statements/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/financial-statements/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/financial-statements/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/financial-statements/"/></url>
+  <url><loc>https://t21.one/en/data/ownership-governance/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/ownership-governance/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/ownership-governance/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/ownership-governance/"/></url>
+  <url><loc>https://t21.one/en/data/corporate-actions/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/corporate-actions/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/corporate-actions/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/corporate-actions/"/></url>
+  <url><loc>https://t21.one/en/data/macro/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/macro/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/macro/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/macro/"/></url>
+  <url><loc>https://t21.one/en/data/calculations/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/calculations/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/calculations/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/calculations/"/></url>
+  <url><loc>https://t21.one/en/data/risk/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/risk/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/risk/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/risk/"/></url>
+  <url><loc>https://t21.one/en/data/research/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/research/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/research/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/research/"/></url>
+  <url><loc>https://t21.one/en/data/companies/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/companies/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/companies/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/companies/"/></url>
+  <url><loc>https://t21.one/en/data/securities/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/securities/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/securities/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/securities/"/></url>
+  <url><loc>https://t21.one/en/data/company-profiles/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/company-profiles/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/company-profiles/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/company-profiles/"/></url>
+  <url><loc>https://t21.one/en/data/prices/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/prices/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/prices/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/prices/"/></url>
+  <url><loc>https://t21.one/en/data/intraday-prices/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/intraday-prices/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/intraday-prices/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/intraday-prices/"/></url>
+  <url><loc>https://t21.one/en/data/indices/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/indices/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/indices/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/indices/"/></url>
+  <url><loc>https://t21.one/en/data/market-capitalisation/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/market-capitalisation/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/market-capitalisation/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/market-capitalisation/"/></url>
+  <url><loc>https://t21.one/en/data/trades/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/trades/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/trades/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/trades/"/></url>
+  <url><loc>https://t21.one/en/data/statements/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/statements/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/statements/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/statements/"/></url>
+  <url><loc>https://t21.one/en/data/major-shareholders/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/major-shareholders/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/major-shareholders/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/major-shareholders/"/></url>
+  <url><loc>https://t21.one/en/data/board-officials/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/board-officials/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/board-officials/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/board-officials/"/></url>
+  <url><loc>https://t21.one/en/data/announcements/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/announcements/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/announcements/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/announcements/"/></url>
+  <url><loc>https://t21.one/en/data/dividends/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/dividends/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/dividends/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/dividends/"/></url>
+  <url><loc>https://t21.one/en/data/issuer-publications/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/issuer-publications/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/issuer-publications/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/issuer-publications/"/></url>
+  <url><loc>https://t21.one/en/data/financial-ratios/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/financial-ratios/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/financial-ratios/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/financial-ratios/"/></url>
+  <url><loc>https://t21.one/en/data/valuation-history/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/valuation-history/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/valuation-history/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/valuation-history/"/></url>
+  <url><loc>https://t21.one/en/data/ownership-concentration/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/ownership-concentration/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/ownership-concentration/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/ownership-concentration/"/></url>
+  <url><loc>https://t21.one/en/data/risk-measures/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/risk-measures/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/risk-measures/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/risk-measures/"/></url>
+  <url><loc>https://t21.one/en/data/total-return/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/total-return/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/total-return/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/total-return/"/></url>
+  <url><loc>https://t21.one/en/data/statement-reconciliation/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/statement-reconciliation/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/statement-reconciliation/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/statement-reconciliation/"/></url>
+  <url><loc>https://t21.one/en/data/official-statistics/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/official-statistics/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/official-statistics/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/official-statistics/"/></url>
+  <url><loc>https://t21.one/en/data/research-catalog/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/data/research-catalog/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/data/research-catalog/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/data/research-catalog/"/></url>
+  <url><loc>https://t21.one/en/developers/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/developers/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/developers/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/developers/"/></url>
+  <url><loc>https://t21.one/en/contact/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/contact/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/contact/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/contact/"/></url>
+  <url><loc>https://t21.one/en/docs/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/docs/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/docs/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/docs/"/></url>
+  <url><loc>https://t21.one/en/docs/access/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/docs/access/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/docs/access/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/docs/access/"/></url>
+  <url><loc>https://t21.one/en/docs/changelog/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/docs/changelog/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/docs/changelog/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/docs/changelog/"/></url>
+  <url><loc>https://t21.one/en/docs/concepts/architecture/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/docs/concepts/architecture/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/docs/concepts/architecture/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/docs/concepts/architecture/"/></url>
+  <url><loc>https://t21.one/en/docs/concepts/point-in-time/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/docs/concepts/point-in-time/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/docs/concepts/point-in-time/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/docs/concepts/point-in-time/"/></url>
+  <url><loc>https://t21.one/en/docs/concepts/provenance/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/docs/concepts/provenance/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/docs/concepts/provenance/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/docs/concepts/provenance/"/></url>
+  <url><loc>https://t21.one/en/docs/concepts/data-quality/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/docs/concepts/data-quality/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/docs/concepts/data-quality/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/docs/concepts/data-quality/"/></url>
+  <url><loc>https://t21.one/en/docs/concepts/data-integrity/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/docs/concepts/data-integrity/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/docs/concepts/data-integrity/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/docs/concepts/data-integrity/"/></url>
+  <url><loc>https://t21.one/en/docs/concepts/data-contracts/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/docs/concepts/data-contracts/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/docs/concepts/data-contracts/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/docs/concepts/data-contracts/"/></url>
+  <url><loc>https://t21.one/en/ecosystem/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/ecosystem/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/ecosystem/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/ecosystem/"/></url>
+  <url><loc>https://t21.one/pricing/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/pricing/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/pricing/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/pricing/"/></url>
+  <url><loc>https://t21.one/en/pricing/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/pricing/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/pricing/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/pricing/"/></url>
+  <url><loc>https://t21.one/terms/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/terms/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/terms/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/terms/"/></url>
+  <url><loc>https://t21.one/en/terms/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/terms/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/terms/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/terms/"/></url>
+  <url><loc>https://t21.one/privacy/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/privacy/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/privacy/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/privacy/"/></url>
+  <url><loc>https://t21.one/en/privacy/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/privacy/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/privacy/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/privacy/"/></url>
+  <url><loc>https://t21.one/status/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/status/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/status/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/status/"/></url>
+  <url><loc>https://t21.one/en/status/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/status/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/status/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/status/"/></url>
+  <url><loc>https://t21.one/docs/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/docs/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/docs/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/docs/"/></url>
   <url><loc>https://t21.one/docs/get-started/</loc></url>
   <url><loc>https://t21.one/docs/guides/price-history/</loc></url>
   <url><loc>https://t21.one/docs/guides/financial-statements/</loc></url>
   <url><loc>https://t21.one/docs/guides/ownership/</loc></url>
-  <url><loc>https://t21.one/docs/concepts/architecture/</loc></url>
-  <url><loc>https://t21.one/docs/concepts/point-in-time/</loc></url>
-  <url><loc>https://t21.one/docs/concepts/provenance/</loc></url>
-  <url><loc>https://t21.one/docs/concepts/data-quality/</loc></url>
-  <url><loc>https://t21.one/docs/concepts/data-integrity/</loc></url>
-  <url><loc>https://t21.one/docs/concepts/data-contracts/</loc></url>
-  <url><loc>https://t21.one/docs/access/</loc></url>
+  <url><loc>https://t21.one/docs/guides/official-statistics/</loc></url>
+  <url><loc>https://t21.one/docs/concepts/architecture/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/docs/concepts/architecture/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/docs/concepts/architecture/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/docs/concepts/architecture/"/></url>
+  <url><loc>https://t21.one/docs/concepts/point-in-time/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/docs/concepts/point-in-time/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/docs/concepts/point-in-time/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/docs/concepts/point-in-time/"/></url>
+  <url><loc>https://t21.one/docs/concepts/provenance/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/docs/concepts/provenance/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/docs/concepts/provenance/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/docs/concepts/provenance/"/></url>
+  <url><loc>https://t21.one/docs/concepts/data-quality/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/docs/concepts/data-quality/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/docs/concepts/data-quality/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/docs/concepts/data-quality/"/></url>
+  <url><loc>https://t21.one/docs/concepts/data-integrity/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/docs/concepts/data-integrity/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/docs/concepts/data-integrity/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/docs/concepts/data-integrity/"/></url>
+  <url><loc>https://t21.one/docs/concepts/data-contracts/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/docs/concepts/data-contracts/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/docs/concepts/data-contracts/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/docs/concepts/data-contracts/"/></url>
+  <url><loc>https://t21.one/docs/access/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/docs/access/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/docs/access/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/docs/access/"/></url>
   <url><loc>https://t21.one/docs/data-catalog/</loc></url>
-  <url><loc>https://t21.one/docs/changelog/</loc></url>
+  <url><loc>https://t21.one/docs/changelog/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://t21.one/docs/changelog/"/><xhtml:link rel="alternate" hreflang="en" href="https://t21.one/en/docs/changelog/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://t21.one/docs/changelog/"/></url>
 </urlset>

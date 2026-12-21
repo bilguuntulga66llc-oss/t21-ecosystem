@@ -28,6 +28,8 @@ export function publicEntry(source) {
     if (source.status !== 'live') throw new Error('relation: only for available products');
     entry.t21Relation = source.t21Relation;
   }
+  // The developer's name, as confirmed for publication.
+  if (source.publisher !== undefined) entry.publisher = text(source.publisher, 'publisher', 100);
   // Project profiles carry no explanatory illustrations (docs/decisions/0030).
   if (source.illustration !== undefined) throw new Error('illustration: not supported');
   if (source.languages !== undefined) {
