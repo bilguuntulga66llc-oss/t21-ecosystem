@@ -4,25 +4,17 @@
   <main id="main" tabindex="-1"><div class="docs-layout">
   <nav class="docs-nav" aria-label="Documentation"><a class="docs-nav-home" href="/en/docs/">Documentation</a><ul><li><span class="docs-nav-group">Concepts</span><ul><li><a href="/en/docs/concepts/architecture/">Architecture</a></li><li><a href="/en/docs/concepts/point-in-time/">Point-in-time</a></li><li><a href="/en/docs/concepts/provenance/">Provenance</a></li><li><a href="/en/docs/concepts/data-quality/">Data quality</a></li><li><a href="/en/docs/concepts/data-integrity/">Data integrity</a></li><li><a href="/en/docs/concepts/data-contracts/">Data contracts</a></li></ul></li><li class="docs-nav-single"><a href="/en/docs/access/">Access</a></li><li><span class="docs-nav-group">Reference</span><ul><li><a href="https://api.t21.one/docs">API reference <span aria-hidden="true">↗</span></a></li><li><a href="/en/docs/changelog/" aria-current="page">Changelog</a></li></ul></li></ul></nav>
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Breadcrumb"><a href="/en/docs/">Documentation</a> <span aria-hidden="true">/</span> Reference <span aria-hidden="true">/</span> <span aria-current="page">Changelog</span></nav><div class="docs-title"><h1>Changelog</h1></div>
-  <h2 id="2026-12-17">2026-12-17</h2>
-<h3>T21 API 3.0.0</h3>
-<p>Version 3.0.0 is a breaking change. Responses carry <code>api.v3.0.0</code> and <code>sdk.v3.0.0</code>.</p>
-<ul>
-<li>The API serves measurements only. Grades, signals and forecasts are removed from every endpoint and MCP tool.</li>
-<li>Every error is RFC 9457 Problem Details (<code>application/problem+json</code>), whatever the <code>Accept</code> header. Read the error code from <code>code</code>; the earlier <code>{"detail": …}</code> body is no longer returned. Developer Platform errors are unchanged (<a href="/en/docs/access/#errors">Access</a>).</li>
-<li>Five endpoints were removed:</li>
-</ul>
-<table class="doc-table" tabindex="0"><thead><tr><th scope="col">Removed</th><th scope="col">Use instead</th></tr></thead><tbody><tr><td><code>GET /v1/intelligence/{symbol}/features</code></td><td><code>GET /v1/research/{symbol}/features</code></td></tr><tr><td><code>GET /v1/intelligence/{symbol}/point-in-time-row</code></td><td><code>GET /v1/research/{symbol}/point-in-time-row</code></td></tr><tr><td><code>POST /v1/intelligence/dataset-manifest</code></td><td><code>POST /v1/research/dataset-manifest</code></td></tr><tr><td><code>POST /v1/intelligence/event-manifest</code></td><td><code>POST /v1/research/event-manifest</code></td></tr><tr><td><code>GET /v1/intelligence/{symbol}</code></td><td>No direct replacement. <code>GET /v1/intelligence/{symbol}/profile</code> serves the company profile.</td></tr></tbody></table>
+  <section class="release-note">
 <h2 id="2026-11-27">2026-11-27</h2>
-<h3>MCP, the open tier and official statistics</h3>
-<ul>
-<li>The MCP server answers at <code>mcp.t21.one</code>. Its addresses are on the <a href="/en/developers/">developer page</a>.</li>
-<li>Every account signed in to the Developer Platform with GitHub holds the <code>open:read</code> scope and reads data in the open tier (<a href="/en/docs/access/">Access</a>).</li>
-<li>NSO tables are read without a credential: <code>GET /v1/macro/statistics</code>, <code>GET /v1/macro/statistics/{table_id}</code>.</li>
-</ul>
+<h3>MCP and open access</h3>
+<p>T21 data is now available through MCP. Tables from Mongolia’s National Statistics Office are accessible without an API key.</p>
+<p><a href="/en/developers/">Developer documentation</a></p>
+</section>
+<section class="release-note" id="2026-12-17">
 <h2 id="2026-11-20">2026-11-20</h2>
-<h3>Technical documentation</h3>
-<p>Published a <a href="/docs/" hreflang="mn">guide in Mongolian</a> to connecting to the T21 API and retrieving data.</p>
-<p id="2026-11-19"><a href="/en/docs/concepts/data-contracts/">Data contracts</a> · <a id="2026-11-21" href="https://api.t21.one/docs"><span id="2026-11-22">API reference</span></a></p></article>
+<h3>Developer documentation</h3>
+<p id="2026-11-19">Published the T21 API documentation and guides for accessing data.</p>
+<p id="2026-11-21"><a id="2026-11-22" href="/en/docs/">Documentation</a></p>
+</section></article>
 </div></main>
   <footer class="site-footer"><a class="footer-brand" href="/en/">T21</a><nav class="footer-links" aria-label="More"><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/pricing/">Plans</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/status/">Status</a><a href="/en/contact/">Contact</a></nav><p class="footer-copy">© 2026 T21</p></footer></body></html>

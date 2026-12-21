@@ -5,25 +5,17 @@
   <form class="docs-search" role="search" data-docs-search hidden><label class="sr-only" for="docs-q">Баримт бичгээс хайх</label><input id="docs-q" name="q" type="search" placeholder="Хайх" maxlength="80" autocomplete="off"><p class="sr-only" data-search-status role="status" aria-live="polite"></p><ul class="docs-results" data-results hidden></ul></form>
   <nav class="docs-nav" aria-label="Баримт бичгийн цэс"><a class="docs-nav-home" href="/docs/">Баримт бичиг</a><ul><li class="docs-nav-single"><a href="/docs/get-started/">Get started</a></li><li><span class="docs-nav-group">Guides</span><ul><li><a href="/docs/guides/price-history/">Ханшийн түүх авах</a></li><li><a href="/docs/guides/financial-statements/">Санхүүгийн тайлан авах</a></li><li><a href="/docs/guides/ownership/">Хувь эзэмшлийн мэдээлэл авах</a></li><li><a href="/docs/guides/official-statistics/">Албан ёсны статистик авах</a></li></ul></li><li><span class="docs-nav-group">Concepts</span><ul><li><a href="/docs/concepts/architecture/">Architecture</a></li><li><a href="/docs/concepts/point-in-time/">Point-in-time</a></li><li><a href="/docs/concepts/provenance/">Provenance</a></li><li><a href="/docs/concepts/data-quality/">Data quality</a></li><li><a href="/docs/concepts/data-integrity/">Data integrity</a></li><li><a href="/docs/concepts/data-contracts/">Data contracts</a></li></ul></li><li class="docs-nav-single"><a href="/docs/access/">Access</a></li><li class="docs-nav-single"><a href="/docs/data-catalog/">Data catalog</a></li><li><span class="docs-nav-group">Reference</span><ul><li><a href="https://api.t21.one/docs">API reference <span aria-hidden="true">↗</span></a></li><li><a href="/docs/changelog/" aria-current="page">Changelog</a></li></ul></li></ul></nav>
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Байршил"><a href="/docs/">Баримт бичиг</a> <span aria-hidden="true">/</span> Reference <span aria-hidden="true">/</span> <span aria-current="page">Changelog</span></nav><div class="docs-title"><h1>Changelog</h1></div>
-  <h2 id="2026-12-17">2026-12-17</h2>
-<h3>T21 API 3.0.0</h3>
-<p>3.0.0 хувилбар нь өмнөх хувилбартай нийцэхгүй өөрчлөлт. Хариунд <code>api.v3.0.0</code>, <code>sdk.v3.0.0</code> гэж заана.</p>
-<ul>
-<li>API зөвхөн хэмжилтийн өгөгдөл өгнө. Үнэлгээний зэрэглэл, дохио, таамаглалыг бүх endpoint, MCP tool-аас хассан.</li>
-<li>Бүх алдаа <code>Accept</code> header-ээс үл хамааран RFC 9457 Problem Details (<code>application/problem+json</code>) хэлбэртэй. Алдааны кодыг <code>code</code> талбараас уншина. Өмнөх <code>{"detail": …}</code> хэлбэрийн хариу ирэхгүй. Developer Platform-ийн алдааны хэлбэр өөрчлөгдөөгүй (<a href="/docs/access/#errors">Access</a>).</li>
-<li>Таван endpoint хасагдсан:</li>
-</ul>
-<table class="doc-table" tabindex="0"><thead><tr><th scope="col">Хасагдсан</th><th scope="col">Оронд нь</th></tr></thead><tbody><tr><td data-label="Хасагдсан"><code>GET /v1/intelligence/{symbol}/features</code></td><td data-label="Оронд нь"><code>GET /v1/research/{symbol}/features</code></td></tr><tr><td data-label="Хасагдсан"><code>GET /v1/intelligence/{symbol}/point-in-time-row</code></td><td data-label="Оронд нь"><code>GET /v1/research/{symbol}/point-in-time-row</code></td></tr><tr><td data-label="Хасагдсан"><code>POST /v1/intelligence/dataset-manifest</code></td><td data-label="Оронд нь"><code>POST /v1/research/dataset-manifest</code></td></tr><tr><td data-label="Хасагдсан"><code>POST /v1/intelligence/event-manifest</code></td><td data-label="Оронд нь"><code>POST /v1/research/event-manifest</code></td></tr><tr><td data-label="Хасагдсан"><code>GET /v1/intelligence/{symbol}</code></td><td data-label="Оронд нь">Шууд орлох endpoint байхгүй. Компанийн танилцуулгыг <code>GET /v1/intelligence/{symbol}/profile</code> өгнө.</td></tr></tbody></table>
+  <section class="release-note">
 <h2 id="2026-11-27">2026-11-27</h2>
-<h3>MCP, нээлттэй түвшин, албан ёсны статистик</h3>
-<ul>
-<li>MCP сервер <code>mcp.t21.one</code> хаягаар ажиллана. Хаягуудыг <a href="/developers/">Хөгжүүлэгчдэд</a> хуудаснаас үзнэ.</li>
-<li>Developer Platform-д GitHub-ээр нэвтэрсэн бүртгэл бүр <code>open:read</code> scope-той болж, нээлттэй түвшинд өгөгдөл уншина (<a href="/docs/access/">Access</a>).</li>
-<li>ҮСХ-ны хүснэгтийг credential-гүй уншина: <code>GET /v1/macro/statistics</code>, <code>GET /v1/macro/statistics/{table_id}</code>.</li>
-</ul>
+<h3>MCP болон нээлттэй хандалт</h3>
+<p>T21-ийн өгөгдөлд MCP-ээр хандах боломжтой боллоо. Үндэсний статистикийн хорооны хүснэгтүүдийг API түлхүүргүйгээр авах боломжтой.</p>
+<p><a href="/developers/">Хөгжүүлэгчийн баримт бичиг</a></p>
+</section>
+<section class="release-note" id="2026-12-17">
 <h2 id="2026-11-20">2026-11-20</h2>
-<h3>Техникийн баримт бичиг</h3>
-<p>T21 API-д холбогдож, өгөгдөл авах <a href="/docs/">зааврыг</a> нийтэллээ.</p>
-<p id="2026-11-19"><a href="/docs/concepts/data-contracts/">Data contracts</a> · <a id="2026-11-21" href="https://api.t21.one/docs"><span id="2026-11-22">API reference</span></a></p></article>
+<h3>Хөгжүүлэгчийн баримт бичиг</h3>
+<p id="2026-11-19">T21 API-ийн техникийн баримт бичиг, өгөгдөл авах зааврыг нийтэллээ.</p>
+<p id="2026-11-21"><a id="2026-11-22" href="/docs/">Баримт бичиг</a></p>
+</section></article>
 </div></main>
   <footer class="site-footer"><a class="footer-brand" href="/">T21</a><nav class="footer-links" aria-label="Нэмэлт цэс"><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/docs/changelog/">Changelog</a><a href="/pricing/">Хандалтын багц</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/status/">Төлөв</a><a href="/contact/">Холбоо барих</a></nav><p class="footer-copy">© 2026 T21</p></footer></body></html>
