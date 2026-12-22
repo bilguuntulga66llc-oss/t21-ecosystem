@@ -95,14 +95,18 @@ async function enhanceDocsSearch(form) {
   const base = new URL('.', import.meta.url);
   let index;
   try {
-    const response = await fetch(new URL('./docs/search.json', import.meta.url), { credentials: 'omit', redirect: 'error' });
+    // Each edition names its own index (decision 0038); the Mongolian index is the default.
+    const indexPath = form.dataset.index === 'en' ? './en/docs/search.json' : './docs/search.json';
+    const response = await fetch(new URL(indexPath, import.meta.url), { credentials: 'omit', redirect: 'error' });
     if (!response.ok) throw new Error('index unavailable');
     index = await response.json();
     if (!Array.isArray(index)) throw new Error('invalid index');
   } catch {
     return;
   }
-  const fold = (text) => String(text).toLocaleLowerCase('mn');
+  const english = form.dataset.index === 'en';
+  const noResults = english ? 'No results' : 'Илэрц олдсонгүй';
+  const fold = (text) => String(text).toLocaleLowerCase(english ? 'en' : 'mn');
   const entries = index.map((entry) => ({
     ...entry,
     titleKey: fold(entry.title),
@@ -142,11 +146,12 @@ async function enhanceDocsSearch(form) {
       list.append(item);
     }
     list.hidden = false;
-    status.textContent = scored.length ? `${Math.min(scored.length, 5)} үр дүн` : 'Илэрц олдсонгүй';
+    const found = Math.min(scored.length, 5);
+    status.textContent = scored.length ? (english ? `${found} ${found === 1 ? 'result' : 'results'}` : `${found} үр дүн`) : noResults;
     if (!scored.length) {
       const item = document.createElement('li');
       item.className = 'docs-results-empty';
-      item.textContent = 'Илэрц олдсонгүй';
+      item.textContent = noResults;
       list.append(item);
     }
   }
@@ -196,3 +201,29 @@ if (docsSearch) void enhanceDocsSearch(docsSearch);
 
 const directory = document.querySelector('[data-directory]');
 if (directory) void enhanceDirectory(directory);
+
+// The phone menu (decision 0038): the button opens and closes the menu; Escape closes it and
+// returns focus to the button. On wider screens the menu is always shown and the button hidden.
+function enhanceMenu(header) {
+  const button = header.querySelector('.menu-button');
+  const nav = header.querySelector('#site-nav');
+  if (!button || !nav) return;
+  const set = (open) => {
+    header.classList.toggle('menu-open', open);
+    button.setAttribute('aria-expanded', String(open));
+  };
+  button.addEventListener('click', () => set(button.getAttribute('aria-expanded') !== 'true'));
+  header.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && header.classList.contains('menu-open')) {
+      set(false);
+      button.focus();
+    }
+  });
+  matchMedia('(min-width: 701px)').addEventListener('change', (event) => {
+    if (event.matches) set(false);
+  });
+}
+
+const header = document.querySelector('.site-header');
+if (header) enhanceMenu(header);
+
