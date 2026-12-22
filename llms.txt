@@ -40,7 +40,7 @@ The site is published in Mongolian at https://t21.one/ and in English at https:/
 
 ## Listings and directories
 
-- [Official MCP Registry: one.t21/foundation](https://registry.modelcontextprotocol.io/v0.1/servers/one.t21%2Ffoundation/versions/latest): T21's registration of its MCP server.
+- [Official MCP Registry: one.t21/foundation](https://registry.modelcontextprotocol.io/v0.1/servers/one.t21%2Ffoundation/versions/latest): T21’s registration of its MCP server.
 - [public-apis, Finance](https://github.com/public-apis/public-apis#finance): third-party catalog of public APIs that lists T21.
 
 ## Terms

@@ -22,7 +22,7 @@
 </tbody></table>
 <p>Every protected endpoint requires one scope. A token without that scope that holds <code>open:read</code> receives the response under open-tier rules.</p>
 <h2>Access tiers</h2>
-<p>The table below compares <code>open:read</code> with full-tier scopes. Granting the relevant scope unlocks full-tier access for that data.</p>
+<p>The table below compares <code>open:read</code> with full-tier scopes. A full-tier scope gives full access to the data it covers.</p>
 <table class="doc-table" tabindex="0"><thead><tr><th scope="col">Data</th><th scope="col"><code>open:read</code></th><th scope="col">Full tier</th></tr></thead><tbody>
 <tr><td data-label="Data">Securities and identifiers, company profiles, market capitalization, announcements and corporate events</td><td data-label="open:read">All</td><td data-label="Full tier">All</td></tr>
 <tr><td data-label="Data">Daily prices, candles, trades, indices, dividends and the dividend register</td><td data-label="open:read">Last 90 days</td><td data-label="Full tier">Stored history</td></tr>
@@ -31,7 +31,7 @@
 <tr><td data-label="Data">Calculations, risk measures, valuation history, reconciliation and research data</td><td data-label="open:read">Not included</td><td data-label="Full tier">Included</td></tr>
 </tbody></table>
 <p>The 90-day window ends on the newest trading session stored by T21, inclusive.</p>
-<p>Every response served under a Platform token carries an <code>access</code> field. Full-tier responses report <code>{"tier": "full"}</code>; open-tier responses identify the applied rule in <code>rule</code>. Under the 90-day rule, <code>from</code> and <code>to</code> state the window bounds and <code>outside_window</code> counts rows omitted because they fell outside it. Rows are returned whole or omitted; values are never altered.</p>
+<p>Every response served under a Platform token carries an <code>access</code> field. Full-tier responses report <code>{"tier": "full"}</code>; open-tier responses name the rule applied in the <code>rule</code> field. Under the 90-day rule, <code>from</code> and <code>to</code> state the window bounds and <code>outside_window</code> counts rows omitted because they fell outside it. Rows are returned whole or omitted; values are never altered.</p>
 <p>Requesting a date earlier than 90 days returns HTTP 403 with <code>outside_open_access</code>, naming the parameter and window. Parameters requesting states earlier than the latest filing or current snapshot return the same error.</p>
 <h2>Endpoints requiring no credential</h2>
 <p><code>GET /v1/system/health</code>, <code>GET /v1/system/consumption-manifest</code>, <code>GET /v1/system/source-registry</code>, <code>GET /v1/system/datasets</code>.</p>
