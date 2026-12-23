@@ -8,7 +8,7 @@
   <p class="doc-intro">A successful T21 API response includes the requested data and the schema versions your application needs to read it.</p>
 <h2>REST response envelope</h2>
 <table class="doc-table" tabindex="0"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody>
-<tr><td data-label="Field"><code>api_schema_version</code></td><td data-label="Meaning">The API contract version (<code>api.v4.0.0</code>)</td></tr>
+<tr><td data-label="Field"><code>api_schema_version</code></td><td data-label="Meaning">The API contract version (<code>api.v6.0.0</code>)</td></tr>
 <tr><td data-label="Field"><code>sdk_schema_version</code></td><td data-label="Meaning">The SDK contract version (<code>sdk.v3.0.0</code>)</td></tr>
 <tr><td data-label="Field"><code>output_schema_version</code></td><td data-label="Meaning">The output schema version (<code>1.7.0</code>)</td></tr>
 <tr><td data-label="Field"><code>generated_at</code></td><td data-label="Meaning">When the response was generated</td></tr>
@@ -18,13 +18,13 @@
 </tbody></table>
 <p>The schema for <code>data</code> depends on the dataset. Valuation history uses <code>valuation_history.v1</code> and listed company details use <code>listed_identity.v1</code>. MCP results and Developer Platform token responses use different formats.</p>
 <h2>Versions</h2>
-<p>The T21 API is on version <code>4.0.0</code>. REST paths still begin with <code>/v1/</code>. The <code>/v1/</code> prefix identifies the path structure; each response states the contract version in <code>api_schema_version</code>.</p>
+<p>The T21 API is on version <code>6.0.0</code>. REST paths still begin with <code>/v1/</code>. The <code>/v1/</code> prefix identifies the path structure; each response states the contract version in <code>api_schema_version</code>.</p>
 <h2>Compatibility policy</h2>
 <ul>
 <li>T21 may add fields while preserving the meaning and structure of existing fields.</li>
 <li>For breaking changes, T21 increments the major version and publishes the new contract, migration period and instructions.</li>
 <li>T21 removes an endpoint, field or parameter only in a new major version.</li>
-<li>Version <code>4.0.0</code> has no deprecated endpoints, so no response carries a <code>Deprecation</code> header.</li>
+<li>Version <code>6.0.0</code> has no deprecated endpoints, so no response carries a <code>Deprecation</code> header.</li>
 </ul></article>
 </div></main>
   <footer class="site-footer"><a class="footer-brand" href="/en/">T21</a><nav class="footer-links" aria-label="More"><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/pricing/">Plans</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/status/">Status</a><a href="/en/contact/">Contact</a></nav><p class="footer-copy">© 2026 T21</p></footer></body></html>

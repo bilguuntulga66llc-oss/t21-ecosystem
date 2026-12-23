@@ -47,8 +47,8 @@
 <tr><td data-label="Component">T21 Foundation: T21 API</td><td data-label="Role">Reads financial sources, stores observations and serves them over REST.</td><td data-label="Status"><span class="doc-status doc-status-production">Production</span></td></tr>
 <tr><td data-label="Component">T21 Foundation: MCP</td><td data-label="Role">MCP service for AI agents. Public MCP (Streamable HTTP) requires no token. Authenticated MCP (Streamable HTTP, SSE) accepts the same token as the T21 API and checks the scope bound to each tool.</td><td data-label="Status"><span class="doc-status doc-status-production">Production</span></td></tr>
 </tbody></table>
-<h2>Stored and request-time reads</h2>
-<p>Most endpoints serve the observations T21 has stored. Endpoints for ownership, governance, announcements and corporate actions, <code>GET /v1/intelligence/{symbol}/financials</code> and some market list endpoints read the source at request time by default. Pass <code>stored=true</code>, or an <code>observed_by</code> time, to read T21’s stored captures instead. <code>GET /v1/market/trades</code> and the research feature endpoints read at request time and take no <code>stored</code>. The API reference lists <code>stored</code> on each endpoint that takes it.</p>
+<h2>Stored observations</h2>
+<p>Every endpoint serves the observations T21 has stored and never reads a source at request time. Pass an <code>observed_by</code> time to read what T21 had observed by then. <code>GET /v1/market/trades</code> serves the stored daily session totals, because no public source lists the trades inside a session.</p>
 <h2>Trust boundary</h2>
 <p>The Developer Platform issues tokens. T21 Foundation verifies each token independently: signature, <code>iss</code>, <code>aud</code>, expiry, revocation state and the scope granted for the endpoint. When a credential is revoked, new tokens stop immediately. Previously issued tokens are rejected by T21 Foundation based on the revocation snapshot, refreshed at most once every 30 seconds. If the snapshot is missing or expired, the request is refused.</p></article>
 </div></main>
