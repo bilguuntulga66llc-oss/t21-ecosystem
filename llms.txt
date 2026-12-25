@@ -1,78 +1,76 @@
 # T21
 
-> T21 is a financial data platform for Mongolia. It brings together capital market, company financial, ownership and macroeconomic data in a common model and delivers it through a REST API, a Python client and MCP.
+> T21 is a financial data platform for Mongolia. It delivers capital market, company financials, ownership, and macroeconomic data through a REST API, a Python client, and MCP.
 
-The site is published in Mongolian at https://t21.one/ and in English at https://t21.one/en/. Coverage (earliest date per dataset) includes Mongolian Stock Exchange daily equity prices since 1999-12-09, financial statements since 2013, major shareholders since 2011-06-27, dividends since 2015 and National Statistics Office of Mongolia tables.
+The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/).
 
 ## Interfaces
 
 - T21 API: `https://api.t21.one`. REST API, JSON responses.
 - [OpenAPI description](https://api.t21.one/openapi.json): OpenAPI 3 description of the T21 API.
 - [API reference](https://api.t21.one/docs): Interactive reference of the T21 API.
-- [Developer Platform](https://platform.t21.one/): Projects, credentials and access tokens.
-- Token endpoint: `https://platform.t21.one/v1/token`. POST: exchange a credential for an access token.
-- [Python client](https://platform.t21.one/sdk/python/t21.py): Single-file client for the T21 API.
-- Public MCP (Streamable HTTP): `https://mcp.t21.one/mcp`. No credential required. Use list_datasets for metadata, list_macro_tables to find NSO tables and get_macro_statistics to read one table.
-- Authenticated MCP (Streamable HTTP): `https://mcp.t21.one/mcp/authenticated`. Requires a bearer token with the scope for each tool.
-- Authenticated MCP (SSE): `https://mcp.t21.one/sse`. Requires a bearer token with the scope for each tool.
-- [Dataset catalog](https://t21.one/docs/datasets.json): DCAT JSON-LD description of every dataset, with its API routes and access scopes.
+- [Developer Platform](https://platform.t21.one/): Projects and API keys.
+- Token endpoint: `https://platform.t21.one/v1/token`. POST: exchange an API key for a five-minute token.
+- [Python client](https://platform.t21.one/sdk/python/t21.py): One-file client for the T21 API.
+- Public MCP (Streamable HTTP): `https://mcp.t21.one/mcp`. National Statistics Office tables and the dataset catalog. No API key required.
+- Authenticated MCP (Streamable HTTP): `https://mcp.t21.one/mcp/authenticated`. Tools for AI agents. Requires an API key with the scope of each tool, on the Pro or Enterprise plan.
+- Authenticated MCP (SSE): `https://mcp.t21.one/sse`. Tools for AI agents. Requires an API key with the scope of each tool, on the Pro or Enterprise plan.
+- [Dataset catalog](https://t21.one/docs/datasets.json): Every dataset as DCAT JSON-LD.
 
 ## Access
 
-- [Public statistics](https://api.t21.one/v1/macro/statistics) and [live metadata](https://api.t21.one/v1/system/datasets) are available without credentials. Cite the original source and capture time. Public metadata does not confer redistribution rights.
-- Every account signed in to the Developer Platform with GitHub holds the open tier (`open:read`): securities and identifiers, company profiles, market capitalization, announcements and corporate events in full; daily prices, candles, trades, indices, dividends and the dividend register for the last 90 days; each issuer’s latest financial statement; the current ownership and governance. Details: https://t21.one/en/developers/
-- The full tier adds the complete stored history (executive management is read from the source on each request and not kept as history) and the calculations. T21 grants its scopes on request in the Developer Platform.
-- The National Statistics Office’s tables are served with no credential: `GET https://api.t21.one/v1/macro/statistics`.
-- The T21 API accepts an access token as a bearer token. The authenticated MCP endpoints accept the same token. Each protected tool requires the data scope bound to that tool, for example `market:read`.
+- National Statistics Office tables ([list](https://api.t21.one/v1/macro/statistics)) and the [dataset catalog](https://api.t21.one/v1/datasets) need no API key.
+- Other data needs an API key from the Developer Platform, sent as `Authorization: Bearer <API key>` or `x-api-key: <API key>`. The Open plan is free. Plans: https://t21.one/en/pricing/
 
 ## Concepts and reference
 
-- [Documentation (English)](https://t21.one/en/docs/): Get started, guides, concepts, access rules, data catalog and changelog.
-- [Get started](https://t21.one/en/docs/get-started/): Credential, first request with curl and Python, and MCP.
-- [Architecture](https://t21.one/en/docs/concepts/architecture/): T21 Foundation, Developer Platform and trust boundary.
-- [Access](https://t21.one/en/docs/access/): Authentication, scopes, open and full tiers, rate limits and error codes.
-- [Point-in-time](https://t21.one/en/docs/concepts/point-in-time/): Trading day, publication date and observation time.
-- [Provenance](https://t21.one/en/docs/concepts/provenance/): Source, file hash and reading version.
-- [Data quality](https://t21.one/en/docs/concepts/data-quality/): Price row states and missing and zero values.
-- [Data integrity](https://t21.one/en/docs/concepts/data-integrity/): Storage checks, append-only history and reconciliation.
-- [Data contracts](https://t21.one/en/docs/concepts/data-contracts/): Response envelope, schema versions and compatibility policy.
-- [Data catalog](https://t21.one/en/docs/data-catalog/): Endpoint, scope and status for each data group.
+- [Documentation (English)](https://t21.one/en/docs/): Get started, guides, concepts, access, data catalog, and changelog.
+- [Get started](https://t21.one/en/docs/get-started/): API key, first request with curl and Python, and MCP.
+- [Architecture](https://t21.one/en/docs/concepts/architecture/): How data reaches your system, and how an API key is checked.
+- [Access](https://t21.one/en/docs/access/): API keys, scopes, plans, and rate limits.
+- [Error codes](https://t21.one/en/docs/errors/): Cause and fix of every error code.
+- [Download dataset files](https://t21.one/en/docs/guides/dataset-files/): Full history of a dataset as Parquet or CSV.
+- [Point-in-time](https://t21.one/en/docs/concepts/point-in-time/): The data as it was known on a given date.
+- [Provenance](https://t21.one/en/docs/concepts/provenance/): Source, original file, SHA-256, and retrieval time of each figure.
+- [Data quality](https://t21.one/en/docs/concepts/data-quality/): Price row checks, null and zero values, and units.
+- [Data integrity](https://t21.one/en/docs/concepts/data-integrity/): SHA-256, correction history, transparency log, and statement reconciliation.
+- [Data contracts](https://t21.one/en/docs/concepts/data-contracts/): Response structure, pagination, and versions.
+- [Data catalog](https://t21.one/en/docs/data-catalog/): Endpoints and scope of each kind of data.
 
 ## Listings and directories
 
-- [Official MCP Registry: one.t21/foundation](https://registry.modelcontextprotocol.io/v0.1/servers/one.t21%2Ffoundation/versions/latest): T21’s registration of its MCP server.
-- [public-apis, Finance](https://github.com/public-apis/public-apis#finance): third-party catalog of public APIs that lists T21.
+- [Official MCP Registry: one.t21/foundation](https://registry.modelcontextprotocol.io/v0.1/servers/one.t21%2Ffoundation/versions/latest): The MCP server of T21.
+- [public-apis, Finance](https://github.com/public-apis/public-apis#finance): T21 in the public-apis catalog.
 
 ## Terms
 
-- CC BY 4.0 applies to this catalog's metadata authored by T21 only. It does not apply to the financial data, source documents, third-party information or software the catalog describes; their terms are set per source and per dataset.
+- Dataset metadata: CC BY 4.0. Data: the terms set by its source.
+- Terms of use: https://t21.one/en/terms/
 
 ## Datasets
 
-- [Securities and identifiers](https://t21.one/en/data/securities/): The securities listed on the exchange, with ISIN, exchange code and market identifier. (status: production; frequency: daily; source: Mongolian Stock Exchange)
-- [Company profiles](https://t21.one/en/data/company-profiles/): Each listed company’s profile from its exchange listing page. (status: production; frequency: weekly; source: Mongolian Stock Exchange)
-- [Daily equity prices](https://t21.one/en/data/prices/): One bar per security and trading day: open, high, low, close, volume, value and trade count. (status: production; frequency: daily; coverage: since 1999-12-09; source: Mongolian Stock Exchange)
-- [Intraday prices](https://t21.one/en/data/intraday-prices/): The price, change and percentage change the source displays for each security during the session, captured every five minutes. (status: experimental; coverage: since 2026-11-19; source: Mongolian Stock Exchange)
-- [Market indices](https://t21.one/en/data/indices/): The exchange’s index values and their daily history. (status: production; frequency: daily; source: Mongolian Stock Exchange)
-- [Market capitalization](https://t21.one/en/data/market-capitalization/): The exchange’s list of companies by market capitalization. (status: production; frequency: daily; source: Mongolian Stock Exchange)
-- [Trades](https://t21.one/en/data/trades/): The trades of a trading session, including block trades. (status: production; frequency: daily; source: Mongolian Stock Exchange)
-- [Financial statements as filed](https://t21.one/en/data/statements/): The statement of financial position, income statement, statement of changes in equity and cash flow statement of each filing, line by line as filed, by year and quarter. (status: production; frequency: daily; coverage: since 2013; source: Mongolian Stock Exchange)
-- [Major shareholders](https://t21.one/en/data/major-shareholders/): The major shareholders the exchange lists for each company, the date it states the list was updated, and the exchange’s dated history of the list. (status: production; frequency: daily; coverage: since 2011-06-27; source: Mongolian Stock Exchange)
-- [Board and officials](https://t21.one/en/data/board-officials/): Each listed company’s board members and officials, from the exchange. (status: production; frequency: daily; source: Mongolian Stock Exchange)
-- [Company announcements](https://t21.one/en/data/announcements/): Announcements companies publish through the exchange. (status: production; frequency: daily; source: Mongolian Stock Exchange)
-- [Dividends](https://t21.one/en/data/dividends/): Declared dividends and the exchange’s dividend register. (status: production; frequency: daily; coverage: since 2015; source: Mongolian Stock Exchange)
-- [Issuer publications](https://t21.one/en/data/issuer-publications/): Documents an issuer publishes on its own website, kept with their origin. (status: limited; frequency: daily; source: The issuer's own website)
-- [Financial ratios](https://t21.one/en/data/financial-ratios/): Ratios T21 calculates from the filed statements: returns, margins, leverage, turnover and growth. (status: production; frequency: daily)
-- [Valuation history](https://t21.one/en/data/valuation-history/): Market capitalization, P/E, P/B and earnings per share for each trading day. (status: production; frequency: daily)
-- [Ownership concentration](https://t21.one/en/data/ownership-concentration/): The top holder’s share, the top three and top five shares and the HHI. (status: production; frequency: daily)
-- [Risk measures](https://t21.one/en/data/risk-measures/): Volatility, maximum drawdown, the largest daily move and return outliers (robust z-score) of split-adjusted daily prices. (status: experimental; frequency: daily)
-- [Total return](https://t21.one/en/data/total-return/): Total return for each session: the price change plus any dividend that went ex-dividend in that session. (status: experimental; frequency: daily)
-- [Statement reconciliation](https://t21.one/en/data/statement-reconciliation/): Each figure of an issuer’s filed statements held against the exchange’s record of the same period, with the result and the units compared. (status: production; frequency: daily)
-- [Official statistics](https://t21.one/en/data/official-statistics/): A fixed set of the National Statistics Office’s tables: prices, money, banking, exchange rates, securities, GDP, debt, budget and balance of payments. (status: production; frequency: daily; source: National Statistics Office of Mongolia)
-- [Research catalog](https://t21.one/en/data/research-catalog/): Features, labels and historical datasets for research. (status: experimental)
+- [Securities and identifiers](https://t21.one/en/data/securities/): Listed securities, with ISIN, company code, and market identifier. (updates: when the information changes; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
+- [Company profiles](https://t21.one/en/data/company-profiles/): Registered name, ISIN, founding and listing dates, chief executive, number of employees, and contact details. (updates: when the information changes; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
+- [Daily prices](https://t21.one/en/data/prices/): Daily open, high, low, and close prices, volume, and turnover for each listed security. (history: from 1999-12-09; updates: every trading day; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
+- [Intraday prices](https://t21.one/en/data/intraday-prices/): Prices during the trading session, every five minutes, with the change from the previous close. (history: from 2026-11-19; updates: every 5 minutes during trading hours; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV)
+- [Market indices](https://t21.one/en/data/indices/): Daily levels of market indices, including TOP-20, MSE-A, and MSE-B. (updates: every trading day; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV)
+- [Market capitalization](https://t21.one/en/data/market-capitalization/): Market capitalization and last price of each listed company. (updates: every trading day; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV)
+- [Block trades](https://t21.one/en/data/trades/): Price, volume, and turnover of block trades, by security and day. (updates: each day with a block trade; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV)
+- [Financial statements as filed](https://t21.one/en/data/statements/): Statement of financial position, income statement, statement of changes in equity, and cash flow statement, line by line. (history: from 2013; updates: when a new statement is published; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
+- [Major shareholders](https://t21.one/en/data/major-shareholders/): Major shareholders, their holdings, the date of the latest update, and the history. (history: from 2011-06-27; updates: when the shareholder list is updated; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
+- [Board and officials](https://t21.one/en/data/board-officials/): Board members, officials, and executives, with positions and shareholdings. (updates: when the information changes; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV)
+- [Company announcements](https://t21.one/en/data/announcements/): Title, full text, tables, links, and publication date of each announcement, in Mongolian. (updates: when a new announcement is published; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
+- [Dividends](https://t21.one/en/data/dividends/): Dividends per share and in total, with the decision, record, and payment dates. (history: from 2015; updates: when a dividend is announced; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
+- [Financial ratios](https://t21.one/en/data/financial-ratios/): Returns, margins, leverage, turnover, and growth, from the filed statements. (updates: when a new statement is published; delivery: API, MCP, Parquet, CSV)
+- [Valuation history](https://t21.one/en/data/valuation-history/): Market capitalization, P/E, P/B, and earnings per share for each trading day, from the statements published before that day. (updates: every trading day; delivery: API, MCP, Parquet, CSV)
+- [Ownership concentration](https://t21.one/en/data/ownership-concentration/): Largest holder’s share, combined shares of the top three and top five holders, and the HHI. (updates: when the shareholder list is updated; delivery: API, MCP, Parquet, CSV)
+- [Risk measures](https://t21.one/en/data/risk-measures/): Volatility, maximum drawdown, the largest daily move, and return outliers. (updates: every trading day; delivery: API, Parquet, CSV)
+- [Total return](https://t21.one/en/data/total-return/): Price return and total return, dividends included, by trading day. (updates: every trading day; delivery: API, Parquet, CSV)
+- [Statement reconciliation](https://t21.one/en/data/statement-reconciliation/): Figures of the filed statements compared with the quarterly summary of the same period. (updates: when a new statement is published; delivery: API, Parquet, CSV)
+- [Official statistics](https://t21.one/en/data/official-statistics/): Prices, money, banking, exchange rates, securities, GDP, debt, budget, balance of payments, and other indicators. (updates: monthly or quarterly, depending on the table; source: National Statistics Office of Mongolia; delivery: API, MCP, Parquet, CSV)
 
 ## Ecosystem projects
 
-The project directory (https://t21.one/ecosystem/) lists the independent projects registered in the T21 ecosystem. T21 publishes the directory. Independent developers operate their projects. An API integration identifies a data provider only and conveys no ownership or endorsement.
+Independent projects that use T21 data: https://t21.one/en/ecosystem/
 
-- [MMI](https://t21.one/ecosystem/projects/mmi/): independent project (launched); uses data from the T21 API; website mselive.site.
+- [MMI](https://t21.one/en/ecosystem/projects/mmi/): independent project (launched); uses the T21 API; website mselive.site.

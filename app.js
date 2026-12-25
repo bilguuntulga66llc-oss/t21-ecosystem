@@ -196,6 +196,50 @@ function enhanceFilm(frame) {
 const film = document.querySelector('[data-film]');
 if (film) enhanceFilm(film);
 
+// Copy buttons on the code examples (decision 0043). Without scripts, or where the browser gives no
+// access to the clipboard, the example stays plain text to select.
+const COPY_LABELS = {
+  mn: { copy: 'Код хуулах', done: 'Хуулсан', failed: 'Текстийг сонгоод хуулна уу' },
+  en: { copy: 'Copy code', done: 'Copied', failed: 'Select the text and copy it' },
+};
+function enhanceCode(pre, labels) {
+  const code = pre.querySelector('code');
+  if (!code) return;
+  const block = document.createElement('div');
+  block.className = 'code-block';
+  pre.before(block);
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'copy-code';
+  button.textContent = labels.copy;
+  const status = document.createElement('span');
+  status.className = 'sr-only';
+  status.setAttribute('role', 'status');
+  block.append(button, pre, status);
+  let restore;
+  button.addEventListener('click', async () => {
+    clearTimeout(restore);
+    status.textContent = '';
+    let result = labels.done;
+    try {
+      await navigator.clipboard.writeText(code.textContent);
+    } catch {
+      result = labels.failed;
+    }
+    button.textContent = result;
+    status.textContent = result;
+    restore = setTimeout(() => {
+      button.textContent = labels.copy;
+      status.textContent = '';
+    }, 3000);
+  });
+}
+
+if (navigator.clipboard) {
+  const labels = COPY_LABELS[document.documentElement.lang] ?? COPY_LABELS.en;
+  for (const pre of document.querySelectorAll('.doc-code')) enhanceCode(pre, labels);
+}
+
 const docsSearch = document.querySelector('[data-docs-search]');
 if (docsSearch) void enhanceDocsSearch(docsSearch);
 
