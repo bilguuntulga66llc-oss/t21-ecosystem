@@ -1,6 +1,6 @@
 # T21
 
-> T21 is a financial data platform for Mongolia. It delivers capital market, company financials, ownership, and macroeconomic data through a REST API, a Python client, and MCP.
+> T21 is a financial data platform for Mongolia. It brings data from official sources into one standard model and delivers it to financial institutions, researchers, and software developers.
 
 The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/).
 
@@ -29,19 +29,19 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - National Statistics Office tables ([list](https://api.t21.one/v1/macro/statistics)) and the [dataset catalog](https://api.t21.one/v1/datasets) need no API key.
 - Other data needs an API key from the Developer Platform, sent as `Authorization: Bearer <API key>` or `x-api-key: <API key>`. The Open plan is free. Plans: https://t21.one/en/pricing/
 
-## Concepts and reference
+## Data standards and reference
 
-- [Documentation (English)](https://t21.one/en/docs/): Get started, guides, concepts, access, data catalog, and changelog.
+- [Documentation (English)](https://t21.one/en/docs/): Get started, guides, data standards, access, data catalog, and changelog.
 - [Get started](https://t21.one/en/docs/get-started/): API key, first request with curl and Python, and MCP.
-- [Architecture](https://t21.one/en/docs/concepts/architecture/): How data reaches your system, and how an API key is checked.
+- [Architecture](https://t21.one/en/docs/architecture/): The path of data from its source to your system, and the role of an API key.
 - [Access](https://t21.one/en/docs/access/): API keys, scopes, plans, and rate limits.
 - [Error codes](https://t21.one/en/docs/errors/): Cause and fix of every error code.
 - [Download dataset files](https://t21.one/en/docs/guides/dataset-files/): Full history of a dataset as Parquet or CSV.
-- [Point-in-time](https://t21.one/en/docs/concepts/point-in-time/): The data as it was known on a given date.
-- [Provenance](https://t21.one/en/docs/concepts/provenance/): Source URL and SHA-256 hash for a financial statement, and retrieval times.
-- [Data quality](https://t21.one/en/docs/concepts/data-quality/): Price row checks, and null and zero values.
-- [Data integrity](https://t21.one/en/docs/concepts/data-integrity/): SHA-256, correction history, transparency log, and statement reconciliation.
-- [Data contracts](https://t21.one/en/docs/concepts/data-contracts/): Response structure, pagination, and versions.
+- [Point-in-time](https://t21.one/en/docs/point-in-time/): The data of a past date as it was known then.
+- [Provenance](https://t21.one/en/docs/provenance/): How to trace a figure to its original document by file URL, SHA-256, and retrieval time.
+- [Data quality](https://t21.one/en/docs/data-quality/): The status of a price row, null and zero, and the status of the data.
+- [Data integrity](https://t21.one/en/docs/data-integrity/): SHA-256, correction history, transparency log, and statement reconciliation.
+- [Data contracts](https://t21.one/en/docs/data-contracts/): Response structure, pagination, and versions.
 - [Data catalog](https://t21.one/en/docs/data-catalog/): Endpoints and scope of each kind of data.
 
 ## Listings and directories

@@ -110,6 +110,11 @@
   margin-top: 22px;
   color: var(--blue);
 }
+.t21 .proof .textlink {
+  display: flex;
+  width: fit-content;
+  font-size: 15px;
+}
 .proof-link {
   display: block;
 }
@@ -574,7 +579,11 @@
     font-size: clamp(26px, 6.9vw, 32px);
   }
   .proof .watch {
-    margin: 18px 0 32px;
+    margin-top: 18px;
+    font-size: 14px;
+  }
+  .t21 .proof .textlink {
+    margin-bottom: 32px;
     font-size: 14px;
   }
   .proof-link p {
@@ -842,75 +851,5 @@
   }
   .history time b {
     font-size: clamp(28px, 8.25vw, 42px);
-  }
-}
-/* Named sources beside the dates, with the method one click away. */
-.t21 .origins {
-  display: flex;
-  align-items: center;
-  gap: 14px 36px;
-  flex-wrap: wrap;
-
-  padding-block: 20px;
-  border-top: 1px solid var(--line);
-}
-.t21 .origins h2 {
-  letter-spacing: -0.02em;
-  font-size: 16px;
-}
-.origins ul {
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px 26px;
-  line-height: 1.55;
-  font-size: 15px;
-  color: var(--sub);
-}
-.origins li + li {
-  border-left: 1px solid #b9c6db;
-  padding-left: 26px;
-}
-.origins .textlink {
-  margin-left: auto;
-  font-size: 14px;
-  min-height: 44px;
-}
-@media (min-width: 741px) and (max-width: 1130px) {
-  .t21 .origins {
-    gap: 14px 22px;
-    justify-content: space-between;
-  }
-  .origins ul {
-    flex-direction: column;
-    font-size: 14px;
-    gap: 1px;
-  }
-  .origins li + li {
-    padding: 0;
-    border: 0;
-  }
-  .origins .textlink {
-    margin-left: 0;
-  }
-}
-@media (max-width: 740px) {
-  .t21 .origins {
-    align-items: flex-start;
-    gap: 10px;
-    flex-direction: column;
-    padding-block: 26px 17px;
-  }
-  .origins .textlink {
-    margin-left: 0;
-  }
-}
-@media (max-width: 740px) {
-  .origins ul {
-    flex-direction: column;
-  }
-  .origins li + li {
-    border-left: 0;
-    padding: 0;
   }
 }

@@ -48,10 +48,6 @@
   line-height: 1.52;
   color: var(--ink);
 }
-.inner .intro-line .data-sources {
-  font-size: 14px;
-  color: var(--muted);
-}
 .inner .button {
   font-weight: 550;
   border-radius: 3px;
@@ -474,9 +470,6 @@
   letter-spacing: -0.014em;
   line-height: 1.67;
 }
-.inner .about .parts dt {
-  font-weight: 580;
-}
 .inner .product-row,
 .inner .entry,
 .inner .detail-facts {
@@ -574,9 +567,6 @@
   }
   .inner .intro-line p {
     margin-top: 17px;
-  }
-  .inner .intro-line .data-sources {
-    margin-top: 10px;
   }
   .inner .data-domain {
     grid-template-columns: minmax(0, 1fr) 22px;
