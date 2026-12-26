@@ -30,10 +30,9 @@ for holder in ownership["entities"]:
 <li><code>data.ownership.top_holders</code>: томоохон эзэмшигчид, хувиар буурах дарааллаар. Open түвшинд хоосон.</li>
 <li><code>data.ownership.top3_percent</code>, <code>data.ownership.top5_percent</code>: эхний гурав, таван эзэмшигчийн нийлбэр хувь.</li>
 <li><code>data.ownership.hhi</code>: Херфиндаль-Хиршманы индекс, 0–10,000, жагсаалтад байгаа эзэмшигчдээр.</li>
-<li><code>data.ownership.withheld_holders</code>: нийтлэгдсэн хувь нь 0–<span class="whole">100-гийн</span> гадна байгаа бүртгэл.</li>
 <li><code>data.captured_at</code>: жагсаалтыг эх сурвалжаас авсан цаг.</li>
 </ul>
-<p>Төвлөрлийн үзүүлэлт Open түвшинд, мөн эзэмшигчдийн хувь дутуу эсвэл зөрүүтэй үед <code>null</code> байна. Зөвхөн төвлөрөл: <code>GET /v1/companies/{symbol}/ownership-concentration</code>, <code>analytics:read</code> scope.</p>
+<p>Төвлөрлийн үзүүлэлт Open түвшинд <code>null</code> байна. Зөвхөн төвлөрөл: <code>GET /v1/companies/{symbol}/ownership-concentration</code>, <code>analytics:read</code> scope.</p>
 <h2>Түүх</h2>
 <p><code>GET /v1/companies/{symbol}/shareholders/history</code> эзэмшлийг огноогоор өгнө. Огноо бүрд тухайн өдөр хувь нь шинэчлэгдсэн эзэмшигчид л багтана. Тухайн өдрийн бүх эзэмшлийг <code>as_of</code> параметрээр авна.</p>
 <p><code>GET /v1/companies/{symbol}/shareholders/changes</code> одоогийн жагсаалт, түүх, өөрчлөлтийг хамтад нь өгнө. Хоёулаа <code>ownership:read</code> scope шаардана.</p></article>

@@ -32,7 +32,7 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - [Download dataset files](https://t21.one/en/docs/guides/dataset-files/): Full history of a dataset as Parquet or CSV.
 - [Point-in-time](https://t21.one/en/docs/concepts/point-in-time/): The data as it was known on a given date.
 - [Provenance](https://t21.one/en/docs/concepts/provenance/): Source, original file, SHA-256, and retrieval time of each figure.
-- [Data quality](https://t21.one/en/docs/concepts/data-quality/): Price row checks, null and zero values, and units.
+- [Data quality](https://t21.one/en/docs/concepts/data-quality/): Price row checks, and null and zero values.
 - [Data integrity](https://t21.one/en/docs/concepts/data-integrity/): SHA-256, correction history, transparency log, and statement reconciliation.
 - [Data contracts](https://t21.one/en/docs/concepts/data-contracts/): Response structure, pagination, and versions.
 - [Data catalog](https://t21.one/en/docs/data-catalog/): Endpoints and scope of each kind of data.
@@ -56,11 +56,11 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - [Market indices](https://t21.one/en/data/indices/): Daily levels of market indices, including TOP-20, MSE-A, and MSE-B. (updates: every trading day; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV)
 - [Market capitalization](https://t21.one/en/data/market-capitalization/): Market capitalization and last price of each listed company. (updates: every trading day; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV)
 - [Block trades](https://t21.one/en/data/trades/): Price, volume, and turnover of block trades, by security and day. (updates: each day with a block trade; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV)
-- [Financial statements as filed](https://t21.one/en/data/statements/): Statement of financial position, income statement, statement of changes in equity, and cash flow statement, line by line. (history: from 2013; updates: when a new statement is published; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
+- [Financial statements as filed](https://t21.one/en/data/statements/): Statement of financial position, income statement, statement of changes in equity, and cash flow statement, line by line. (history: from 2011; updates: when a new statement is published; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
 - [Major shareholders](https://t21.one/en/data/major-shareholders/): Major shareholders, their holdings, the date of the latest update, and the history. (history: from 2011-06-27; updates: when the shareholder list is updated; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
 - [Board and officials](https://t21.one/en/data/board-officials/): Board members, officials, and executives, with positions and shareholdings. (updates: when the information changes; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV)
 - [Company announcements](https://t21.one/en/data/announcements/): Title, full text, tables, links, and publication date of each announcement, in Mongolian. (updates: when a new announcement is published; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
-- [Dividends](https://t21.one/en/data/dividends/): Dividends per share and in total, with the decision, record, and payment dates. (history: from 2015; updates: when a dividend is announced; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
+- [Dividends](https://t21.one/en/data/dividends/): Dividends per share and in total, with the decision, record, and payment dates. (history: from 2013; updates: when a dividend is announced; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
 - [Financial ratios](https://t21.one/en/data/financial-ratios/): Returns, margins, leverage, turnover, and growth, from the filed statements. (updates: when a new statement is published; delivery: API, MCP, Parquet, CSV)
 - [Valuation history](https://t21.one/en/data/valuation-history/): Market capitalization, P/E, P/B, and earnings per share for each trading day, from the statements published before that day. (updates: every trading day; delivery: API, MCP, Parquet, CSV)
 - [Ownership concentration](https://t21.one/en/data/ownership-concentration/): Largest holder’s share, combined shares of the top three and top five holders, and the HHI. (updates: when the shareholder list is updated; delivery: API, MCP, Parquet, CSV)
