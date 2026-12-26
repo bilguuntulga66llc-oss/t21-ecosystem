@@ -199,8 +199,8 @@ if (film) enhanceFilm(film);
 // Copy buttons on the code examples (decision 0043). Without scripts, or where the browser gives no
 // access to the clipboard, the example stays plain text to select.
 const COPY_LABELS = {
-  mn: { copy: 'Код хуулах', done: 'Хуулсан', failed: 'Текстийг сонгоод хуулна уу' },
-  en: { copy: 'Copy code', done: 'Copied', failed: 'Select the text and copy it' },
+  mn: { name: 'Код хуулах', copy: 'Хуулах', done: 'Хуулсан', failed: 'Текстийг сонгоод хуулна уу' },
+  en: { name: 'Copy code', copy: 'Copy', done: 'Copied', failed: 'Select the text and copy it' },
 };
 function enhanceCode(pre, labels) {
   const code = pre.querySelector('code');
@@ -211,25 +211,32 @@ function enhanceCode(pre, labels) {
   const button = document.createElement('button');
   button.type = 'button';
   button.className = 'copy-code';
+  button.setAttribute('aria-label', labels.name);
+  // The style sheet reads both words, so the button is as wide as the wider one from the start.
+  button.dataset.copy = labels.copy;
+  button.dataset.done = labels.done;
   button.textContent = labels.copy;
   const status = document.createElement('span');
   status.className = 'sr-only';
   status.setAttribute('role', 'status');
-  block.append(button, pre, status);
+  block.append(pre, button, status);
   let restore;
   button.addEventListener('click', async () => {
     clearTimeout(restore);
     status.textContent = '';
-    let result = labels.done;
+    let copied = true;
     try {
       await navigator.clipboard.writeText(code.textContent);
     } catch {
-      result = labels.failed;
+      copied = false;
     }
-    button.textContent = result;
-    status.textContent = result;
+    // A refused copy says what to do in a line under the code.
+    button.textContent = copied ? labels.done : labels.copy;
+    status.className = copied ? 'sr-only' : 'copy-note';
+    status.textContent = copied ? labels.done : labels.failed;
     restore = setTimeout(() => {
       button.textContent = labels.copy;
+      status.className = 'sr-only';
       status.textContent = '';
     }, 3000);
   });
