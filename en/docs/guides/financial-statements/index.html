@@ -34,7 +34,8 @@ for filing in response["data"]["financial_statements"]:
 <ul>
 <li><code>data.financial_statements</code>: the statements. <code>statements</code>: financial position, income, changes in equity, and cash flow. A file published again for the same quarter appears once.</li>
 <li><code>lines</code>: the lines of a statement. <code>label</code> is the name of the line and <code>values</code> its figures, in the order of <code>columns</code>.</li>
-<li><code>unit_multiplier</code>: the number that converts a figure to tugrik, such as <code>1000</code>. <code>null</code> when the statement gives no unit.</li>
+<li><code>unit_multiplier</code>: the number that converts a figure to tugrik, such as <code>1000</code>.</li>
+<li><code>foreign_unit</code>: the currency and multiplier of a statement that is not in tugrik.</li>
 <li><code>unreadable_columns</code>: the positions of nonnumeric cells.</li>
 <li><code>withheld_columns</code>: the positions of figures returned as null in a scanned statement.</li>
 <li><code>data.filings</code>: every published filing, duplicates included.</li>
