@@ -169,33 +169,6 @@ async function enhanceDocsSearch(form) {
   form.hidden = false;
 }
 
-// The introduction film (docs/decisions/0027-serve-the-introduction-film-from-the-site.md).
-// Without scripts its play link opens the film itself. Here the link becomes a
-// button that plays the film in place, with the browser's own controls.
-function enhanceFilm(frame) {
-  const video = frame.querySelector('video');
-  const link = frame.querySelector('a[data-film-play]');
-  if (!video || !link || !video.canPlayType('video/mp4')) return;
-  const play = document.createElement('button');
-  play.type = 'button';
-  play.className = link.className;
-  play.append(...link.childNodes);
-  link.replaceWith(play);
-  play.addEventListener(
-    'click',
-    () => {
-      video.controls = true;
-      play.remove();
-      video.focus();
-      video.play()?.catch(() => {});
-    },
-    { once: true },
-  );
-}
-
-const film = document.querySelector('[data-film]');
-if (film) enhanceFilm(film);
-
 // Copy buttons on the code examples (decision 0043). Without scripts, or where the browser gives no
 // access to the clipboard, the example stays plain text to select.
 const COPY_LABELS = {
@@ -253,28 +226,99 @@ if (docsSearch) void enhanceDocsSearch(docsSearch);
 const directory = document.querySelector('[data-directory]');
 if (directory) void enhanceDirectory(directory);
 
-// The phone menu (decision 0038): the button opens and closes the menu; Escape closes it and
-// returns focus to the button. On wider screens the menu is always shown and the button hidden.
-function enhanceMenu(header) {
-  const button = header.querySelector('.menu-button');
-  const nav = header.querySelector('#site-nav');
-  if (!button || !nav) return;
-  const set = (open) => {
-    header.classList.toggle('menu-open', open);
+const header = document.querySelector('.top');
+if (header) {
+  const button = header.querySelector('.menu');
+  function menu(open) {
+    header.classList.toggle('expanded', open);
     button.setAttribute('aria-expanded', String(open));
-  };
-  button.addEventListener('click', () => set(button.getAttribute('aria-expanded') !== 'true'));
-  header.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && header.classList.contains('menu-open')) {
-      set(false);
+  }
+  button.addEventListener('click', () => menu(!header.classList.contains('expanded')));
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && header.classList.contains('expanded')) {
+      menu(false);
       button.focus();
     }
   });
-  matchMedia('(min-width: 701px)').addEventListener('change', (event) => {
-    if (event.matches) set(false);
+  for (const type of ['click', 'focusin'])
+    document.addEventListener(type, (event) => {
+      if (!header.contains(event.target)) menu(false);
+    });
+  matchMedia('(min-width:1001px)').addEventListener('change', () => menu(false));
+}
+const film = document.querySelector('dialog');
+if (film) {
+  const video = film.querySelector('video');
+  const watch = document.querySelector('.watch');
+  watch.addEventListener('click', () => {
+    film.showModal();
+    video.focus();
+    video.play().catch(() => {
+      if (film.open) video.focus();
+    });
+  });
+  film.addEventListener('close', () => {
+    video.pause();
+    watch.focus();
+  });
+  film.addEventListener('click', (e) => {
+    if (e.target === film) film.close();
   });
 }
+const input = document.querySelector('.finder search input, .filter input');
+if (input) {
+  const fold = (v) => v.normalize('NFC').toLowerCase().trim();
+  const sections = [...document.querySelectorAll('.topic,#directory .data-section')].map(
+    (node) => ({
+      node,
+      initial: node.open,
+      items: [...node.querySelectorAll('[data-terms]')].map((li) => [li, fold(li.dataset.terms)]),
+    }),
+  );
+  const missing = document.querySelector('.empty,.no-match');
+  function apply() {
+    const query = fold(input.value),
+      tokens = query.split(/\s+/);
+    let found = false;
+    for (const group of sections) {
+      let show = false;
+      for (const [li, terms] of group.items) {
+        li.hidden = !tokens.every((word) => terms.includes(word));
+        if (!li.hidden) show = true;
+      }
+      group.node.hidden = !show;
+      if (group.node.tagName === 'DETAILS') group.node.open = query ? show : group.initial;
+      if (show) found = true;
+    }
+    missing.hidden = found;
+  }
+  input.closest('search').hidden = false;
+  input.addEventListener('input', apply);
+  input.addEventListener('keydown', (event) => {
+    if (event.isComposing) return;
+    if (event.key === 'Enter' && input.value.trim()) {
+      document.querySelector('[data-terms]:not([hidden]) a')?.click();
+    } else if (event.key === 'Escape') {
+      input.value = '';
+      apply();
+    }
+  });
+  window.addEventListener('pageshow', apply);
+  apply();
+}
 
-const header = document.querySelector('.site-header');
-if (header) enhanceMenu(header);
-
+// Keep the source text and the copy control separate on narrow screens.
+for (const block of document.querySelectorAll('.code-block')) {
+  const sample = block.querySelector('code').textContent.trimStart();
+  for (const [rule, label] of [
+    [/^from t21 /, 'Python'],
+    [/^\{/, 'JSON'],
+    [/^\[mcp_servers\./, 'TOML'],
+    [/^(curl|export|python3)\s/, 'Shell'],
+  ]) {
+    if (rule.test(sample)) {
+      block.dataset.syntax = label;
+      break;
+    }
+  }
+}

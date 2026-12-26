@@ -4,6 +4,13 @@
 
 The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/).
 
+## Mongolian market data
+
+- [Өгөгдлийн каталог](https://t21.one/data/) · [Data catalog](https://t21.one/en/data/). Exchange prices, company financial statements, ownership, and dividends. Official statistics from the National Statistics Office of Mongolia.
+- [Financial statements](https://t21.one/en/docs/guides/financial-statements/). Read statement lines and verify the original document using its source URL and SHA-256 hash.
+- [Historical valuations](https://t21.one/en/docs/guides/valuation-history/). Trace P/E and P/B to the price and statements used on the trading day. The inputs endpoint provides the calculation inputs and result together.
+- [MCP guide](https://t21.one/en/docs/guides/mcp/). Connect an AI assistant to the public catalog and official statistics without an API key.
+
 ## Interfaces
 
 - T21 API: `https://api.t21.one`. REST API, JSON responses.
@@ -31,7 +38,7 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - [Error codes](https://t21.one/en/docs/errors/): Cause and fix of every error code.
 - [Download dataset files](https://t21.one/en/docs/guides/dataset-files/): Full history of a dataset as Parquet or CSV.
 - [Point-in-time](https://t21.one/en/docs/concepts/point-in-time/): The data as it was known on a given date.
-- [Provenance](https://t21.one/en/docs/concepts/provenance/): Source, original file, SHA-256, and retrieval time of each figure.
+- [Provenance](https://t21.one/en/docs/concepts/provenance/): Source URL and SHA-256 hash for a financial statement, and retrieval times.
 - [Data quality](https://t21.one/en/docs/concepts/data-quality/): Price row checks, and null and zero values.
 - [Data integrity](https://t21.one/en/docs/concepts/data-integrity/): SHA-256, correction history, transparency log, and statement reconciliation.
 - [Data contracts](https://t21.one/en/docs/concepts/data-contracts/): Response structure, pagination, and versions.
