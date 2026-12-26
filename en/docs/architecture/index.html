@@ -8,8 +8,7 @@
   <form class="docs-search" role="search" data-docs-search data-index="en" hidden><label class="sr-only" for="docs-q">Search the documentation</label><input id="docs-q" name="q" type="search" placeholder="Search" maxlength="80" autocomplete="off"><p class="sr-only" data-search-status role="status" aria-live="polite"></p><ul class="docs-results" data-results hidden></ul></form>
   <nav class="docs-nav" aria-label="Documentation"><a class="docs-nav-home" href="/en/docs/">Documentation</a><ul><li class="docs-nav-single"><a href="/en/docs/get-started/">Get started</a></li><li><span class="docs-nav-group">Guides</span><ul><li><a href="/en/docs/guides/price-history/">Get price history</a></li><li><a href="/en/docs/guides/financial-statements/">Get financial statements</a></li><li><a href="/en/docs/guides/valuation-history/">Verify a historical valuation</a></li><li><a href="/en/docs/guides/ownership/">Get ownership data</a></li><li><a href="/en/docs/guides/official-statistics/">Get official statistics</a></li><li><a href="/en/docs/guides/dataset-files/">Download dataset files</a></li><li><a href="/en/docs/guides/mcp/">Connect over MCP</a></li></ul></li><li><span class="docs-nav-group">Data standards</span><ul><li><a href="/en/docs/architecture/" aria-current="page">Architecture</a></li><li><a href="/en/docs/point-in-time/">Point-in-time</a></li><li><a href="/en/docs/provenance/">Provenance</a></li><li><a href="/en/docs/data-quality/">Data quality</a></li><li><a href="/en/docs/data-integrity/">Data integrity</a></li><li><a href="/en/docs/data-contracts/">Data contracts</a></li></ul></li><li class="docs-nav-single"><a href="/en/docs/access/">Access</a></li><li class="docs-nav-single"><a href="/en/docs/data-catalog/">Data catalog</a></li><li><span class="docs-nav-group">Reference</span><ul><li><a href="https://api.t21.one/docs">API reference <span aria-hidden="true">↗</span></a></li><li><a href="/en/docs/errors/">Error codes</a></li><li><a href="/en/docs/changelog/">Changelog</a></li></ul></li></ul></nav>
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Breadcrumb"><a href="/en/docs/">Documentation</a> <span aria-hidden="true">/</span> Data standards <span aria-hidden="true">/</span> <span aria-current="page">Architecture</span></nav><div class="docs-title"><h1>Architecture</h1></div>
-  <p class="doc-intro">T21 stores data from its sources and delivers it to your system through the API and MCP. You create the API key for access on the Developer Platform.</p>
-<figure class="doc-figure">
+  <figure class="doc-figure">
 <div class="doc-figure-scroll" role="region" tabindex="0" aria-label="Diagram, scrolls horizontally"><svg class="arch" viewBox="0 0 880 330" role="img" aria-labelledby="arch-title arch-desc">
 <title id="arch-title">T21 components and data flow</title>
 <desc id="arch-desc">T21 stores data from the sources and delivers it through the T21 API and MCP. Your system calls the T21 API and MCP with an API key. T21 checks the key with the Developer Platform.</desc>
@@ -40,12 +39,11 @@
 <line class="arch-line arch-dashed" x1="620" y1="50" x2="470" y2="108" marker-end="url(#arch-arrow)"/>
 <text class="arch-note arch-end" x="560" y="40">API key check</text>
 </svg></div>
-<figcaption>Data from the sources reaches your system through T21.</figcaption>
 </figure>
 <h2>Components</h2>
 <p>On the Developer Platform you open a project and create an API key. The scopes of the key set the data it can get. You also download the Python client there.</p>
 <p>The T21 API delivers the data over REST and checks your API key with the Developer Platform.</p>
-<p>AI agents get the data through MCP. Public MCP (Streamable HTTP) needs no API key. Authenticated MCP (Streamable HTTP, SSE) needs an API key and is part of Pro and Enterprise.</p>
+<p>Public MCP (Streamable HTTP) needs no API key. Authenticated MCP (Streamable HTTP, SSE) needs an API key and is part of Pro and Enterprise.</p>
 <h2>Stored data</h2>
 <p>The API answers your requests from stored data, so you get the data even when a source is unavailable.</p></article>
 </div></main>

@@ -360,7 +360,7 @@
   scrollbar-width: thin;
 }
 .inner .docs-nav a {
-  padding: 8px 12px;
+  padding: 7px 12px;
 }
 .inner .docs-nav a[aria-current] {
   font-weight: 550;
@@ -402,18 +402,21 @@
 }
 .inner .doc-index {
   gap: 0;
+  padding: 0;
+  list-style: none;
 }
-.inner .doc-index div {
+.inner .doc-index li {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
   gap: 16px;
+  margin: 0;
   padding: 18px 0;
   border-top: 1px solid var(--line);
 }
-.inner .doc-index dd {
-  margin: 0;
+.inner .doc-index span {
+  color: var(--muted);
 }
-.inner .doc-index dt a {
+.inner .doc-index a {
   color: var(--blue);
   font-weight: 550;
 }
@@ -456,6 +459,9 @@
 }
 .inner .developer-layout h2 {
   font-weight: 550;
+}
+.inner .about p + h3 {
+  margin-top: 24px;
 }
 .inner .about-identity {
   max-width: 58ch;
@@ -652,10 +658,11 @@
   .filter label {
     min-height: 55px;
   }
-  .inner .doc-index div {
+  .inner .doc-index li {
     display: block;
   }
-  .inner .doc-index dd {
+  .inner .doc-index span {
+    display: block;
     margin-top: 7px;
   }
   .inner .docs-nav {

@@ -110,11 +110,6 @@
   margin-top: 22px;
   color: var(--blue);
 }
-.t21 .proof .textlink {
-  display: flex;
-  width: fit-content;
-  font-size: 15px;
-}
 .proof-link {
   display: block;
 }
@@ -146,13 +141,6 @@
   font-size: clamp(21px, 1.66vw, 26px);
   letter-spacing: -0.035em;
   line-height: 1.22;
-}
-.proof-link p {
-  font-size: clamp(16px, 1.15vw, 18px);
-  margin-top: 8px;
-  line-height: 1.55;
-  max-width: 37em;
-  margin-right: 24px;
 }
 .finder {
   scroll-margin-top: 14px;
@@ -295,12 +283,6 @@
   padding: 23px 24px 0 0;
   line-height: 1.35;
   min-height: 55px;
-}
-.method span {
-  display: block;
-  color: var(--sub);
-  font-size: 15px;
-  margin-top: 10px;
 }
 .method .i,
 .t21 .companion .i {
@@ -478,9 +460,6 @@
   .t21 .textlink {
     font-size: 14px;
   }
-  .proof-link p {
-    font-size: 15px;
-  }
   .t21 .proof-link h3 {
     font-size: 20px;
   }
@@ -579,15 +558,8 @@
     font-size: clamp(26px, 6.9vw, 32px);
   }
   .proof .watch {
-    margin-top: 18px;
+    margin: 18px 0 32px;
     font-size: 14px;
-  }
-  .t21 .proof .textlink {
-    margin-bottom: 32px;
-    font-size: 14px;
-  }
-  .proof-link p {
-    margin-right: 12px;
   }
   .finder {
     display: block;
@@ -623,10 +595,6 @@
   .method {
     padding: 17px 30px 17px 0;
     border-color: #cad2df;
-  }
-  .method span {
-    margin-top: 5px;
-    font-size: 14px;
   }
   .t21 .method h3 {
     font-size: 19px;
@@ -764,8 +732,8 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 9px;
-  padding-inline: clamp(18px, 2.5vw, 40px) 20px;
-  font-size: clamp(16px, 1.18vw, 19px);
+  padding-inline: clamp(18px, 2.5vw, 40px) 8px;
+  font-size: clamp(16px, 1.18vw, 18.4px);
   line-height: 1.32;
   letter-spacing: -0.024em;
   font-weight: 500;
