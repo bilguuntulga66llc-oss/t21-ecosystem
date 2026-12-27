@@ -106,10 +106,11 @@ async function enhanceDocsSearch(form) {
   }
   const english = form.dataset.index === 'en';
   const noResults = english ? 'No results' : 'Илэрц олдсонгүй';
-  const fold = (text) => String(text).toLocaleLowerCase(english ? 'en' : 'mn');
+  const fold = (text) => String(text).normalize('NFC').toLocaleLowerCase(english ? 'en' : 'mn');
   const entries = index.map((entry) => ({
     ...entry,
     titleKey: fold(entry.title),
+    terms: (entry.terms ?? []).map(fold),
     headingKey: fold(entry.headings.join(' ')),
     textKey: fold(entry.text),
   }));
@@ -124,10 +125,15 @@ async function enhanceDocsSearch(form) {
     const phrase = words.join(' ');
     const scored = [];
     for (const entry of entries) {
-      let score = entry.titleKey.includes(phrase) ? 6 : entry.headingKey.includes(phrase) ? 4 : entry.textKey.includes(phrase) ? 2 : 0;
+      let score = 0;
+      if (entry.titleKey === phrase) score = 12;
+      else if (entry.terms.includes(phrase)) score = 10;
+      else if (entry.titleKey.includes(phrase)) score = 6;
+      else if (entry.headingKey.includes(phrase)) score = 4;
+      else if (entry.textKey.includes(phrase)) score = 2;
       for (const word of words) {
         if (entry.titleKey.includes(word)) score += 3;
-        else if (entry.headingKey.includes(word)) score += 2;
+        else if (entry.headingKey.includes(word) || entry.terms.some((term) => term.includes(word))) score += 2;
         else if (entry.textKey.includes(word)) score += 1;
         else { score = -1; break; }
       }
@@ -247,9 +253,16 @@ if (header) {
   matchMedia('(min-width:1001px)').addEventListener('change', () => menu(false));
 }
 const film = document.querySelector('dialog');
-if (film) {
+const filmLink = document.querySelector('a.watch');
+if (filmLink && film && typeof film.showModal === 'function') {
   const video = film.querySelector('video');
-  const watch = document.querySelector('.watch');
+  // Keep the native file link until the in-page player is available.
+  const watch = document.createElement('button');
+  watch.type = 'button';
+  watch.className = filmLink.className;
+  watch.setAttribute('aria-haspopup', 'dialog');
+  watch.append(...filmLink.childNodes);
+  filmLink.replaceWith(watch);
   watch.addEventListener('click', () => {
     film.showModal();
     video.focus();
@@ -267,7 +280,7 @@ if (film) {
 }
 const input = document.querySelector('.finder search input, .filter input');
 if (input) {
-  const fold = (v) => v.normalize('NFC').toLowerCase().trim();
+  const fold = (v) => v.normalize('NFC').toLowerCase().trim().replace(/\s+/g, ' ');
   const sections = [...document.querySelectorAll('.topic,#directory .data-section')].map(
     (node) => ({
       node,
@@ -276,14 +289,36 @@ if (input) {
     }),
   );
   const missing = document.querySelector('.empty,.no-match');
+  const finder = input.closest('.finder-head');
+  const files = document.querySelector('.file-summary a, .methods a[href$="/guides/dataset-files/"]');
+  // The catalog already shows the download guide above its filter.
+  // On the home page the same destination is below the entire catalog.
+  const shortcut = finder && files ? document.createElement('a') : null;
+  if (shortcut) {
+    shortcut.className = 'textlink file-shortcut';
+    shortcut.textContent = finder.dataset.filesLabel;
+    shortcut.href = files.href;
+  }
+  let fileQuery = false;
   function apply() {
     const query = fold(input.value),
       tokens = query.split(/\s+/);
+    fileQuery = /^(parquet|csv|backtest(?:ing)?|файл татах|(?:bulk )?download)$/.test(query);
+    if (shortcut) {
+      if (fileQuery) finder.after(shortcut);
+      else shortcut.remove();
+    }
+    const marker = '|' + query + '|';
+    const exact = query && sections.some((group) =>
+      group.items.some(([, terms]) => terms.includes(marker)),
+    );
     let found = false;
     for (const group of sections) {
       let show = false;
       for (const [li, terms] of group.items) {
-        li.hidden = !tokens.every((word) => terms.includes(word));
+        li.hidden = exact
+          ? !terms.includes(marker)
+          : !tokens.every((word) => terms.includes(word));
         if (!li.hidden) show = true;
       }
       group.node.hidden = !show;
@@ -297,7 +332,8 @@ if (input) {
   input.addEventListener('keydown', (event) => {
     if (event.isComposing) return;
     if (event.key === 'Enter' && input.value.trim()) {
-      document.querySelector('[data-terms]:not([hidden]) a')?.click();
+      const target = fileQuery && files ? files : document.querySelector('[data-terms]:not([hidden]) a');
+      target?.click();
     } else if (event.key === 'Escape') {
       input.value = '';
       apply();

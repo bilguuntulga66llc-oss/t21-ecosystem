@@ -358,6 +358,7 @@ dialog video {
   border-top: 1px solid var(--rule);
   padding-block: 17px;
 }
+.sheets .mono,
 .routes span {
   color: var(--link);
   font-size: 13px;
@@ -648,11 +649,6 @@ body [hidden] {
     display: none;
   }
 }
-@media (scripting: none) {
-  .watch {
-    display: none;
-  }
-}
 @media (prefers-reduced-motion: reduce) {
   *,
   *::after,
@@ -660,4 +656,18 @@ body [hidden] {
     transition: none !important;
     scroll-behavior: auto !important;
   }
+}
+
+.count-value {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.count-mark {
+  display: inline-block;
+  font-size: 0.8em;
+  line-height: 1;
+  margin-inline: 0.06em;
+  vertical-align: 0.13em;
+  font-weight: 600;
+  letter-spacing: normal;
 }

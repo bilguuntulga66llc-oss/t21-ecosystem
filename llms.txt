@@ -1,14 +1,16 @@
 # T21
 
-> T21 is a financial data platform for Mongolia. It brings data from official sources into one standard model and delivers it to financial institutions, researchers, and software developers.
+> T21 is a financial data platform for Mongolia. It delivers capital market, company financials, ownership, and macroeconomic data through a REST API, a Python client, and MCP.
 
 The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/).
 
 ## Mongolian market data
 
-- [Өгөгдлийн каталог](https://t21.one/data/) · [Data catalog](https://t21.one/en/data/). Exchange prices, company financial statements, ownership, and dividends. Official statistics from the National Statistics Office of Mongolia.
-- [Financial statements](https://t21.one/en/docs/guides/financial-statements/). Read statement lines and verify the original document using its source URL and SHA-256 hash.
-- [Historical valuations](https://t21.one/en/docs/guides/valuation-history/). Trace P/E and P/B to the price and statements used on the trading day. The inputs endpoint provides the calculation inputs and result together.
+- [Өгөгдлийн каталог](https://t21.one/data/) · [Data catalog](https://t21.one/en/data/). Exchange prices, company financial statements, ownership, and dividends. Sources include exchanges, securities issuers, and Mongolia’s National Statistics Office.
+- [Securities](https://api.t21.one/v1/coverage) and [financial reports](https://api.t21.one/v1/coverage/census). Public coverage counts.
+- [Хувьцааны түүхэн ханш](https://t21.one/docs/guides/price-history/) · [Historical stock prices](https://t21.one/en/docs/guides/price-history/). Daily prices for Mongolian securities since 1999. Use traded or split-adjusted prices.
+- [Санхүүгийн тайлан](https://t21.one/docs/guides/financial-statements/) · [Financial statements](https://t21.one/en/docs/guides/financial-statements/). Read statement lines and verify the original document using its source URL and SHA-256 hash.
+- [Үнэлгээний түүх](https://t21.one/docs/guides/valuation-history/) · [Historical valuations](https://t21.one/en/docs/guides/valuation-history/). Trace P/E and P/B to the price and statements used on the trading day. The inputs endpoint provides the calculation inputs and result together.
 - [MCP guide](https://t21.one/en/docs/guides/mcp/). Connect an AI assistant to the public catalog and official statistics without an API key.
 
 ## Interfaces
@@ -22,26 +24,28 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - Public MCP (Streamable HTTP): `https://mcp.t21.one/mcp`. National Statistics Office tables and the dataset catalog. No API key required.
 - Authenticated MCP (Streamable HTTP): `https://mcp.t21.one/mcp/authenticated`. Tools for AI agents. Requires an API key with the scope of each tool, on the Pro or Enterprise plan.
 - Authenticated MCP (SSE): `https://mcp.t21.one/sse`. Tools for AI agents. Requires an API key with the scope of each tool, on the Pro or Enterprise plan.
-- [Dataset catalog](https://t21.one/docs/datasets.json): Every dataset as DCAT JSON-LD.
+- [Dataset pages](https://t21.one/docs/datasets.json): DCAT JSON-LD for the datasets published on this site.
+- [API catalog](https://api.t21.one/v1/datasets): All datasets and their access requirements.
 
 ## Access
 
-- National Statistics Office tables ([list](https://api.t21.one/v1/macro/statistics)) and the [dataset catalog](https://api.t21.one/v1/datasets) need no API key.
-- Other data needs an API key from the Developer Platform, sent as `Authorization: Bearer <API key>` or `x-api-key: <API key>`. The Open plan is free. Plans: https://t21.one/en/pricing/
+- The API catalog, dataset file lists, and [National Statistics Office tables](https://api.t21.one/v1/macro/statistics) and files need no API key.
+- [Dataset files](https://t21.one/en/docs/guides/dataset-files/): Samples require `open:read`. Full files require `files:read`.
+- For authenticated requests, send a Developer Platform API key as `Authorization: Bearer <API key>` or `x-api-key: <API key>`. The Open plan is free. Plans: https://t21.one/en/pricing/
 
-## Data standards and reference
+## Concepts and reference
 
-- [Documentation (English)](https://t21.one/en/docs/): Get started, guides, data standards, access, data catalog, and changelog.
+- [Documentation (English)](https://t21.one/en/docs/): Get started, guides, concepts, access, data catalog, and changelog.
 - [Get started](https://t21.one/en/docs/get-started/): API key, first request with curl and Python, and MCP.
-- [Architecture](https://t21.one/en/docs/architecture/): The path of data from its source to your system, and the role of an API key.
+- [Architecture](https://t21.one/en/docs/concepts/architecture/): How data reaches your system, and how an API key is checked.
 - [Access](https://t21.one/en/docs/access/): API keys, scopes, plans, and rate limits.
 - [Error codes](https://t21.one/en/docs/errors/): Cause and fix of every error code.
-- [Download dataset files](https://t21.one/en/docs/guides/dataset-files/): Full history of a dataset as Parquet or CSV.
-- [Point-in-time](https://t21.one/en/docs/point-in-time/): The data of a past date as it was known then.
-- [Provenance](https://t21.one/en/docs/provenance/): How to trace a figure to its original document by file URL, SHA-256, and retrieval time.
-- [Data quality](https://t21.one/en/docs/data-quality/): The status of a price row, null and zero, and the status of the data.
-- [Data integrity](https://t21.one/en/docs/data-integrity/): SHA-256, correction history, transparency log, and statement reconciliation.
-- [Data contracts](https://t21.one/en/docs/data-contracts/): Response structure, pagination, and versions.
+- [Өгөгдлийг файлаар татах](https://t21.one/docs/guides/dataset-files/) · [Download dataset files](https://t21.one/en/docs/guides/dataset-files/): 19+ datasets, 1,000,000+ rows in Parquet and CSV for quantitative research, backtesting, and machine learning. Daily prices since 1999. Financial statements since 2011. Total returns include dividends. Daily valuations use only statements published before the trading day.
+- [Point-in-time](https://t21.one/en/docs/concepts/point-in-time/): The data as it was known on a given date.
+- [Data provenance](https://t21.one/en/docs/concepts/provenance/): Source URL and SHA-256 hash for a financial statement, and retrieval times.
+- [Data quality](https://t21.one/en/docs/concepts/data-quality/): Price row checks, and null and zero values.
+- [Data integrity](https://t21.one/en/docs/concepts/data-integrity/): SHA-256, correction history, transparency log, and statement reconciliation.
+- [Data contracts](https://t21.one/en/docs/concepts/data-contracts/): Response structure, pagination, and versions.
 - [Data catalog](https://t21.one/en/docs/data-catalog/): Endpoints and scope of each kind of data.
 
 ## Listings and directories
