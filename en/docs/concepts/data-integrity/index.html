@@ -10,7 +10,7 @@
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Breadcrumb"><a href="/en/docs/">Documentation</a> <span aria-hidden="true">/</span> Concepts <span aria-hidden="true">/</span> <span aria-current="page">Data integrity</span></nav><div class="docs-title"><h1>Data integrity</h1></div>
   <h2>Checks</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Check</th><th scope="col">Meaning</th></tr></thead><tbody>
-<tr><td data-label="Check">SHA-256</td><td data-label="Meaning">The content of every response is verified with its SHA-256.</td></tr>
+<tr><td data-label="Check">SHA-256</td><td data-label="Meaning">Content is stored with its SHA-256.</td></tr>
 <tr><td data-label="Check">Correction history</td><td data-label="Meaning">Original and corrected values are both kept.</td></tr>
 <tr><td data-label="Check">Transparency log</td><td data-label="Meaning">The log commits data to a Merkle tree.</td></tr>
 </tbody></table></div>
@@ -23,7 +23,7 @@
 <p>The proofs follow RFC 9162. These endpoints need no API key.</p>
 <h2>Statement reconciliation</h2>
 <p><code>GET /v1/companies/{symbol}/statement-reconciliation</code> returns both values and the difference for each figure that a financial statement and the quarterly summary share.</p>
-<p><code>GET /v1/statement-reconciliation</code> returns the number of matching and differing figures, and the differences, for each company.</p>
+<p><code>GET /v1/statement-reconciliation</code> returns the number of matching and differing figures, and the differences, for each company with the same period in both.</p>
 <p>Both requests require the <code>analytics:read</code> scope.</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>

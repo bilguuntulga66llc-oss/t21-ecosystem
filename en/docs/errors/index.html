@@ -22,13 +22,13 @@
 <ul>
 <li><code>code</code>: stable within <code>/v1/</code>.</li>
 <li><code>detail</code>: the wording can change.</li>
-<li><code>errors</code>: the <code>parameter</code>, <code>code</code>, and <code>detail</code> of each error.</li>
+<li><code>errors</code>: the <code>parameter</code>, <code>code</code>, and <code>detail</code> of each invalid parameter. Some errors omit it.</li>
 </ul>
 <h2>Retries</h2>
 <p>After HTTP 429, 502, 503, or 504, wait for the time in the <code>Retry-After</code> header and send the request again. Without the header, wait longer after each attempt. By default, the Python client retries up to twice if the wait is at most 60 seconds. For other 4xx errors, correct the request.</p>
 <h2>Requests</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Code</th><th scope="col">HTTP</th><th scope="col">Meaning</th></tr></thead><tbody>
-<tr><td data-label="Code"><span id="invalid_parameter"></span><code>invalid_parameter</code></td><td data-label="HTTP">422</td><td data-label="Meaning">A parameter is missing or its value is not valid. <code>detail</code> and <code>errors</code> give the reason.</td></tr>
+<tr><td data-label="Code"><span id="invalid_parameter"></span><code>invalid_parameter</code></td><td data-label="HTTP">422</td><td data-label="Meaning">A parameter is missing or its value is not valid. <code>errors</code> gives the reason, or <code>detail</code> if <code>errors</code> is absent.</td></tr>
 <tr><td data-label="Code"><span id="unknown_parameter"></span><code>unknown_parameter</code></td><td data-label="HTTP">422</td><td data-label="Meaning">The endpoint has no such parameter. Check the name in the API reference.</td></tr>
 <tr><td data-label="Code"><span id="invalid_cursor"></span><code>invalid_cursor</code></td><td data-label="HTTP">422</td><td data-label="Meaning">The cursor is invalid or belongs to another request. Pass <code>data.next_cursor</code> unchanged. Only <code>limit</code> can change.</td></tr>
 <tr><td data-label="Code"><span id="invalid_request"></span><code>invalid_request</code></td><td data-label="HTTP">400, 422</td><td data-label="Meaning">The request is malformed or lacks a required field. Compare it with the API reference.</td></tr>

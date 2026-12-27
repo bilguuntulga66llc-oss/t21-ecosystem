@@ -22,13 +22,13 @@
 <ul>
 <li><code>code</code>: <code>/v1/</code> хувилбарт өөрчлөгдөхгүй.</li>
 <li><code>detail</code>: бичвэр нь өөрчлөгдөж болно.</li>
-<li><code>errors</code>: алдаа бүрийн <code>parameter</code>, <code>code</code>, <code>detail</code>.</li>
+<li><code>errors</code>: буруу параметр бүрийн <code>parameter</code>, <code>code</code>, <code>detail</code>. Зарим алдаанд байхгүй.</li>
 </ul>
 <h2>Дахин илгээх</h2>
 <p>HTTP 429, 502, 503, 504 алдаанд <code>Retry-After</code> <span class="whole">header-т</span> заасан секундийн дараа дахин илгээнэ. Header байхгүй бол оролдлого бүрийн хүлээх хугацааг уртасгана. Хүлээх хугацаа 60 секундээс хэтрээгүй бол Python client анхдагч тохиргоогоор хоёр хүртэл удаа дахин илгээнэ. Бусад 4xx алдаанд хүсэлтээ засна.</p>
 <h2>Хүсэлт</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Код</th><th scope="col">HTTP</th><th scope="col">Тайлбар</th></tr></thead><tbody>
-<tr><td data-label="Код"><span id="invalid_parameter"></span><code>invalid_parameter</code></td><td data-label="HTTP">422</td><td data-label="Тайлбар">Параметр дутуу эсвэл утга нь буруу. Шалтгааныг <code>detail</code>, <code>errors</code> буцаана.</td></tr>
+<tr><td data-label="Код"><span id="invalid_parameter"></span><code>invalid_parameter</code></td><td data-label="HTTP">422</td><td data-label="Тайлбар">Параметр дутуу эсвэл утга нь буруу. Шалтгааныг <code>errors</code>, байхгүй бол <code>detail</code> буцаана.</td></tr>
 <tr><td data-label="Код"><span id="unknown_parameter"></span><code>unknown_parameter</code></td><td data-label="HTTP">422</td><td data-label="Тайлбар"><span class="whole">Endpoint-д</span> ийм параметр байхгүй. Нэрийг API лавлахаас шалгана.</td></tr>
 <tr><td data-label="Код"><span id="invalid_cursor"></span><code>invalid_cursor</code></td><td data-label="HTTP">422</td><td data-label="Тайлбар">Cursor хүчингүй эсвэл өөр хүсэлтийнх. Өмнөх хариуны <code>data.next_cursor</code> утгыг өөрчлөлгүй дамжуулна. Зөвхөн <code>limit</code> утгыг өөрчилж болно.</td></tr>
 <tr><td data-label="Код"><span id="invalid_request"></span><code>invalid_request</code></td><td data-label="HTTP">400, 422</td><td data-label="Тайлбар">Хүсэлтийн бүтэц буруу эсвэл шаардлагатай талбар дутуу. API лавлахтай тулгана.</td></tr>

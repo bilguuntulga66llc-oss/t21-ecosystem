@@ -11,20 +11,21 @@
   <h2>Price row status</h2>
 <p><code>quality.reasons</code> returns the reasons when the status is not <code>pass</code>.</p>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><caption><code>quality.status</code></caption><thead><tr><th scope="col">Status</th><th scope="col">Meaning</th></tr></thead><tbody>
-<tr><td data-label="Status"><code>pass</code></td><td data-label="Meaning">Prices and volume are complete and consistent.</td></tr>
+<tr><td data-label="Status"><code>pass</code></td><td data-label="Meaning">Prices and volume are complete.</td></tr>
 <tr><td data-label="Status"><code>no_trade</code></td><td data-label="Meaning">The security did not trade that day.</td></tr>
 <tr><td data-label="Status"><code>review_required</code></td><td data-label="Meaning">A value is missing, invalid, or inconsistent.</td></tr>
 </tbody></table></div>
 <h2>Missing values</h2>
 <p>If a calculated figure is <code>null</code>, <code>nulls</code> returns the reason.</p>
-<h2>Status of the data</h2>
+<h2>Requests to the source</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><caption><code>source_read.status</code></caption><thead><tr><th scope="col">Status</th><th scope="col">Meaning</th></tr></thead><tbody>
 <tr><td data-label="Status"><code>ok</code></td><td data-label="Meaning">The data was retrieved from the source.</td></tr>
-<tr><td data-label="Status"><code>source_error</code></td><td data-label="Meaning">The source returned no data.</td></tr>
-<tr><td data-label="Status"><code>never_read</code></td><td data-label="Meaning">There is no data.</td></tr>
+<tr><td data-label="Status"><code>source_error</code></td><td data-label="Meaning">All requests to the source failed.</td></tr>
+<tr><td data-label="Status"><code>never_read</code></td><td data-label="Meaning">No request was sent to the source.</td></tr>
 </tbody></table></div>
+<p>With <code>observed_by</code>, only requests up to that time count.</p>
 <h2>Price history checks</h2>
-<p><code>GET /v1/securities/{symbol}/price-integrity</code> returns missing dates, duplicate dates, and rows with missing or invalid values.</p></article>
+<p><code>GET /v1/securities/{symbol}/price-integrity</code> returns weekdays without a row, duplicate dates, and rows with missing or invalid values.</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
  <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Plans</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

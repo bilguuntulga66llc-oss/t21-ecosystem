@@ -29,13 +29,13 @@ for holder in ownership["entities"]:
 </tbody></table></div>
 <h2>Хариу</h2>
 <ul>
-<li><code>data.ownership.entities</code>: бүх эзэмшигч.</li>
+<li><code>data.ownership.entities</code>: жагсаалтын бүх эзэмшигч.</li>
 <li><code>data.ownership.top_holders</code>: хувиар буурах дарааллаар. Open түвшинд <code>[]</code> буцаана.</li>
 <li><code>data.ownership.hhi</code>: Херфиндаль-Хиршманы индекс, 0–10,000, жагсаалтын эзэмшигчдээр.</li>
 </ul>
-<p>Open түвшинд төвлөрлийн үзүүлэлт <code>null</code> буцаана. Зөвхөн төвлөрөл: <code>GET /v1/companies/{symbol}/ownership-concentration</code>, <code>analytics:read</code> scope.</p>
+<p>Open түвшинд, мөн хувь дутуу эсвэл зөрүүтэй бол төвлөрлийн үзүүлэлт <code>null</code> буцаана. Зөвхөн төвлөрөл: <code>GET /v1/companies/{symbol}/ownership-concentration</code>, <code>analytics:read</code> scope.</p>
 <h2>Түүх</h2>
-<p><code>GET /v1/companies/{symbol}/shareholders/history</code>: огноо бүрд тухайн өдөр хувь нь шинэчлэгдсэн эзэмшигчид багтана. <code>as_of</code> өгвөл <code>data.holders_as_of</code> эзэмшигч бүрийн тухайн өдрийн байдлаарх сүүлийн мэдээллийг буцаана.</p>
+<p><code>GET /v1/companies/{symbol}/shareholders/history</code>: огноо бүрд тухайн өдөр хувь нь шинэчлэгдсэн эзэмшигчид багтана. <code>as_of</code> өгвөл <code>data.holders_as_of</code> нэр нь тодорхой эзэмшигч бүрийн тухайн өдрийн байдлаарх сүүлийн мэдээллийг буцаана.</p>
 <p><code>GET /v1/companies/{symbol}/shareholders/changes</code> одоогийн жагсаалт, түүх, өөрчлөлтийг хамт буцаана. Хоёр хүсэлт <code>ownership:read</code> scope шаардана.</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
