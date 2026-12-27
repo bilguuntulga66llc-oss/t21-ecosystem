@@ -9,14 +9,14 @@
   <nav class="docs-nav" aria-label="Documentation"><a class="docs-nav-home" href="/en/docs/">Documentation</a><ul><li class="docs-nav-single"><a href="/en/docs/get-started/">Get started</a></li><li><span class="docs-nav-group">Guides</span><ul><li><a href="/en/docs/guides/price-history/">Get price history</a></li><li><a href="/en/docs/guides/financial-statements/">Get financial statements</a></li><li><a href="/en/docs/guides/valuation-history/">Verify a historical valuation</a></li><li><a href="/en/docs/guides/ownership/">Get ownership data</a></li><li><a href="/en/docs/guides/official-statistics/">Get official statistics</a></li><li><a href="/en/docs/guides/dataset-files/">Download dataset files</a></li><li><a href="/en/docs/guides/mcp/" aria-current="page">Connect over MCP</a></li></ul></li><li><span class="docs-nav-group">Concepts</span><ul><li><a href="/en/docs/concepts/architecture/">Architecture</a></li><li><a href="/en/docs/concepts/point-in-time/">Point-in-time</a></li><li><a href="/en/docs/concepts/provenance/">Data provenance</a></li><li><a href="/en/docs/concepts/data-quality/">Data quality</a></li><li><a href="/en/docs/concepts/data-integrity/">Data integrity</a></li><li><a href="/en/docs/concepts/data-contracts/">Data contracts</a></li></ul></li><li class="docs-nav-single"><a href="/en/docs/access/">Access</a></li><li class="docs-nav-single"><a href="/en/docs/data-catalog/">Data catalog</a></li><li><span class="docs-nav-group">Reference</span><ul><li><a href="https://api.t21.one/docs">API reference <span aria-hidden="true">↗</span></a></li><li><a href="/en/docs/errors/">Error codes</a></li><li><a href="/en/docs/changelog/">Changelog</a></li></ul></li></ul></nav>
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Breadcrumb"><a href="/en/docs/">Documentation</a> <span aria-hidden="true">/</span> Guides <span aria-hidden="true">/</span> <span aria-current="page">Connect over MCP</span></nav><div class="docs-title"><h1>Connect over MCP</h1></div>
   <h2>Authenticated MCP</h2>
-<p>On <a href="/en/docs/access/">Pro or Enterprise</a>, create an <a href="/en/docs/get-started/">API key</a> with the scopes for your tools. Store the key in the <code>T21_API_KEY</code> environment variable.</p>
+<p>A <a href="/en/docs/access/">Pro or Enterprise</a> <a href="/en/docs/get-started/">API key</a>.</p>
 <h2>Server URL</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">URL</th><th scope="col">Data</th><th scope="col">API key</th></tr></thead><tbody>
 <tr><td data-label="URL"><code>https://mcp.t21.one/mcp/authenticated</code></td><td data-label="Data">The tools below</td><td data-label="API key">Required</td></tr>
 <tr><td data-label="URL"><code>https://mcp.t21.one/mcp</code></td><td data-label="Data">Tables of the National Statistics Office and the list of datasets</td><td data-label="API key">Not required</td></tr>
 </tbody></table></div>
 <h2>Claude Code</h2>
-<p>In <code>.mcp.json</code> in your project:</p>
+<p><code>.mcp.json</code></p>
 <pre class="doc-code" tabindex="0"><code>{
   "mcpServers": {
     "t21": {
@@ -27,7 +27,7 @@
   }
 }</code></pre>
 <h2>Cursor</h2>
-<p>In <code>.cursor/mcp.json</code> in your project:</p>
+<p><code>.cursor/mcp.json</code></p>
 <pre class="doc-code" tabindex="0"><code>{
   "mcpServers": {
     "t21": {
@@ -37,7 +37,7 @@
   }
 }</code></pre>
 <h2>VS Code</h2>
-<p>In <code>.vscode/mcp.json</code> in your project. VS Code asks for the key the first time and stores it.</p>
+<p><code>.vscode/mcp.json</code></p>
 <pre class="doc-code" tabindex="0"><code>{
   "inputs": [
     {
@@ -61,8 +61,9 @@
 url = "https://mcp.t21.one/mcp/authenticated"
 bearer_token_env_var = "T21_API_KEY"</code></pre>
 <h2>Other clients</h2>
-<p>For Streamable HTTP, send the key in the <code>Authorization: Bearer &lt;API key&gt;</code> header. For SSE, the URL is <code>https://mcp.t21.one/sse</code>.</p>
-<p>For a client that only starts local servers, use the <a href="https://platform.t21.one/sdk/python/t21.py">Python client</a>:</p>
+<p>Streamable HTTP: <code>Authorization: Bearer &lt;API key&gt;</code></p>
+<p>SSE: <code>https://mcp.t21.one/sse</code></p>
+<p>Local server (stdio): <a href="https://platform.t21.one/sdk/python/t21.py">Python client</a></p>
 <pre class="doc-code" tabindex="0"><code>python3 t21.py mcp</code></pre>
 <h2>Tools</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Name</th><th scope="col">Returns</th><th scope="col">Scope</th></tr></thead><tbody>
@@ -82,4 +83,4 @@ bearer_token_env_var = "T21_API_KEY"</code></pre>
 </tbody></table></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Plans</a><a href="/en/about/">About</a><a href="/en/ecosystem/">Built on T21</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>
+ <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Plans</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

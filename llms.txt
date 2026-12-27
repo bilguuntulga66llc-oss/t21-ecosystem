@@ -11,7 +11,7 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - [Хувьцааны түүхэн ханш](https://t21.one/docs/guides/price-history/) · [Historical stock prices](https://t21.one/en/docs/guides/price-history/). Daily prices for Mongolian securities since 1999. Unadjusted or split-adjusted prices.
 - [Санхүүгийн тайлан](https://t21.one/docs/guides/financial-statements/) · [Financial statements](https://t21.one/en/docs/guides/financial-statements/). Read statement lines and verify the original document using its source URL and SHA-256 hash.
 - [Үнэлгээний түүх](https://t21.one/docs/guides/valuation-history/) · [Historical valuations](https://t21.one/en/docs/guides/valuation-history/). Trace P/E and P/B to the price and statements used on the trading day. The inputs endpoint provides the calculation inputs and result together.
-- [MCP guide](https://t21.one/en/docs/guides/mcp/). Connect an AI assistant to the public catalog and official statistics without an API key.
+- [MCP guide](https://t21.one/en/docs/guides/mcp/). Connect an AI agent to the public catalog and official statistics without an API key.
 
 ## Interfaces
 
@@ -43,7 +43,7 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - [Өгөгдлийг файлаар татах](https://t21.one/docs/guides/dataset-files/) · [Download dataset files](https://t21.one/en/docs/guides/dataset-files/): 19+ datasets, 1,000,000+ rows in Parquet and CSV for quantitative research, backtesting, and machine learning. Daily prices start in 1999. Financial statements since 2011. Total returns include dividends. Daily valuations use only statements published before the trading day.
 - [Point-in-time](https://t21.one/en/docs/concepts/point-in-time/): The data as it was known on a given date.
 - [Data provenance](https://t21.one/en/docs/concepts/provenance/): Source URL and SHA-256 hash for a financial statement, and retrieval times.
-- [Data quality](https://t21.one/en/docs/concepts/data-quality/): Price row checks, and null and zero values.
+- [Data quality](https://t21.one/en/docs/concepts/data-quality/): Price row checks, and null values.
 - [Data integrity](https://t21.one/en/docs/concepts/data-integrity/): SHA-256, correction history, transparency log, and statement reconciliation.
 - [Data contracts](https://t21.one/en/docs/concepts/data-contracts/): Response structure, pagination, and versions.
 - [Data catalog](https://t21.one/en/docs/data-catalog/): Endpoints and scope of each kind of data.
@@ -78,10 +78,4 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - [Risk measures](https://t21.one/en/data/risk-measures/): Volatility, maximum drawdown, the largest daily move, and return outliers. (updates: every trading day; delivery: API, Parquet, CSV)
 - [Total return](https://t21.one/en/data/total-return/): Price return and total return by trading day. (updates: every trading day; delivery: API, Parquet, CSV)
 - [Statement reconciliation](https://t21.one/en/data/statement-reconciliation/): Financial statement figures, quarterly summary figures, and the differences. (updates: when a new statement is published; delivery: API, Parquet, CSV)
-- [Official statistics](https://t21.one/en/data/official-statistics/): Prices, money, banking, exchange rates, securities, GDP, debt, budget, and balance of payments. (updates: monthly or quarterly, depending on the table; source: National Statistics Office of Mongolia; delivery: API, MCP, Parquet, CSV)
-
-## Ecosystem projects
-
-Independent projects that use T21 data: https://t21.one/en/ecosystem/
-
-- [MMI](https://t21.one/en/ecosystem/projects/mmi/): independent project (launched); uses the T21 API; website mselive.site.
+- [Official statistics](https://t21.one/en/data/official-statistics/): Prices, money, banking, exchange rates, securities, GDP, debt, budget, and balance of payments. (updates: monthly and quarterly; source: National Statistics Office of Mongolia; delivery: API, MCP, Parquet, CSV)

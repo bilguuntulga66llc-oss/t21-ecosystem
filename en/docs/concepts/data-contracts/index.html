@@ -9,20 +9,34 @@
   <nav class="docs-nav" aria-label="Documentation"><a class="docs-nav-home" href="/en/docs/">Documentation</a><ul><li class="docs-nav-single"><a href="/en/docs/get-started/">Get started</a></li><li><span class="docs-nav-group">Guides</span><ul><li><a href="/en/docs/guides/price-history/">Get price history</a></li><li><a href="/en/docs/guides/financial-statements/">Get financial statements</a></li><li><a href="/en/docs/guides/valuation-history/">Verify a historical valuation</a></li><li><a href="/en/docs/guides/ownership/">Get ownership data</a></li><li><a href="/en/docs/guides/official-statistics/">Get official statistics</a></li><li><a href="/en/docs/guides/dataset-files/">Download dataset files</a></li><li><a href="/en/docs/guides/mcp/">Connect over MCP</a></li></ul></li><li><span class="docs-nav-group">Concepts</span><ul><li><a href="/en/docs/concepts/architecture/">Architecture</a></li><li><a href="/en/docs/concepts/point-in-time/">Point-in-time</a></li><li><a href="/en/docs/concepts/provenance/">Data provenance</a></li><li><a href="/en/docs/concepts/data-quality/">Data quality</a></li><li><a href="/en/docs/concepts/data-integrity/">Data integrity</a></li><li><a href="/en/docs/concepts/data-contracts/" aria-current="page">Data contracts</a></li></ul></li><li class="docs-nav-single"><a href="/en/docs/access/">Access</a></li><li class="docs-nav-single"><a href="/en/docs/data-catalog/">Data catalog</a></li><li><span class="docs-nav-group">Reference</span><ul><li><a href="https://api.t21.one/docs">API reference <span aria-hidden="true">↗</span></a></li><li><a href="/en/docs/errors/">Error codes</a></li><li><a href="/en/docs/changelog/">Changelog</a></li></ul></li></ul></nav>
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Breadcrumb"><a href="/en/docs/">Documentation</a> <span aria-hidden="true">/</span> Concepts <span aria-hidden="true">/</span> <span aria-current="page">Data contracts</span></nav><div class="docs-title"><h1>Data contracts</h1></div>
   <h2>JSON response structure</h2>
-<div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody>
-<tr><td data-label="Field"><code>api_version</code></td><td data-label="Meaning">The version of the API</td></tr>
-<tr><td data-label="Field"><code>generated_at</code></td><td data-label="Meaning">When the response was produced, in UTC</td></tr>
-<tr><td data-label="Field"><code>request_id</code></td><td data-label="Meaning">The ID of the request</td></tr>
-<tr><td data-label="Field"><code>endpoint</code>, <code>params</code></td><td data-label="Meaning">The endpoint and the parameters used</td></tr>
-<tr><td data-label="Field"><code>access</code></td><td data-label="Meaning">The <a href="/en/docs/access/">access tier</a> applied to this request</td></tr>
-<tr><td data-label="Field"><code>data</code></td><td data-label="Meaning">The data</td></tr>
-</tbody></table></div>
+<pre class="doc-code" tabindex="0"><code>{
+  "api_version": "&lt;version&gt;",
+  "generated_at": "2026-12-27T15:35:51Z",
+  "request_id": "&lt;request ID&gt;",
+  "endpoint": "/v1/macro/statistics/{table_id}",
+  "params": {
+    "table_id": "DT_NSO_0700_008V1",
+    "observed_by": null,
+    "select": null,
+    "limit": 1,
+    "cursor": null
+  },
+  "access": { "tier": "public" },
+  "data": { ... }
+}</code></pre>
 <h2>Lists</h2>
-<p><code>limit</code> sets the maximum rows per page, from 1 to 1,000. The default is 100. When <code>data.has_more</code> is <code>true</code>, pass <code>data.next_cursor</code> as <code>cursor</code> on the next request. Only <code>limit</code> can change. On the last page, <code>data.next_cursor</code> is <code>null</code>. Lists ordered by time start with the newest row. In the Python client, <code>all()</code> yields rows from the current page through the last page.</p>
+<div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Parameter or field</th><th scope="col">Meaning</th></tr></thead><tbody>
+<tr><td data-label="Parameter or field"><code>limit</code></td><td data-label="Meaning">1–1,000 rows per page. Default: 100.</td></tr>
+<tr><td data-label="Parameter or field"><code>cursor</code></td><td data-label="Meaning"><code>data.next_cursor</code> from the previous response. Only <code>limit</code> can change.</td></tr>
+<tr><td data-label="Parameter or field"><code>data.has_more</code></td><td data-label="Meaning"><code>true</code> when there is another page.</td></tr>
+<tr><td data-label="Parameter or field"><code>data.next_cursor</code></td><td data-label="Meaning"><code>null</code> on the last page.</td></tr>
+</tbody></table></div>
+<p>Lists ordered by time start with the newest row.</p>
+<p>Python client: <code>rows</code> is one page, and <code>all()</code> yields every row from this page through the last.</p>
 <h2>Versions</h2>
 <p>T21 can add endpoints, optional parameters, response fields, and error codes to <code>/v1/</code>. Write clients that ignore fields they do not know.</p>
-<p>A breaking change removes or renames something, changes a type, unit, or meaning, makes a parameter required, or adds a value to a response <code>enum</code>. It is released as <code>/v2/</code>, and <code>/v1/</code> runs alongside it for at least 12 months.</p>
+<p>A breaking change removes or renames an endpoint, parameter, or field, changes a type, unit, meaning, or default, makes a parameter required, or adds a value to a response <code>enum</code>. It is released as <code>/v2/</code>, and <code>/v1/</code> runs alongside it for at least 12 months.</p>
 <p>New and corrected data does not change the version.</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Plans</a><a href="/en/about/">About</a><a href="/en/ecosystem/">Built on T21</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>
+ <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Plans</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

@@ -26,7 +26,7 @@ for filing in response["data"]["financial_statements"]:
             print(line["label"], line["values"])</code></pre>
 <h2>Parameters</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Parameter</th><th scope="col">Meaning</th></tr></thead><tbody>
-<tr><td data-label="Parameter"><code>symbol</code></td><td data-label="Meaning">Trading symbol. Encode each slash in a bond symbol as <code>%2F</code>.</td></tr>
+<tr><td data-label="Parameter"><code>symbol</code></td><td data-label="Meaning">Trading symbol.</td></tr>
 <tr><td data-label="Parameter"><code>year</code></td><td data-label="Meaning">Financial year, 1990–2100.</td></tr>
 <tr><td data-label="Parameter"><code>quarter</code></td><td data-label="Meaning">The quarter in which the period ends, 1–4. An annual statement is quarter 4. Omit <code>year</code> to select that quarter across all years.</td></tr>
 <tr><td data-label="Parameter"><code>published_by</code></td><td data-label="Meaning">Statements published on or before this date, <code>YYYY-MM-DD</code>.</td></tr>
@@ -36,9 +36,7 @@ for filing in response["data"]["financial_statements"]:
 <p>Omit both <code>year</code> and <code>quarter</code> to get the latest statement.</p>
 <h2>Response</h2>
 <ul>
-<li><code>data.financial_statements</code>: the statements for the selected periods.</li>
-<li><code>statements</code>: financial position, income, changes in equity, and cash flow.</li>
-<li><code>lines</code>: each row has a <code>label</code> and <code>values</code> in the order of <code>columns</code>.</li>
+<li><code>lines[].values</code>: in the order of <code>columns</code>.</li>
 <li><code>unit_multiplier</code>: the number that converts a figure to tugrik, such as <code>1000</code>, or <code>null</code> if the statement has no single unit.</li>
 <li>When <code>unit_scope</code> is <code>column</code>, use <code>column_metadata[].unit_multiplier</code> for each column.</li>
 <li><code>foreign_unit</code>: the currency and multiplier of a statement that is not in tugrik.</li>
@@ -47,4 +45,4 @@ for filing in response["data"]["financial_statements"]:
 <p>Line names and figures are as filed, in Mongolian. <a href="/en/docs/concepts/provenance/">Data provenance</a></p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Plans</a><a href="/en/about/">About</a><a href="/en/ecosystem/">Built on T21</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>
+ <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Plans</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

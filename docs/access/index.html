@@ -9,7 +9,7 @@
   <nav class="docs-nav" aria-label="Баримт бичгийн цэс"><a class="docs-nav-home" href="/docs/">Баримт бичиг</a><ul><li class="docs-nav-single"><a href="/docs/get-started/">Эхлэх</a></li><li><span class="docs-nav-group">Заавар</span><ul><li><a href="/docs/guides/price-history/">Ханшийн түүх авах</a></li><li><a href="/docs/guides/financial-statements/">Санхүүгийн тайлан авах</a></li><li><a href="/docs/guides/valuation-history/">Үнэлгээг шалгах</a></li><li><a href="/docs/guides/ownership/">Хувь эзэмшлийн мэдээлэл авах</a></li><li><a href="/docs/guides/official-statistics/">Албан ёсны статистик авах</a></li><li><a href="/docs/guides/dataset-files/">Өгөгдлийг файлаар татах</a></li><li><a href="/docs/guides/mcp/"><span class="whole">MCP-ээр</span> холбох</a></li></ul></li><li><span class="docs-nav-group">Ойлголт</span><ul><li><a href="/docs/concepts/architecture/">Системийн бүтэц</a></li><li><a href="/docs/concepts/point-in-time/">Тухайн үеийн өгөгдөл</a></li><li><a href="/docs/concepts/provenance/">Өгөгдлийн гарал үүсэл</a></li><li><a href="/docs/concepts/data-quality/">Өгөгдлийн чанар</a></li><li><a href="/docs/concepts/data-integrity/">Өгөгдлийн бүрэн бүтэн байдал</a></li><li><a href="/docs/concepts/data-contracts/">Хариуны бүтэц ба хувилбар</a></li></ul></li><li class="docs-nav-single"><a href="/docs/access/" aria-current="page">Хандалт</a></li><li class="docs-nav-single"><a href="/docs/data-catalog/">Өгөгдлийн каталог</a></li><li><span class="docs-nav-group">Лавлах</span><ul><li><a href="https://api.t21.one/docs">API лавлах <span aria-hidden="true">↗</span></a></li><li><a href="/docs/errors/">Алдааны код</a></li><li><a href="/docs/changelog/">Өөрчлөлтийн түүх</a></li></ul></li></ul></nav>
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Байршил"><a href="/docs/">Баримт бичиг</a> <span aria-hidden="true">/</span> <span aria-current="page">Хандалт</span></nav><div class="docs-title"><h1>Хандалт</h1></div>
   <h2>API key</h2>
-<p><a href="https://platform.t21.one/">Developer Platform</a>-д project дотроо API key үүсгэнэ. Түлхүүрээ дараах хоёр <span class="whole">header-ийн</span> аль нэгээр илгээнэ.</p>
+<p><a href="https://platform.t21.one/">Developer Platform</a>-д нэвтэрч түлхүүр үүсгэнэ. Хоёр <span class="whole">header-ийн</span> аль нэгээр илгээнэ.</p>
 <ul>
 <li><code>Authorization: Bearer &lt;API key&gt;</code></li>
 <li><code>x-api-key: &lt;API key&gt;</code></li>
@@ -42,9 +42,18 @@
 <p>Хуваалтад тохируулсан ханш <code>market:read</code> scope шаардана. <code>shareholders</code> хүсэлтэд <code>ownership:read</code> scope байвал эрэмбэ, төвлөрлийн үзүүлэлтүүд багтана.</p>
 <p>Open түвшний 90 хоногийн хязгаар компанийн үйл явдлаас зөвхөн ногдол ашигт үйлчилнэ. <code>paid_from</code> <code>disclosures:read</code> scope шаардана, Open түвшинд <code>null</code> буцаана.</p>
 <h2>Хариун дахь <code>access</code></h2>
-<p><code>access.tier</code> нь API key шаардахгүй хүсэлтэд <code>public</code>, Open түвшинд <code>open</code>, бүрэн хандалттай үед <code>full</code> байна.</p>
-<p>Open түвшинд <code>rule</code> багтсан хэсгийг заана: <code>all</code> бүх мөр, <code>window</code> сүүлийн 90 хоног, <code>latest</code> хамгийн сүүлийн тайлан, <code>current</code> одоогийн мэдээлэл. <code>window</code> үед <code>date_from</code>, <code>date_to</code> нь 90 хоногийн эхний ба сүүлийн өдөр.</p>
-<p><code>rows_withheld</code> нь Open түвшинд багтаагүй мөрийн тоо.</p>
+<div class="table-scroll" tabindex="0"><table class="doc-table"><caption><code>access.tier</code></caption><thead><tr><th scope="col">Утга</th><th scope="col">Хандалт</th></tr></thead><tbody>
+<tr><td data-label="Утга"><code>public</code></td><td data-label="Хандалт">API key шаардахгүй хүсэлт</td></tr>
+<tr><td data-label="Утга"><code>open</code></td><td data-label="Хандалт">Open түвшин</td></tr>
+<tr><td data-label="Утга"><code>full</code></td><td data-label="Хандалт">Бүрэн хандалт</td></tr>
+</tbody></table></div>
+<div class="table-scroll" tabindex="0"><table class="doc-table"><caption><code>access.rule</code></caption><thead><tr><th scope="col">Утга</th><th scope="col">Open түвшинд багтсан хэсэг</th></tr></thead><tbody>
+<tr><td data-label="Утга"><code>all</code></td><td data-label="Open түвшинд багтсан хэсэг">Бүх мөр</td></tr>
+<tr><td data-label="Утга"><code>window</code></td><td data-label="Open түвшинд багтсан хэсэг">Сүүлийн 90 хоног, <code>date_from</code>, <code>date_to</code></td></tr>
+<tr><td data-label="Утга"><code>latest</code></td><td data-label="Open түвшинд багтсан хэсэг">Хамгийн сүүлийн тайлан</td></tr>
+<tr><td data-label="Утга"><code>current</code></td><td data-label="Open түвшинд багтсан хэсэг">Одоогийн мэдээлэл</td></tr>
+</tbody></table></div>
+<p><code>access.rows_withheld</code>: Open түвшинд багтаагүй мөрийн тоо.</p>
 <h2>API key шаардахгүй endpoint</h2>
 <ul>
 <li>Албан ёсны статистик: <code>GET /v1/macro/statistics</code>, <code>GET /v1/macro/statistics/{table_id}</code>, <code>GET /v1/macro/statistics/files/{file_name}</code></li>
@@ -56,7 +65,7 @@
 <h2>Хүсэлтийн хязгаар</h2>
 <p>Минутын хязгаарыг бүрэн хандалттай үед project бүрээр, Open түвшинд бүртгэл бүрээр, API key шаардахгүй хүсэлтэд IP хаяг бүрээр тооцно.</p>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Header</th><th scope="col">Утга</th></tr></thead><tbody>
-<tr><td data-label="Header"><code>X-RateLimit-Limit</code></td><td data-label="Утга">Минутанд илгээж болох хүсэлтийн тоо</td></tr>
+<tr><td data-label="Header"><code>X-RateLimit-Limit</code></td><td data-label="Утга">Минутад илгээх хүсэлтийн дээд тоо</td></tr>
 <tr><td data-label="Header"><code>X-RateLimit-Remaining</code></td><td data-label="Утга">Энэ минутад үлдсэн хүсэлтийн тоо</td></tr>
 <tr><td data-label="Header"><code>X-RateLimit-Reset</code></td><td data-label="Утга">Хязгаар шинэчлэгдэх хүртэлх секунд</td></tr>
 <tr><td data-label="Header"><code>Retry-After</code></td><td data-label="Утга">HTTP 429 авсны дараа хүлээх секунд</td></tr>
@@ -69,4 +78,4 @@
 <p>Хариу <code>access_token</code>, <code>token_type</code>, <code>expires_in</code>, <code>scopes</code> буцаана. <span class="whole">Token-ийг</span> API <span class="whole">key-гийн</span> адил илгээнэ. Token нь PASETO <code>v4.public</code> (Ed25519) хэлбэртэй.</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Хандалтын түвшин</a><a href="/about/">T21-ийн тухай</a><a href="/ecosystem/">Экосистем</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>
+ <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Хандалтын түвшин</a><a href="/about/">T21-ийн тухай</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

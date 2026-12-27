@@ -20,23 +20,20 @@
 t21 = T21()
 for row in t21.prices("APU", limit=5).rows:
     print(row["date"], row["close"], row["volume"])</code></pre>
-<p><code>rows</code> нэг хуудасны мөрийг, <code>all()</code> энэ хуудаснаас сүүлийн хуудас хүртэлх бүх мөрийг буцаана.</p>
 <h2>Параметр</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Параметр</th><th scope="col">Утга</th></tr></thead><tbody>
-<tr><td data-label="Параметр"><code>symbol</code></td><td data-label="Утга">Үнэт цаасны код. Бондын код дахь налуу зураасыг <code>%2F</code> гэж бичнэ.</td></tr>
-<tr><td data-label="Параметр"><code>date_from</code>, <code>date_to</code></td><td data-label="Утга">Эхний ба сүүлийн арилжааны өдөр, <code>YYYY-MM-DD</code>. Хоёулаа багтана.</td></tr>
+<tr><td data-label="Параметр"><code>symbol</code></td><td data-label="Утга">Үнэт цаасны код.</td></tr>
+<tr><td data-label="Параметр"><code>date_from</code>, <code>date_to</code></td><td data-label="Утга">Эхний ба сүүлийн арилжааны өдөр, <code>YYYY-MM-DD</code>.</td></tr>
 <tr><td data-label="Параметр"><code>basis</code></td><td data-label="Утга"><code>raw</code>: тохируулаагүй ханш. <code>split_adjusted</code>: хуваалтад тохируулсан ханш, ширхэг. <code>market:read</code> scope шаардана. Анхдагч утга <code>raw</code>.</td></tr>
 <tr><td data-label="Параметр"><code>limit</code></td><td data-label="Утга">Хуудсанд 1–1,000 мөр. Анхдагч утга 100.</td></tr>
-<tr><td data-label="Параметр"><code>cursor</code></td><td data-label="Утга">Өмнөх хариуны <code>data.next_cursor</code> утгыг өөрчлөлгүй дамжуулна.</td></tr>
+<tr><td data-label="Параметр"><code>cursor</code></td><td data-label="Утга">Өмнөх хариуны <code>data.next_cursor</code>.</td></tr>
 </tbody></table></div>
 <h2>Хариу</h2>
 <p><code>data.prices</code> сүүлийн өдрөөс эхэлнэ. Хувьцааны ханш төгрөгөөр.</p>
 <ul>
-<li><code>date</code>: арилжааны өдөр.</li>
-<li><code>open</code>, <code>high</code>, <code>low</code>, <code>close</code>: нээлт, дээд, доод, хаалтын ханш. Ханш байхгүй бол <code>null</code> буцаана.</li>
+<li><code>open</code>, <code>high</code>, <code>low</code>, <code>close</code>: ханш байхгүй бол <code>null</code> буцаана.</li>
 <li><code>change</code>, <code>change_percent</code>: өмнөх хаалтын ханшаас өөрчлөлт, дүн ба хувиар (1.5 = 1.5%). Хаалтын ханш байхгүй бол <code>null</code> буцаана.</li>
-<li><code>volume</code>: арилжсан ширхэг.</li>
-<li><code>quality.status</code>: <a href="/docs/concepts/data-quality/">ханшийн мөрийн төлөв</a>. Төлөв <code>pass</code> биш бол <code>quality.reasons</code> шалтгааныг буцаана.</li>
+<li><a href="/docs/concepts/data-quality/"><code>quality.status</code></a>: <code>pass</code> биш бол <code>quality.reasons</code> шалтгааныг буцаана.</li>
 </ul>
 <p>Багцын арилжаа: <code>GET /v1/securities/{symbol}/block-trades</code>.</p>
 <h2>Үнийн дүн, хэлцлийн тоо</h2>
@@ -44,4 +41,4 @@ for row in t21.prices("APU", limit=5).rows:
 <p><a href="/docs/guides/dataset-files/">Өгөгдлийг файлаар татах</a> · Parquet, CSV</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Хандалтын түвшин</a><a href="/about/">T21-ийн тухай</a><a href="/ecosystem/">Экосистем</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>
+ <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Хандалтын түвшин</a><a href="/about/">T21-ийн тухай</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

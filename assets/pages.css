@@ -1,4 +1,3 @@
-/* The pinned catalog, guides and institution pages share the same grid. */
 .inner main.wrap {
   padding: 0;
   max-width: 1328px;
@@ -356,7 +355,6 @@
 .siblings .i {
   color: var(--blue);
 }
-/* Documentation and developer tools */
 .manual .api-links .i-up {
   display: inline-block;
   width: 0.95em;
@@ -583,7 +581,6 @@
   line-height: 1.55;
   font-size: 15px;
 }
-/* Keep long API identifiers inside their columns on compact laptops. */
 @media (max-width: 1100px) {
   .inner .doc-table code {
     white-space: normal;
@@ -865,10 +862,6 @@
 }
 .inner .resource-panel a:focus-visible {
   outline-color: white;
-}
-.inner .resource-panel small {
-  font-size: 14px;
-  color: #d0dcef;
 }
 .inner .resource-panel a:hover {
   color: #c9daff;

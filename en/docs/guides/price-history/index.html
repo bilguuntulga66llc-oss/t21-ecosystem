@@ -20,23 +20,20 @@
 t21 = T21()
 for row in t21.prices("APU", limit=5).rows:
     print(row["date"], row["close"], row["volume"])</code></pre>
-<p><code>rows</code> returns the current page’s rows, and <code>all()</code> yields rows from this page through the last.</p>
 <h2>Parameters</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Parameter</th><th scope="col">Meaning</th></tr></thead><tbody>
-<tr><td data-label="Parameter"><code>symbol</code></td><td data-label="Meaning">Trading symbol. Encode each slash in a bond symbol as <code>%2F</code>.</td></tr>
-<tr><td data-label="Parameter"><code>date_from</code>, <code>date_to</code></td><td data-label="Meaning">First and last trading days, inclusive, in <code>YYYY-MM-DD</code> format.</td></tr>
+<tr><td data-label="Parameter"><code>symbol</code></td><td data-label="Meaning">Trading symbol.</td></tr>
+<tr><td data-label="Parameter"><code>date_from</code>, <code>date_to</code></td><td data-label="Meaning">First and last trading days, <code>YYYY-MM-DD</code>.</td></tr>
 <tr><td data-label="Parameter"><code>basis</code></td><td data-label="Meaning"><code>raw</code>: unadjusted prices. <code>split_adjusted</code>: prices and volumes adjusted for share splits, with the <code>market:read</code> scope. Default: <code>raw</code>.</td></tr>
 <tr><td data-label="Parameter"><code>limit</code></td><td data-label="Meaning">1–1,000 rows per page. Default: 100.</td></tr>
-<tr><td data-label="Parameter"><code>cursor</code></td><td data-label="Meaning">Pass <code>data.next_cursor</code> from the previous response unchanged.</td></tr>
+<tr><td data-label="Parameter"><code>cursor</code></td><td data-label="Meaning"><code>data.next_cursor</code> from the previous response.</td></tr>
 </tbody></table></div>
 <h2>Response</h2>
 <p><code>data.prices</code> starts with the latest day. Share prices are in tugrik.</p>
 <ul>
-<li><code>date</code>: the trading date.</li>
-<li><code>open</code>, <code>high</code>, <code>low</code>, <code>close</code>: the opening, highest, lowest, and closing prices. Each field returns <code>null</code> if there is no price.</li>
+<li><code>open</code>, <code>high</code>, <code>low</code>, <code>close</code>: <code>null</code> if there is no price.</li>
 <li><code>change</code>, <code>change_percent</code>: the change from the previous close, as an amount and a percentage (1.5 = 1.5%). Both return <code>null</code> if there is no close.</li>
-<li><code>volume</code>: the number of shares traded.</li>
-<li><code>quality.status</code>: the <a href="/en/docs/concepts/data-quality/">price row status</a>. For any status other than <code>pass</code>, <code>quality.reasons</code> lists the reasons.</li>
+<li><a href="/en/docs/concepts/data-quality/"><code>quality.status</code></a>: for any status other than <code>pass</code>, <code>quality.reasons</code> lists the reasons.</li>
 </ul>
 <p>Block trades: <code>GET /v1/securities/{symbol}/block-trades</code>.</p>
 <h2>Turnover and trade count</h2>
@@ -44,4 +41,4 @@ for row in t21.prices("APU", limit=5).rows:
 <p><a href="/en/docs/guides/dataset-files/">Download dataset files</a> · Parquet, CSV</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Plans</a><a href="/en/about/">About</a><a href="/en/ecosystem/">Built on T21</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>
+ <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Plans</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

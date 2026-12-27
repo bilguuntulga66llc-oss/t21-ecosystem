@@ -1,4 +1,3 @@
-/* The two pages share the mark, navigation and type with the shared shell. */
 .t21 {
   --sub: #465871;
   --deep: #14233d;
@@ -512,7 +511,6 @@
   }
 }
 
-/* Counts describe the two collections. Each year belongs to its own series. */
 .reach {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

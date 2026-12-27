@@ -10,7 +10,7 @@
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Breadcrumb"><a href="/en/docs/">Documentation</a> <span aria-hidden="true">/</span> Guides <span aria-hidden="true">/</span> <span aria-current="page">Download dataset files</span></nav><div class="docs-title"><h1>Download dataset files</h1></div>
   <p class="doc-intro">The full history of a dataset as Parquet or CSV files.</p>
 <h2>Requirements</h2>
-<p>Use an <a href="/en/docs/get-started/">API key</a> with <code>files:read</code> for full files or <code>open:read</code> for sample files of up to 100 rows. File listings and official statistics files need no API key.</p>
+<p>An <a href="/en/docs/get-started/">API key</a> with <code>files:read</code> for full files or <code>open:read</code> for sample files of up to 100 rows. File listings and official statistics files need no API key.</p>
 <h2>1. Find the dataset ID</h2>
 <pre class="doc-code" tabindex="0"><code>curl "https://api.t21.one/v1/datasets"</code></pre>
 <p>For daily prices, <code>dcterms:identifier</code> is <code>ds_q48yyrcx</code>.</p>
@@ -19,11 +19,7 @@
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody>
 <tr><td data-label="Field"><code>file_name</code></td><td data-label="Meaning">Changes when the file contents change.</td></tr>
 <tr><td data-label="Field"><code>format</code></td><td data-label="Meaning"><code>parquet</code> or gzip-compressed <code>csv</code>. Column names are the same as the field names of the API.</td></tr>
-<tr><td data-label="Field"><code>sample</code></td><td data-label="Meaning"><code>true</code> for samples, <code>false</code> for full files.</td></tr>
 <tr><td data-label="Field"><code>year</code></td><td data-label="Meaning"><code>null</code> for files covering all years.</td></tr>
-<tr><td data-label="Field"><code>row_count</code>, <code>size_bytes</code></td><td data-label="Meaning">Row count and file size in bytes.</td></tr>
-<tr><td data-label="Field"><code>sha256</code></td><td data-label="Meaning">File checksum.</td></tr>
-<tr><td data-label="Field"><code>download_path</code></td><td data-label="Meaning">Relative file path.</td></tr>
 </tbody></table></div>
 <h2>3. Download</h2>
 <pre class="doc-code" tabindex="0"><code>curl --fail -O "https://api.t21.one&lt;download_path&gt;" \
@@ -36,9 +32,7 @@ for file in t21.dataset_files("ds_q48yyrcx").all():
     if file["format"] == "parquet" and file["sample"]:
         t21.download(file, "data")</code></pre>
 <h2>Updates</h2>
-<p>The previous version is kept for 90 days.</p>
-<h2>Backtesting</h2>
-<p><a href="/en/data/prices/">Daily prices</a> start in 1999. <a href="/en/data/total-return/">Total returns</a> include dividends. <a href="/en/docs/guides/valuation-history/">Daily valuations</a> use only <a href="/en/data/statements/">financial statements</a> published before that trading day.</p></article>
+<p>The previous version is kept for 90 days.</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Plans</a><a href="/en/about/">About</a><a href="/en/ecosystem/">Built on T21</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>
+ <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Plans</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

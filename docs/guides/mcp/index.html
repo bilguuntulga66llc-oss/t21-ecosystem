@@ -9,14 +9,14 @@
   <nav class="docs-nav" aria-label="Баримт бичгийн цэс"><a class="docs-nav-home" href="/docs/">Баримт бичиг</a><ul><li class="docs-nav-single"><a href="/docs/get-started/">Эхлэх</a></li><li><span class="docs-nav-group">Заавар</span><ul><li><a href="/docs/guides/price-history/">Ханшийн түүх авах</a></li><li><a href="/docs/guides/financial-statements/">Санхүүгийн тайлан авах</a></li><li><a href="/docs/guides/valuation-history/">Үнэлгээг шалгах</a></li><li><a href="/docs/guides/ownership/">Хувь эзэмшлийн мэдээлэл авах</a></li><li><a href="/docs/guides/official-statistics/">Албан ёсны статистик авах</a></li><li><a href="/docs/guides/dataset-files/">Өгөгдлийг файлаар татах</a></li><li><a href="/docs/guides/mcp/" aria-current="page"><span class="whole">MCP-ээр</span> холбох</a></li></ul></li><li><span class="docs-nav-group">Ойлголт</span><ul><li><a href="/docs/concepts/architecture/">Системийн бүтэц</a></li><li><a href="/docs/concepts/point-in-time/">Тухайн үеийн өгөгдөл</a></li><li><a href="/docs/concepts/provenance/">Өгөгдлийн гарал үүсэл</a></li><li><a href="/docs/concepts/data-quality/">Өгөгдлийн чанар</a></li><li><a href="/docs/concepts/data-integrity/">Өгөгдлийн бүрэн бүтэн байдал</a></li><li><a href="/docs/concepts/data-contracts/">Хариуны бүтэц ба хувилбар</a></li></ul></li><li class="docs-nav-single"><a href="/docs/access/">Хандалт</a></li><li class="docs-nav-single"><a href="/docs/data-catalog/">Өгөгдлийн каталог</a></li><li><span class="docs-nav-group">Лавлах</span><ul><li><a href="https://api.t21.one/docs">API лавлах <span aria-hidden="true">↗</span></a></li><li><a href="/docs/errors/">Алдааны код</a></li><li><a href="/docs/changelog/">Өөрчлөлтийн түүх</a></li></ul></li></ul></nav>
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Байршил"><a href="/docs/">Баримт бичиг</a> <span aria-hidden="true">/</span> Заавар <span aria-hidden="true">/</span> <span aria-current="page"><span class="whole">MCP-ээр</span> холбох</span></nav><div class="docs-title"><h1><span class="whole">MCP-ээр</span> холбох</h1></div>
   <h2>Хамгаалагдсан MCP</h2>
-<p><a href="/docs/access/">Pro, Enterprise</a> түвшинд ашиглах хэрэгслийнхээ <span class="whole">scope-той</span> <a href="/docs/get-started/">API key</a> үүсгэнэ. Түлхүүрээ <code>T21_API_KEY</code> орчны хувьсагчид хадгална.</p>
+<p><a href="/docs/access/">Pro эсвэл Enterprise</a> түвшний <a href="/docs/get-started/">API key</a>.</p>
 <h2>Серверийн хаяг</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Хаяг</th><th scope="col">Өгөгдөл</th><th scope="col">API key</th></tr></thead><tbody>
 <tr><td data-label="Хаяг"><code>https://mcp.t21.one/mcp/authenticated</code></td><td data-label="Өгөгдөл">Доорх хэрэгслүүд</td><td data-label="API key">Шаардана</td></tr>
 <tr><td data-label="Хаяг"><code>https://mcp.t21.one/mcp</code></td><td data-label="Өгөгдөл">Үндэсний статистикийн хорооны хүснэгт, өгөгдлийн багцын жагсаалт</td><td data-label="API key">Шаардахгүй</td></tr>
 </tbody></table></div>
 <h2>Claude Code</h2>
-<p><span class="whole">Project-ийн</span> <code>.mcp.json</code> файлд:</p>
+<p><code>.mcp.json</code></p>
 <pre class="doc-code" tabindex="0"><code>{
   "mcpServers": {
     "t21": {
@@ -27,7 +27,7 @@
   }
 }</code></pre>
 <h2>Cursor</h2>
-<p><span class="whole">Project-ийн</span> <code>.cursor/mcp.json</code> файлд:</p>
+<p><code>.cursor/mcp.json</code></p>
 <pre class="doc-code" tabindex="0"><code>{
   "mcpServers": {
     "t21": {
@@ -37,7 +37,7 @@
   }
 }</code></pre>
 <h2>VS Code</h2>
-<p><span class="whole">Project-ийн</span> <code>.vscode/mcp.json</code> файлд. VS Code түлхүүрийг анх холбогдоход асууж, хадгална.</p>
+<p><code>.vscode/mcp.json</code></p>
 <pre class="doc-code" tabindex="0"><code>{
   "inputs": [
     {
@@ -61,8 +61,9 @@
 url = "https://mcp.t21.one/mcp/authenticated"
 bearer_token_env_var = "T21_API_KEY"</code></pre>
 <h2>Бусад клиент</h2>
-<p>Streamable HTTP ашиглахдаа түлхүүрээ <code>Authorization: Bearer &lt;API key&gt;</code> <span class="whole">header-ээр</span> дамжуулна. SSE ашигладаг бол хаяг нь <code>https://mcp.t21.one/sse</code>.</p>
-<p>Зөвхөн локал сервер ажиллуулдаг клиентэд <a href="https://platform.t21.one/sdk/python/t21.py">Python client</a> ашиглана:</p>
+<p>Streamable HTTP: <code>Authorization: Bearer &lt;API key&gt;</code></p>
+<p>SSE: <code>https://mcp.t21.one/sse</code></p>
+<p>Локал сервер (stdio): <a href="https://platform.t21.one/sdk/python/t21.py">Python client</a></p>
 <pre class="doc-code" tabindex="0"><code>python3 t21.py mcp</code></pre>
 <h2>Хэрэгсэл</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Нэр</th><th scope="col">Буцаах өгөгдөл</th><th scope="col">Scope</th></tr></thead><tbody>
@@ -82,4 +83,4 @@ bearer_token_env_var = "T21_API_KEY"</code></pre>
 </tbody></table></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Хандалтын түвшин</a><a href="/about/">T21-ийн тухай</a><a href="/ecosystem/">Экосистем</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>
+ <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Хандалтын түвшин</a><a href="/about/">T21-ийн тухай</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

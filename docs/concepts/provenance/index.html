@@ -11,25 +11,18 @@
   <p class="doc-intro"><span class="whole">T21-ийн</span> өгсөн тоо бүрийг эх баримт хүртэл нь мөшгөж болно.</p>
 <h2>Эх сурвалжаас авсан мэдээлэл</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><caption><code>source_read</code></caption><thead><tr><th scope="col">Талбар</th><th scope="col">Утга</th></tr></thead><tbody>
-<tr><td data-label="Талбар"><code>status</code></td><td data-label="Утга">Өгөгдлийн төлөв</td></tr>
 <tr><td data-label="Талбар"><code>captured_at</code></td><td data-label="Утга">Эх сурвалжаас сүүлд амжилттай авсан цаг</td></tr>
 <tr><td data-label="Талбар"><code>content_first_observed_at</code></td><td data-label="Утга">Агуулгыг анх авсан цаг</td></tr>
-<tr><td data-label="Талбар"><code>content_sha256</code></td><td data-label="Утга">Агуулгын SHA-256</td></tr>
 <tr><td data-label="Талбар"><code>latest_attempt</code></td><td data-label="Утга">Эх сурвалжид илгээсэн сүүлийн хүсэлтийн цаг, төлөв</td></tr>
 </tbody></table></div>
 <h2>Санхүүгийн тайлан</h2>
-<p><code>GET /v1/companies/{symbol}/financial-statements</code> тайлан бүрийн <code>file</code> талбарт эх файлын мэдээллийг буцаана.</p>
-<div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Талбар</th><th scope="col">Утга</th></tr></thead><tbody>
-<tr><td data-label="Талбар"><code>source_url</code></td><td data-label="Утга">Файлыг татсан хаяг</td></tr>
-<tr><td data-label="Талбар"><code>sha256</code></td><td data-label="Утга">Файлын SHA-256</td></tr>
-<tr><td data-label="Талбар"><code>format</code></td><td data-label="Утга">Файлын төрөл, жишээ нь <code>xlsx</code>, <code>pdf</code></td></tr>
-<tr><td data-label="Талбар"><code>raster_backed</code></td><td data-label="Утга">Сканнердсан хуудас эсэх</td></tr>
-</tbody></table></div>
+<p><code>GET /v1/companies/{symbol}/financial-statements</code> тайлан бүрийн <code>file</code> талбарт <code>source_url</code>, <code>sha256</code>, <code>format</code> утгыг буцаана.</p>
+<p><code>raster_backed</code>: текст давхаргатай сканнердсан <span class="whole">PDF-д</span> <code>true</code>.</p>
 <h2>Тооцоолсон үзүүлэлт</h2>
 <p>Санхүүгийн харьцааны хариунд <code>sources</code> эх сурвалжийг, <code>formulas</code> үзүүлэлт бүрийн томьёог буцаана. Үнэлгээг дахин тооцоолох бүх өгөгдлийг <code>GET /v1/securities/{symbol}/valuation-history/inputs</code> хүсэлтээр авна.</p>
 <h2>Эх сурвалжийн жагсаалт</h2>
 <p>Албан ёсны эх сурвалж: Бирж, үнэт цаас гаргагчид, Үндэсний статистикийн хороо</p>
-<p><code>GET /v1/sources</code> бүх эх сурвалж, хариунд гарах нэрийг буцаана.</p></article>
+<p><code>GET /v1/sources</code></p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Хандалтын түвшин</a><a href="/about/">T21-ийн тухай</a><a href="/ecosystem/">Экосистем</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>
+ <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Хандалтын түвшин</a><a href="/about/">T21-ийн тухай</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

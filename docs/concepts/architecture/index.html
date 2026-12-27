@@ -8,11 +8,9 @@
   <form class="docs-search" role="search" data-docs-search hidden><label class="sr-only" for="docs-q">Баримт бичгээс хайх</label><input id="docs-q" name="q" type="search" placeholder="Хайх" maxlength="80" autocomplete="off"><p class="sr-only" data-search-status role="status" aria-live="polite"></p><ul class="docs-results" data-results hidden></ul></form>
   <nav class="docs-nav" aria-label="Баримт бичгийн цэс"><a class="docs-nav-home" href="/docs/">Баримт бичиг</a><ul><li class="docs-nav-single"><a href="/docs/get-started/">Эхлэх</a></li><li><span class="docs-nav-group">Заавар</span><ul><li><a href="/docs/guides/price-history/">Ханшийн түүх авах</a></li><li><a href="/docs/guides/financial-statements/">Санхүүгийн тайлан авах</a></li><li><a href="/docs/guides/valuation-history/">Үнэлгээг шалгах</a></li><li><a href="/docs/guides/ownership/">Хувь эзэмшлийн мэдээлэл авах</a></li><li><a href="/docs/guides/official-statistics/">Албан ёсны статистик авах</a></li><li><a href="/docs/guides/dataset-files/">Өгөгдлийг файлаар татах</a></li><li><a href="/docs/guides/mcp/"><span class="whole">MCP-ээр</span> холбох</a></li></ul></li><li><span class="docs-nav-group">Ойлголт</span><ul><li><a href="/docs/concepts/architecture/" aria-current="page">Системийн бүтэц</a></li><li><a href="/docs/concepts/point-in-time/">Тухайн үеийн өгөгдөл</a></li><li><a href="/docs/concepts/provenance/">Өгөгдлийн гарал үүсэл</a></li><li><a href="/docs/concepts/data-quality/">Өгөгдлийн чанар</a></li><li><a href="/docs/concepts/data-integrity/">Өгөгдлийн бүрэн бүтэн байдал</a></li><li><a href="/docs/concepts/data-contracts/">Хариуны бүтэц ба хувилбар</a></li></ul></li><li class="docs-nav-single"><a href="/docs/access/">Хандалт</a></li><li class="docs-nav-single"><a href="/docs/data-catalog/">Өгөгдлийн каталог</a></li><li><span class="docs-nav-group">Лавлах</span><ul><li><a href="https://api.t21.one/docs">API лавлах <span aria-hidden="true">↗</span></a></li><li><a href="/docs/errors/">Алдааны код</a></li><li><a href="/docs/changelog/">Өөрчлөлтийн түүх</a></li></ul></li></ul></nav>
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Байршил"><a href="/docs/">Баримт бичиг</a> <span aria-hidden="true">/</span> Ойлголт <span aria-hidden="true">/</span> <span aria-current="page">Системийн бүтэц</span></nav><div class="docs-title"><h1>Системийн бүтэц</h1></div>
-  <p class="doc-intro">T21 өгөгдлийг түгээж, Developer Platform хандалтыг удирдана.</p>
-<figure class="doc-figure">
-<div class="doc-figure-scroll" role="region" tabindex="0" aria-label="Диаграм, хэвтээ гүйлгэнэ"><svg class="arch" viewBox="0 0 880 330" role="img" aria-labelledby="arch-title arch-desc">
+  <figure class="doc-figure">
+<div class="doc-figure-scroll" role="region" tabindex="0" aria-label="Диаграм"><svg class="arch" viewBox="0 0 880 330" role="img" aria-labelledby="arch-title">
 <title id="arch-title">T21-ийн бүрэлдэхүүн ба өгөгдлийн урсгал</title>
-<desc id="arch-desc">T21 эх сурвалжаас өгөгдлийг уншиж хадгалан T21 API болон MCP-ээр хүргэнэ. Таны систем API key-гээр T21 API, MCP-д хандана. T21 түлхүүрийг Developer Platform-оор шалгуулна.</desc>
 <defs><marker id="arch-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="arch-head" d="M0 0L10 5L0 10z"/></marker></defs>
 <rect class="arch-box" x="20" y="150" width="150" height="90" rx="8"/>
 <text class="arch-label" x="95" y="200">Эх сурвалж</text>
@@ -45,10 +43,8 @@
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Бүрэлдэхүүн</th><th scope="col">Үүрэг</th></tr></thead><tbody>
 <tr><td data-label="Бүрэлдэхүүн">Developer Platform</td><td data-label="Үүрэг">Project, API key, <span class="whole">scope-ийг</span> удирдах, Python client татах.</td></tr>
 <tr><td data-label="Бүрэлдэхүүн">T21 API</td><td data-label="Үүрэг">Өгөгдлийг <span class="whole">REST-ээр</span> түгээх.</td></tr>
-<tr><td data-label="Бүрэлдэхүүн">MCP</td><td data-label="Үүрэг">Өгөгдлийг AI агентад түгээх. Нийтийн MCP (Streamable HTTP) API key шаардахгүй. Хамгаалагдсан MCP (Streamable HTTP, SSE) API key шаардана. Pro, Enterprise түвшинд багтана.</td></tr>
-</tbody></table></div>
-<h2>Хадгалсан өгөгдөл</h2>
-<p>T21 API хадгалсан өгөгдлөөс хариулна. Эх сурвалж зогссон үед ч ажиллана.</p></article>
+<tr><td data-label="Бүрэлдэхүүн"><a href="/docs/guides/mcp/">MCP</a></td><td data-label="Үүрэг">Өгөгдлийг AI агентад түгээх.</td></tr>
+</tbody></table></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Хандалтын түвшин</a><a href="/about/">T21-ийн тухай</a><a href="/ecosystem/">Экосистем</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>
+ <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Хандалтын түвшин</a><a href="/about/">T21-ийн тухай</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

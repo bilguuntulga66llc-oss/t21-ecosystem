@@ -23,22 +23,20 @@ for holder in ownership["entities"]:
     print(holder["name"], holder["percent"])</code></pre>
 <h2>Параметр</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Параметр</th><th scope="col">Утга</th></tr></thead><tbody>
-<tr><td data-label="Параметр"><code>symbol</code></td><td data-label="Утга">Үнэт цаасны код. Бондын код дахь налуу зураасыг <code>%2F</code> гэж бичнэ.</td></tr>
+<tr><td data-label="Параметр"><code>symbol</code></td><td data-label="Утга">Үнэт цаасны код.</td></tr>
 <tr><td data-label="Параметр"><code>top_n</code></td><td data-label="Утга"><code>top_holders</code> жагсаалтын эзэмшигчийн тоо, 1–100. Анхдагч утга 10.</td></tr>
 <tr><td data-label="Параметр"><code>observed_by</code></td><td data-label="Утга">Огноо эсвэл цаг (ISO 8601). Тухайн үед мэдэгдэж байсан өгөгдлийг буцаана. <code>ownership:read</code> scope шаардана.</td></tr>
 </tbody></table></div>
 <h2>Хариу</h2>
 <ul>
-<li><code>data.ownership.entities</code>: жагсаалтад байгаа бүх эзэмшигч. <code>top_n</code> зөвхөн <code>top_holders</code> жагсаалтыг хязгаарлана.</li>
-<li><code>data.ownership.top_holders</code>: томоохон эзэмшигчид, хувиар буурах дарааллаар. Open түвшинд <code>[]</code> буцаана.</li>
-<li><code>data.ownership.top3_percent</code>, <code>data.ownership.top5_percent</code>: эхний гурав, таван эзэмшигчийн нийлбэр хувь.</li>
-<li><code>data.ownership.hhi</code>: Херфиндаль-Хиршманы индекс, 0–10,000, жагсаалтад байгаа эзэмшигчдээр.</li>
-<li><code>data.captured_at</code>: жагсаалтыг эх сурвалжаас авсан цаг.</li>
+<li><code>data.ownership.entities</code>: бүх эзэмшигч.</li>
+<li><code>data.ownership.top_holders</code>: хувиар буурах дарааллаар. Open түвшинд <code>[]</code> буцаана.</li>
+<li><code>data.ownership.hhi</code>: Херфиндаль-Хиршманы индекс, 0–10,000, жагсаалтын эзэмшигчдээр.</li>
 </ul>
 <p>Open түвшинд төвлөрлийн үзүүлэлт <code>null</code> буцаана. Зөвхөн төвлөрөл: <code>GET /v1/companies/{symbol}/ownership-concentration</code>, <code>analytics:read</code> scope.</p>
 <h2>Түүх</h2>
-<p><code>GET /v1/companies/{symbol}/shareholders/history</code> эзэмшлийн түүхийг буцаана. Огноо бүрд тухайн өдөр хувь нь шинэчлэгдсэн эзэмшигчид л багтана. <code>as_of</code> өгвөл <code>data.holders_as_of</code> эзэмшигч бүрийн тухайн өдрийн байдлаарх сүүлийн мэдээллийг буцаана.</p>
-<p><code>GET /v1/companies/{symbol}/shareholders/changes</code> одоогийн жагсаалт, түүх, өөрчлөлтийг хамтад нь буцаана. Хоёулаа <code>ownership:read</code> scope шаардана.</p></article>
+<p><code>GET /v1/companies/{symbol}/shareholders/history</code>: огноо бүрд тухайн өдөр хувь нь шинэчлэгдсэн эзэмшигчид багтана. <code>as_of</code> өгвөл <code>data.holders_as_of</code> эзэмшигч бүрийн тухайн өдрийн байдлаарх сүүлийн мэдээллийг буцаана.</p>
+<p><code>GET /v1/companies/{symbol}/shareholders/changes</code> одоогийн жагсаалт, түүх, өөрчлөлтийг хамт буцаана. Хоёр хүсэлт <code>ownership:read</code> scope шаардана.</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Хандалтын түвшин</a><a href="/about/">T21-ийн тухай</a><a href="/ecosystem/">Экосистем</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>
+ <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Хандалтын түвшин</a><a href="/about/">T21-ийн тухай</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>
