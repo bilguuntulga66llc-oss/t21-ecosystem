@@ -12,14 +12,14 @@
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Parameter</th><th scope="col">Meaning</th><th scope="col">Example endpoint</th></tr></thead><tbody>
 <tr><td data-label="Parameter"><code>date_from</code>, <code>date_to</code></td><td data-label="Meaning">The first and last trading date</td><td data-label="Example endpoint"><code>GET /v1/securities/{symbol}/prices</code></td></tr>
 <tr><td data-label="Parameter"><code>published_by</code></td><td data-label="Meaning">Statements published on or before this date</td><td data-label="Example endpoint"><code>GET /v1/companies/{symbol}/financial-statements</code></td></tr>
-<tr><td data-label="Parameter"><code>observed_by</code></td><td data-label="Meaning">Returns the data known at the cutoff, excluding later revisions. A date alone includes the entire UTC day.</td><td data-label="Example endpoint"><code>GET /v1/companies/{symbol}/shareholders</code></td></tr>
+<tr><td data-label="Parameter"><code>observed_by</code></td><td data-label="Meaning">Returns the data known at the cutoff, excluding later revisions. A date alone means the end of that day, UTC.</td><td data-label="Example endpoint"><code>GET /v1/companies/{symbol}/shareholders</code></td></tr>
 </tbody></table></div>
 <h2>Time fields in a response</h2>
 <ul>
 <li><code>date</code>: the trading date.</li>
 <li><code>period_end</code>: the last day of the reporting period.</li>
 <li><code>published_date</code>: the date the statement was published.</li>
-<li><code>captured_at</code>: the time of the last successful retrieval from the source, or the oldest such time across several sources. When known, the <code>Age</code> header gives the seconds since then.</li>
+<li><code>captured_at</code>: the time of the last successful retrieval from the source, or the oldest such time across several sources. The <code>Age</code> header returns the seconds since then.</li>
 <li><code>source_updated_at</code>: when the source updated the data.</li>
 <li><code>content_first_observed_at</code>: when this content was first retrieved.</li>
 <li><code>generated_at</code>: when the response was produced.</li>

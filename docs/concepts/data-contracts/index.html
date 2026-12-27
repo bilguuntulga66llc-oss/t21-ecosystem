@@ -18,7 +18,7 @@
 <tr><td data-label="Талбар"><code>data</code></td><td data-label="Утга">Өгөгдөл</td></tr>
 </tbody></table></div>
 <h2>Жагсаалт</h2>
-<p><code>limit</code> нэг хуудсанд буцаах мөрийн дээд тоог заана. Утга нь 1–1,000, анхдагч нь 100. <code>data.has_more</code> нь <code>true</code> бол <code>data.next_cursor</code> утгыг дараагийн хүсэлтийн <code>cursor</code> талбарт өгнө. Зөвхөн <code>limit</code> утгыг өөрчилж болно. Сүүлийн хуудсанд <code>data.next_cursor</code> <code>null</code> буцаана. Огноогоор эрэмбэлсэн жагсаалт сүүлийн өдрөөс эхэлнэ. Python <span class="whole">client-ийн</span> <code>all()</code> тухайн хуудаснаас эхлэн сүүлийн хуудас хүртэлх мөрүүдийг буцаана.</p>
+<p><code>limit</code> нэг хуудсанд буцаах мөрийн дээд тоог заана. Утга нь 1–1,000, анхдагч нь 100. <code>data.has_more</code> нь <code>true</code> бол <code>data.next_cursor</code> утгыг дараагийн хүсэлтийн <code>cursor</code> талбарт өгнө. Зөвхөн <code>limit</code> утгыг өөрчилж болно. Сүүлийн хуудсанд <code>data.next_cursor</code> <code>null</code> буцаана. Огноогоор эрэмбэлсэн жагсаалт сүүлийн өдрөөс эхэлнэ. Python <span class="whole">client-ийн</span> <code>all()</code> энэ хуудаснаас сүүлийн хуудас хүртэлх бүх мөрийг буцаана.</p>
 <h2>Хувилбар</h2>
 <p><code>/v1/</code> хувилбарт шинэ endpoint, заавал биш параметр, хариуны талбар, алдааны код нэмэгдэж болно. Клиент танихгүй талбарыг алгасна.</p>
 <p>Нэрийг хасах, солих, төрөл, хэмжих нэгж, утгыг өөрчлөх, параметрийг заавал болгох, хариуны <code>enum</code>-д утга нэмэх өөрчлөлт <code>/v2/</code> хувилбарт орно. <code>/v1/</code> дор хаяж 12 сар зэрэг ажиллана.</p>
