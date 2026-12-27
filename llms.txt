@@ -25,6 +25,7 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - Authenticated MCP (Streamable HTTP): `https://mcp.t21.one/mcp/authenticated`. Tools for AI agents. Requires an API key with the scope of each tool, on the Pro or Enterprise plan.
 - Authenticated MCP (SSE): `https://mcp.t21.one/sse`. Tools for AI agents. Requires an API key with the scope of each tool, on the Pro or Enterprise plan.
 - [Dataset pages](https://t21.one/docs/datasets.json): DCAT JSON-LD for the datasets published on this site.
+- Dataset citations in CSL-JSON: [Mongolian](https://t21.one/docs/datasets.csl.json) · [English](https://t21.one/en/docs/datasets.csl.json).
 - [API catalog](https://api.t21.one/v1/datasets): All datasets and their access requirements.
 
 ## Access
@@ -46,7 +47,7 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - [Data quality](https://t21.one/en/docs/concepts/data-quality/): Price row checks, and null values.
 - [Data integrity](https://t21.one/en/docs/concepts/data-integrity/): SHA-256, correction history, transparency log, and statement reconciliation.
 - [Data contracts](https://t21.one/en/docs/concepts/data-contracts/): Response structure, pagination, and versions.
-- [Data catalog](https://t21.one/en/docs/data-catalog/): Endpoints and scope of each kind of data.
+- [API endpoints and scopes](https://t21.one/en/docs/data-catalog/): The endpoints of each dataset and the scope for its full history.
 
 ## Listings and directories
 
@@ -63,7 +64,7 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - [Securities and identifiers](https://t21.one/en/data/securities/): Listed securities, with ISIN, company code, and market identifier. (updates: when the information changes; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
 - [Company profiles](https://t21.one/en/data/company-profiles/): Registered name, ISIN, founding and listing dates, chief executive, number of employees, and contact details. (updates: when the information changes; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
 - [Daily prices](https://t21.one/en/data/prices/): Daily open, high, low, and close prices, volume, and turnover for each listed security. (history: from 1999-12-09; updates: every trading day; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
-- [Intraday prices](https://t21.one/en/data/intraday-prices/): Prices during the trading session, every five minutes, with the change from the previous close. (history: from 2026-11-19; updates: every 5 minutes during trading hours; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV)
+- [Intraday prices](https://t21.one/en/data/intraday-prices/): Prices during the trading session, every five minutes, with the change from the previous close. (history: from 2026-11-20; updates: every 5 minutes during trading hours; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV)
 - [Market indices](https://t21.one/en/data/indices/): Daily levels of the TOP-20, MSE-A, and MSE-B indices. (updates: every trading day; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV)
 - [Market capitalization](https://t21.one/en/data/market-capitalization/): Market capitalization and last price of each listed company. (updates: every trading day; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV)
 - [Block trades](https://t21.one/en/data/trades/): Price, volume, and turnover of block trades, by security and day. (updates: each day with a block trade; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV)
