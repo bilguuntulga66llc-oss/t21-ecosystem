@@ -24,13 +24,13 @@
 <li><code>type</code>: the URL of the explanation.</li>
 <li><code>detail</code>: what happened and how to fix it. The wording can change.</li>
 <li><code>request_id</code>: the ID of the request.</li>
-<li>When present, each entry in <code>errors</code> gives the <code>parameter</code>, <code>code</code>, and <code>detail</code>.</li>
+<li><code>errors</code>: the <code>parameter</code>, <code>code</code>, and <code>detail</code> of each error.</li>
 </ul>
 <h2>Retries</h2>
 <p>After HTTP 429, 502, 503, or 504, wait for the time in the <code>Retry-After</code> header and send the request again. Without the header, wait longer after each attempt. By default, the Python client retries up to twice if the wait is at most 60 seconds. For other 4xx errors, correct the request.</p>
 <h2>Requests</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Code</th><th scope="col">HTTP</th><th scope="col">Meaning</th></tr></thead><tbody>
-<tr><td data-label="Code"><span id="invalid_parameter"></span><code>invalid_parameter</code></td><td data-label="HTTP">422</td><td data-label="Meaning">A parameter is missing or its value is not valid. <code>detail</code> and, when present, <code>errors</code> give the reason.</td></tr>
+<tr><td data-label="Code"><span id="invalid_parameter"></span><code>invalid_parameter</code></td><td data-label="HTTP">422</td><td data-label="Meaning">A parameter is missing or its value is not valid. <code>detail</code> and <code>errors</code> give the reason.</td></tr>
 <tr><td data-label="Code"><span id="unknown_parameter"></span><code>unknown_parameter</code></td><td data-label="HTTP">422</td><td data-label="Meaning">The endpoint has no such parameter. Check the name in the API reference.</td></tr>
 <tr><td data-label="Code"><span id="invalid_cursor"></span><code>invalid_cursor</code></td><td data-label="HTTP">422</td><td data-label="Meaning">The cursor is invalid or belongs to another request. Pass <code>data.next_cursor</code> unchanged. Only <code>limit</code> can change.</td></tr>
 <tr><td data-label="Code"><span id="invalid_request"></span><code>invalid_request</code></td><td data-label="HTTP">400, 422</td><td data-label="Meaning">The request is malformed or lacks a required field. Compare it with the API reference.</td></tr>
@@ -46,7 +46,7 @@
 <tr><td data-label="Code"><span id="credential_invalid"></span><code>credential_invalid</code>, <span id="credential_revoked"></span><code>credential_revoked</code></td><td data-label="HTTP">401</td><td data-label="Meaning">The API key is wrong or revoked, or its project is closed. Check the key or create a new one.</td></tr>
 <tr><td data-label="Code"><span id="project_revoked"></span><code>project_revoked</code></td><td data-label="HTTP">401, 403</td><td data-label="Meaning">The project is closed. Use a key of another project.</td></tr>
 <tr><td data-label="Code"><span id="token_expired"></span><code>token_expired</code></td><td data-label="HTTP">401</td><td data-label="Meaning">The access token has expired. Get a new one.</td></tr>
-<tr><td data-label="Code"><span id="token_revoked"></span><code>token_revoked</code>, <span id="key_unknown"></span><code>key_unknown</code>, <span id="key_revoked"></span><code>key_revoked</code>, <span id="key_not_valid"></span><code>key_not_valid</code></td><td data-label="HTTP">401</td><td data-label="Meaning">The access token or its signing key is no longer valid. Get a new token.</td></tr>
+<tr><td data-label="Code"><span id="token_revoked"></span><code>token_revoked</code>, <span id="key_unknown"></span><code>key_unknown</code>, <span id="key_revoked"></span><code>key_revoked</code>, <span id="key_not_valid"></span><code>key_not_valid</code></td><td data-label="HTTP">401</td><td data-label="Meaning">The access token is no longer valid. Get a new one.</td></tr>
 <tr><td data-label="Code"><span id="token_malformed"></span><code>token_malformed</code>, <span id="token_signature_invalid"></span><code>token_signature_invalid</code>, <span id="token_lifetime_invalid"></span><code>token_lifetime_invalid</code>, <span id="claims_invalid"></span><code>claims_invalid</code>, <span id="issuer_mismatch"></span><code>issuer_mismatch</code></td><td data-label="HTTP">401</td><td data-label="Meaning">The access token is incomplete, changed, or not from T21. Get a new one from the Developer Platform.</td></tr>
 <tr><td data-label="Code"><span id="token_not_yet_valid"></span><code>token_not_yet_valid</code></td><td data-label="HTTP">401</td><td data-label="Meaning">The access token is not valid yet. Check the clock of the computer that got it.</td></tr>
 <tr><td data-label="Code"><span id="token_format_unsupported"></span><code>token_format_unsupported</code></td><td data-label="HTTP">401</td><td data-label="Meaning">The value is not a T21 access token. Send an API key or a new token.</td></tr>

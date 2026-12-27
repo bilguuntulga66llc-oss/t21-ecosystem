@@ -20,7 +20,7 @@
 t21 = T21()
 for row in t21.prices("APU", limit=5).rows:
     print(row["date"], row["close"], row["volume"])</code></pre>
-<p><code>rows</code> тухайн хуудасны мөрүүдийг, <code>all()</code> тухайн хуудаснаас эхлэн бүх мөрийг буцаана.</p>
+<p><code>rows</code> нэг хуудасны мөрийг, <code>all()</code> энэ хуудаснаас сүүлийн хуудас хүртэлх бүх мөрийг буцаана.</p>
 <h2>Параметр</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Параметр</th><th scope="col">Утга</th></tr></thead><tbody>
 <tr><td data-label="Параметр"><code>symbol</code></td><td data-label="Утга">Үнэт цаасны код. Бондын код дахь налуу зураасыг <code>%2F</code> гэж бичнэ.</td></tr>
@@ -33,8 +33,8 @@ for row in t21.prices("APU", limit=5).rows:
 <p><code>data.prices</code> сүүлийн өдрөөс эхэлнэ. Хувьцааны ханш төгрөгөөр.</p>
 <ul>
 <li><code>date</code>: арилжааны өдөр.</li>
-<li><code>open</code>, <code>high</code>, <code>low</code>, <code>close</code>: нээлт, дээд, доод, хаалтын ханш. Утга дутуу, тэг эсвэл сөрөг бол тухайн талбар <code>null</code> байна.</li>
-<li><code>change</code>, <code>change_percent</code>: өмнөх эерэг хаалтын ханшаас тооцсон өөрчлөлт, дүн ба хувиар (1.5 = 1.5%). Аль нэг хаалтын ханш байхгүй бол хоёулаа <code>null</code> байна.</li>
+<li><code>open</code>, <code>high</code>, <code>low</code>, <code>close</code>: нээлт, дээд, доод, хаалтын ханш. Ханш байхгүй бол <code>null</code> буцаана.</li>
+<li><code>change</code>, <code>change_percent</code>: өмнөх хаалтын ханшаас өөрчлөлт, дүн ба хувиар (1.5 = 1.5%). Хаалтын ханш байхгүй бол <code>null</code> буцаана.</li>
 <li><code>volume</code>: арилжсан ширхэг.</li>
 <li><code>quality.status</code>: <a href="/docs/concepts/data-quality/">ханшийн мөрийн төлөв</a>. Төлөв <code>pass</code> биш бол <code>quality.reasons</code> шалтгааныг буцаана.</li>
 </ul>

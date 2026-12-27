@@ -24,13 +24,13 @@
 <li><code>type</code>: алдааны тайлбарын хаяг.</li>
 <li><code>detail</code>: алдааны шалтгаан, засах арга. Бичвэр нь өөрчлөгдөж болно.</li>
 <li><code>request_id</code>: хүсэлтийн ID.</li>
-<li><code>errors</code> ирсэн бол алдаа бүрийн <code>parameter</code>, <code>code</code>, <code>detail</code>-ийг агуулна.</li>
+<li><code>errors</code>: алдаа бүрийн <code>parameter</code>, <code>code</code>, <code>detail</code>.</li>
 </ul>
 <h2>Дахин илгээх</h2>
-<p>HTTP 429, 502, 503, 504 алдаанд <code>Retry-After</code> <span class="whole">header-т</span> заасан секундийн дараа дахин илгээнэ. Header байхгүй бол оролдлого бүрд илүү удаан хүлээнэ. Хүлээх хугацаа 60 секундээс хэтрээгүй бол Python client анхдагч тохиргоогоор хоёр хүртэл удаа дахин илгээнэ. Бусад 4xx алдаанд хүсэлтээ засна.</p>
+<p>HTTP 429, 502, 503, 504 алдаанд <code>Retry-After</code> <span class="whole">header-т</span> заасан секундийн дараа дахин илгээнэ. Header байхгүй бол оролдлого бүрийн хүлээх хугацааг уртасгана. Хүлээх хугацаа 60 секундээс хэтрээгүй бол Python client анхдагч тохиргоогоор хоёр хүртэл удаа дахин илгээнэ. Бусад 4xx алдаанд хүсэлтээ засна.</p>
 <h2>Хүсэлт</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Код</th><th scope="col">HTTP</th><th scope="col">Тайлбар</th></tr></thead><tbody>
-<tr><td data-label="Код"><span id="invalid_parameter"></span><code>invalid_parameter</code></td><td data-label="HTTP">422</td><td data-label="Тайлбар">Параметр дутуу эсвэл утга нь буруу. Шалтгааныг <code>detail</code>, ирсэн бол <code>errors</code> заана.</td></tr>
+<tr><td data-label="Код"><span id="invalid_parameter"></span><code>invalid_parameter</code></td><td data-label="HTTP">422</td><td data-label="Тайлбар">Параметр дутуу эсвэл утга нь буруу. Шалтгааныг <code>detail</code>, <code>errors</code> буцаана.</td></tr>
 <tr><td data-label="Код"><span id="unknown_parameter"></span><code>unknown_parameter</code></td><td data-label="HTTP">422</td><td data-label="Тайлбар"><span class="whole">Endpoint-д</span> ийм параметр байхгүй. Нэрийг API лавлахаас шалгана.</td></tr>
 <tr><td data-label="Код"><span id="invalid_cursor"></span><code>invalid_cursor</code></td><td data-label="HTTP">422</td><td data-label="Тайлбар">Cursor хүчингүй эсвэл өөр хүсэлтийнх. Өмнөх хариуны <code>data.next_cursor</code> утгыг өөрчлөлгүй дамжуулна. Зөвхөн <code>limit</code> утгыг өөрчилж болно.</td></tr>
 <tr><td data-label="Код"><span id="invalid_request"></span><code>invalid_request</code></td><td data-label="HTTP">400, 422</td><td data-label="Тайлбар">Хүсэлтийн бүтэц буруу эсвэл шаардлагатай талбар дутуу. API лавлахтай тулгана.</td></tr>
@@ -42,11 +42,11 @@
 </tbody></table></div>
 <h2>API key ба token</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Код</th><th scope="col">HTTP</th><th scope="col">Тайлбар</th></tr></thead><tbody>
-<tr><td data-label="Код"><span id="api_key_required"></span><code>api_key_required</code></td><td data-label="HTTP">401</td><td data-label="Тайлбар">Хүсэлтэд API key алга. <code>Authorization: Bearer</code> эсвэл <code>x-api-key</code> <span class="whole">header-ээр</span> илгээнэ.</td></tr>
+<tr><td data-label="Код"><span id="api_key_required"></span><code>api_key_required</code></td><td data-label="HTTP">401</td><td data-label="Тайлбар">Хүсэлтэд API key байхгүй. <code>Authorization: Bearer</code> эсвэл <code>x-api-key</code> <span class="whole">header-ээр</span> илгээнэ.</td></tr>
 <tr><td data-label="Код"><span id="credential_invalid"></span><code>credential_invalid</code>, <span id="credential_revoked"></span><code>credential_revoked</code></td><td data-label="HTTP">401</td><td data-label="Тайлбар">API key буруу, цуцлагдсан, эсвэл project нь хаагдсан. Түлхүүрээ шалгана, эсвэл шинээр үүсгэнэ.</td></tr>
 <tr><td data-label="Код"><span id="project_revoked"></span><code>project_revoked</code></td><td data-label="HTTP">401, 403</td><td data-label="Тайлбар">Project хаагдсан. Өөр <span class="whole">project-ийн</span> түлхүүр ашиглана.</td></tr>
 <tr><td data-label="Код"><span id="token_expired"></span><code>token_expired</code></td><td data-label="HTTP">401</td><td data-label="Тайлбар">Түр <span class="whole">token-ий</span> хугацаа дууссан. Шинээр авна.</td></tr>
-<tr><td data-label="Код"><span id="token_revoked"></span><code>token_revoked</code>, <span id="key_unknown"></span><code>key_unknown</code>, <span id="key_revoked"></span><code>key_revoked</code>, <span id="key_not_valid"></span><code>key_not_valid</code></td><td data-label="HTTP">401</td><td data-label="Тайлбар">Түр token эсвэл түүнд гарын үсэг зурсан түлхүүр хүчингүй. Шинэ token авна.</td></tr>
+<tr><td data-label="Код"><span id="token_revoked"></span><code>token_revoked</code>, <span id="key_unknown"></span><code>key_unknown</code>, <span id="key_revoked"></span><code>key_revoked</code>, <span id="key_not_valid"></span><code>key_not_valid</code></td><td data-label="HTTP">401</td><td data-label="Тайлбар">Түр token хүчингүй. Шинэ token авна.</td></tr>
 <tr><td data-label="Код"><span id="token_malformed"></span><code>token_malformed</code>, <span id="token_signature_invalid"></span><code>token_signature_invalid</code>, <span id="token_lifetime_invalid"></span><code>token_lifetime_invalid</code>, <span id="claims_invalid"></span><code>claims_invalid</code>, <span id="issuer_mismatch"></span><code>issuer_mismatch</code></td><td data-label="HTTP">401</td><td data-label="Тайлбар">Түр token дутуу, өөрчлөгдсөн, эсвэл <span class="whole">T21-ийнх</span> биш. Developer <span class="whole">Platform-оос</span> шинээр авна.</td></tr>
 <tr><td data-label="Код"><span id="token_not_yet_valid"></span><code>token_not_yet_valid</code></td><td data-label="HTTP">401</td><td data-label="Тайлбар">Түр token хүчинтэй болоогүй байна. Token авсан компьютерийн цагийг шалгана.</td></tr>
 <tr><td data-label="Код"><span id="token_format_unsupported"></span><code>token_format_unsupported</code></td><td data-label="HTTP">401</td><td data-label="Тайлбар">Илгээсэн утга <span class="whole">T21-ийн</span> token биш. API key эсвэл шинэ token илгээнэ.</td></tr>
@@ -54,7 +54,7 @@
 </tbody></table></div>
 <h2>Scope ба Open түвшин</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Код</th><th scope="col">HTTP</th><th scope="col">Тайлбар</th></tr></thead><tbody>
-<tr><td data-label="Код"><span id="scope_missing"></span><code>scope_missing</code></td><td data-label="HTTP">403</td><td data-label="Тайлбар">API <span class="whole">key-д</span> хэрэгтэй scope алга. <span class="whole">Scope-ийг</span> Developer <span class="whole">Platform-оос</span> хүсэж, зөвшөөрсний дараа шинэ түлхүүр үүсгэнэ.</td></tr>
+<tr><td data-label="Код"><span id="scope_missing"></span><code>scope_missing</code></td><td data-label="HTTP">403</td><td data-label="Тайлбар">API <span class="whole">key-д</span> шаардлагатай scope байхгүй. <span class="whole">Scope-ийг</span> Developer <span class="whole">Platform-оос</span> хүсэж, зөвшөөрсний дараа шинэ түлхүүр үүсгэнэ.</td></tr>
 <tr><td data-label="Код"><span id="outside_open_access"></span><code>outside_open_access</code></td><td data-label="HTTP">403</td><td data-label="Тайлбар">Хүссэн хугацаа, шүүлтүүр, тооцоолол эсвэл файл <a href="/docs/access/">Open түвшинд</a> багтаагүй.</td></tr>
 </tbody></table></div>
 <h2>Хүсэлтийн хязгаар ба үйлчилгээ</h2>
@@ -70,11 +70,11 @@
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Код</th><th scope="col">HTTP</th><th scope="col">Тайлбар</th></tr></thead><tbody>
 <tr><td data-label="Код"><span id="session_required"></span><code>session_required</code></td><td data-label="HTTP">401</td><td data-label="Тайлбар">Нэвтрээгүй эсвэл нэвтрэлтийн хугацаа дууссан. <span class="whole">GitHub-ээр</span> дахин нэвтэрнэ.</td></tr>
 <tr><td data-label="Код"><span id="oauth_state_invalid"></span><code>oauth_state_invalid</code></td><td data-label="HTTP">401</td><td data-label="Тайлбар">Нэвтрэлт 10 минутаас удсан эсвэл өөр хөтчөөс эхэлсэн. Дахин нэвтэрнэ.</td></tr>
-<tr><td data-label="Код"><span id="oauth_unavailable"></span><code>oauth_unavailable</code></td><td data-label="HTTP">502</td><td data-label="Тайлбар">GitHub нэвтрэлтийг дуусгасангүй. Хэдэн минутын дараа дахин нэвтэрнэ.</td></tr>
+<tr><td data-label="Код"><span id="oauth_unavailable"></span><code>oauth_unavailable</code></td><td data-label="HTTP">502</td><td data-label="Тайлбар">GitHub нэвтрэлт амжилтгүй болсон. Хэдэн минутын дараа дахин нэвтэрнэ.</td></tr>
 <tr><td data-label="Код"><span id="origin_rejected"></span><code>origin_rejected</code></td><td data-label="HTTP">403</td><td data-label="Тайлбар">Хүсэлт өөр сайтаас ирсэн. Developer <span class="whole">Platform-ийн</span> хуудаснаас илгээнэ.</td></tr>
 <tr><td data-label="Код"><span id="csrf_rejected"></span><code>csrf_rejected</code></td><td data-label="HTTP">403</td><td data-label="Тайлбар">Хуудас хуучирсан. Дахин ачаалж, маягтыг илгээнэ.</td></tr>
 <tr><td data-label="Код"><span id="scope_not_granted"></span><code>scope_not_granted</code></td><td data-label="HTTP">403</td><td data-label="Тайлбар">API <span class="whole">key-д</span> байхгүй <span class="whole">scope-оор</span> token хүссэн. <code>scopes</code>-ийг орхивол түлхүүрийн бүх scope орно.</td></tr>
-<tr><td data-label="Код"><span id="scope_not_grantable"></span><code>scope_not_grantable</code></td><td data-label="HTTP">403</td><td data-label="Тайлбар">Танд зөвшөөрөөгүй <span class="whole">scope-той</span> түлхүүр үүсгэх гэсэн. <span class="whole">Scope-ийг</span> эхлээд хүснэ.</td></tr>
+<tr><td data-label="Код"><span id="scope_not_grantable"></span><code>scope_not_grantable</code></td><td data-label="HTTP">403</td><td data-label="Тайлбар">Бүртгэлд зөвшөөрөөгүй scope сонгосон. <span class="whole">Scope-ийг</span> эхлээд хүснэ.</td></tr>
 </tbody></table></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>

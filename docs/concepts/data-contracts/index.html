@@ -11,16 +11,16 @@
   <h2>JSON хариуны бүтэц</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Талбар</th><th scope="col">Утга</th></tr></thead><tbody>
 <tr><td data-label="Талбар"><code>api_version</code></td><td data-label="Утга"><span class="whole">API-ийн</span> хувилбар</td></tr>
-<tr><td data-label="Талбар"><code>generated_at</code></td><td data-label="Утга">Хариуг бэлдсэн цаг, UTC</td></tr>
+<tr><td data-label="Талбар"><code>generated_at</code></td><td data-label="Утга">Хариу үүсгэсэн цаг, UTC</td></tr>
 <tr><td data-label="Талбар"><code>request_id</code></td><td data-label="Утга">Хүсэлтийн ID</td></tr>
 <tr><td data-label="Талбар"><code>endpoint</code>, <code>params</code></td><td data-label="Утга">Endpoint, ашигласан параметрүүд</td></tr>
 <tr><td data-label="Талбар"><code>access</code></td><td data-label="Утга">Тухайн хүсэлтийн <a href="/docs/access/">хандалтын түвшин</a></td></tr>
 <tr><td data-label="Талбар"><code>data</code></td><td data-label="Утга">Өгөгдөл</td></tr>
 </tbody></table></div>
 <h2>Жагсаалт</h2>
-<p><code>limit</code> нэг хуудсанд буцаах мөрийн дээд тоог заана. Утга нь 1–1,000, анхдагч нь 100. <code>data.has_more</code> нь <code>true</code> бол <code>data.next_cursor</code> утгыг дараагийн хүсэлтийн <code>cursor</code> талбарт өгнө. Зөвхөн <code>limit</code> утгыг өөрчилж болно. Сүүлийн хуудсанд <code>data.next_cursor</code> нь <code>null</code> байна. Хугацаатай жагсаалт сүүлийн өдрөөс эхэлнэ. Python <span class="whole">client-ийн</span> <code>all()</code> тухайн хуудаснаас эхлэн сүүлийн хуудас хүртэлх мөрүүдийг буцаана.</p>
+<p><code>limit</code> нэг хуудсанд буцаах мөрийн дээд тоог заана. Утга нь 1–1,000, анхдагч нь 100. <code>data.has_more</code> нь <code>true</code> бол <code>data.next_cursor</code> утгыг дараагийн хүсэлтийн <code>cursor</code> талбарт өгнө. Зөвхөн <code>limit</code> утгыг өөрчилж болно. Сүүлийн хуудсанд <code>data.next_cursor</code> <code>null</code> буцаана. Огноогоор эрэмбэлсэн жагсаалт сүүлийн өдрөөс эхэлнэ. Python <span class="whole">client-ийн</span> <code>all()</code> тухайн хуудаснаас эхлэн сүүлийн хуудас хүртэлх мөрүүдийг буцаана.</p>
 <h2>Хувилбар</h2>
-<p><code>/v1/</code> хувилбарт шинэ endpoint, заавал биш параметр, хариуны талбар, алдааны код нэмэгдэж болно. Программ танихгүй талбарыг алгасах ёстой.</p>
+<p><code>/v1/</code> хувилбарт шинэ endpoint, заавал биш параметр, хариуны талбар, алдааны код нэмэгдэж болно. Клиент танихгүй талбарыг алгасна.</p>
 <p>Нэрийг хасах, солих, төрөл, хэмжих нэгж, утгыг өөрчлөх, параметрийг заавал болгох, хариуны <code>enum</code>-д утга нэмэх өөрчлөлт <code>/v2/</code> хувилбарт орно. <code>/v1/</code> дор хаяж 12 сар зэрэг ажиллана.</p>
 <p>Өгөгдөл нэмэх, засахад хувилбар өөрчлөгдөхгүй.</p></article>
 </div></main>

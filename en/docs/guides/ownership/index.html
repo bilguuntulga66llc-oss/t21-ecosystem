@@ -35,9 +35,9 @@ for holder in ownership["entities"]:
 <li><code>data.ownership.hhi</code>: the Herfindahl-Hirschman index, 0–10,000, over the shareholders in the list.</li>
 <li><code>data.captured_at</code>: when the list was retrieved from the source.</li>
 </ul>
-<p>Concentration measures are <code>null</code> on Open. They are also <code>null</code> if the percentages are missing or inconsistent. Concentration alone: <code>GET /v1/companies/{symbol}/ownership-concentration</code>, with the <code>analytics:read</code> scope.</p>
+<p>Concentration measures are <code>null</code> on Open. Concentration alone: <code>GET /v1/companies/{symbol}/ownership-concentration</code>, with the <code>analytics:read</code> scope.</p>
 <h2>History</h2>
-<p>For each date, <code>GET /v1/companies/{symbol}/shareholders/history</code> lists only the shareholders whose holding was updated that day. With <code>as_of</code>, <code>data.holders_as_of</code> returns the latest record for each named holder on or before that date.</p>
+<p>For each date, <code>GET /v1/companies/{symbol}/shareholders/history</code> lists only the shareholders whose holding was updated that day. With <code>as_of</code>, <code>data.holders_as_of</code> returns each holder’s latest record as of that date.</p>
 <p><code>GET /v1/companies/{symbol}/shareholders/changes</code> returns the current list, the history, and the changes together. Both need the <code>ownership:read</code> scope.</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>

@@ -38,13 +38,13 @@
 <tr><td data-label="Data">Financial ratios, valuation history, total return, risk measures, ownership concentration, and statement reconciliation</td><td data-label="Open">Not included</td><td data-label="Pro and Enterprise">All</td></tr>
 <tr><td data-label="Data">MCP</td><td data-label="Open">Official statistics and the dataset catalog</td><td data-label="Pro and Enterprise">All tools</td></tr>
 </tbody></table></div>
-<p>Open includes the latest trading day and the preceding 89 calendar days. A request for an earlier date returns HTTP 403 with <code>outside_open_access</code>. <a href="/en/pricing/">Plans</a></p>
+<p>On Open, a request for a date before the last 90 days returns HTTP 403 with <code>outside_open_access</code>. <a href="/en/pricing/">Plans</a></p>
 <p>Split-adjusted prices need the <code>market:read</code> scope. The <code>shareholders</code> response includes rankings and concentration measures with <code>ownership:read</code>.</p>
-<p>On Open, the 90-day limit on corporate actions applies only to dividends. The dividend register returns <code>null</code> for <code>paid_from</code> on Open. Use <code>disclosures:read</code> to see which period’s profit funded the dividend.</p>
+<p>On Open, the 90-day limit on corporate actions applies only to dividends. <code>paid_from</code> needs the <code>disclosures:read</code> scope and is <code>null</code> on Open.</p>
 <h2><code>access</code> in a response</h2>
 <p><code>access.tier</code> is <code>public</code> for requests that need no API key, <code>open</code> on the Open plan, and <code>full</code> with full access.</p>
 <p>On the Open plan, <code>rule</code> names the part included: <code>all</code> for all rows, <code>window</code> for the last 90 days, <code>latest</code> for the latest statement, <code>current</code> for the current data. For <code>window</code>, <code>date_from</code> and <code>date_to</code> mark the first and last days of the 90-day period.</p>
-<p><code>rows_withheld</code> counts rows excluded by Open access before pagination.</p>
+<p><code>rows_withheld</code> is the number of rows that Open does not include.</p>
 <h2>Endpoints that need no API key</h2>
 <ul>
 <li>Official statistics: <code>GET /v1/macro/statistics</code>, <code>GET /v1/macro/statistics/{table_id}</code>, <code>GET /v1/macro/statistics/files/{file_name}</code></li>
@@ -66,7 +66,7 @@
 <pre class="doc-code" tabindex="0"><code>curl -X POST https://platform.t21.one/v1/token \
   -H "Content-Type: application/json" \
   -d "{\"credential_secret\": \"$T21_API_KEY\"}"</code></pre>
-<p>The response has <code>access_token</code>, <code>token_type</code>, <code>expires_in</code>, and <code>scopes</code>. Send the token the same way as an API key. It is a PASETO <code>v4.public</code> token (Ed25519).</p></article>
+<p>The response returns <code>access_token</code>, <code>token_type</code>, <code>expires_in</code>, and <code>scopes</code>. Send the token the same way as an API key. It is a PASETO <code>v4.public</code> token (Ed25519).</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
  <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Plans</a><a href="/en/about/">About</a><a href="/en/ecosystem/">Built on T21</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

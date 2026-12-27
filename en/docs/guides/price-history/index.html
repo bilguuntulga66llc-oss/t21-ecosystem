@@ -33,8 +33,8 @@ for row in t21.prices("APU", limit=5).rows:
 <p><code>data.prices</code> starts with the latest day. Share prices are in tugrik.</p>
 <ul>
 <li><code>date</code>: the trading date.</li>
-<li><code>open</code>, <code>high</code>, <code>low</code>, <code>close</code>: the opening, highest, lowest, and closing prices. Each field returns <code>null</code> if its price is missing, zero, or negative.</li>
-<li><code>change</code>, <code>change_percent</code>: the change from the last positive close, as an amount and a percentage (1.5 = 1.5%). Both are <code>null</code> if either close is missing.</li>
+<li><code>open</code>, <code>high</code>, <code>low</code>, <code>close</code>: the opening, highest, lowest, and closing prices. Each field returns <code>null</code> if there is no price.</li>
+<li><code>change</code>, <code>change_percent</code>: the change from the previous close, as an amount and a percentage (1.5 = 1.5%). Both return <code>null</code> if there is no close.</li>
 <li><code>volume</code>: the number of shares traded.</li>
 <li><code>quality.status</code>: the <a href="/en/docs/concepts/data-quality/">price row status</a>. For any status other than <code>pass</code>, <code>quality.reasons</code> lists the reasons.</li>
 </ul>

@@ -11,14 +11,14 @@
   <h2>Ханшийн мөрийн төлөв</h2>
 <p>Төлөв <code>pass</code> биш бол <code>quality.reasons</code> шалтгааныг буцаана.</p>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><caption><code>quality.status</code></caption><thead><tr><th scope="col">Төлөв</th><th scope="col">Утга</th></tr></thead><tbody>
-<tr><td data-label="Төлөв"><code>pass</code></td><td data-label="Утга">Арилжсан ширхэг болон дөрвөн ханш эерэг, доод ханш дээд ханшаас хэтрээгүй.</td></tr>
-<tr><td data-label="Төлөв"><code>no_trade</code></td><td data-label="Утга">Тухайн өдөр арилжаагүй, арилжсан ширхэг тэг.</td></tr>
-<tr><td data-label="Төлөв"><code>review_required</code></td><td data-label="Утга">Утга дутуу, хүчингүй эсвэл хоорондоо зөрсөн.</td></tr>
+<tr><td data-label="Төлөв"><code>pass</code></td><td data-label="Утга">Ханш, ширхэг бүрэн, зөрүүгүй.</td></tr>
+<tr><td data-label="Төлөв"><code>no_trade</code></td><td data-label="Утга">Тухайн өдөр арилжаагүй.</td></tr>
+<tr><td data-label="Төлөв"><code>review_required</code></td><td data-label="Утга">Утга дутуу, буруу эсвэл зөрүүтэй.</td></tr>
 </tbody></table></div>
 <h2>Хоосон ба тэг</h2>
 <ul>
-<li><code>null</code>: утга байхгүй. Тооцоолсон үзүүлэлт хоосон бол шалтгаан нь <code>nulls</code> талбарт байна.</li>
-<li><code>0</code>: утга тэг. Өдрийн нээлт, дээд, доод, хаалтын ханш тэг бол <code>null</code> буцаана.</li>
+<li><code>null</code>: утга байхгүй. Тооцоолсон үзүүлэлт <code>null</code> бол <code>nulls</code> шалтгааныг буцаана.</li>
+<li><code>0</code>: утга тэг.</li>
 </ul>
 <h2>Өгөгдлийн төлөв</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><caption><code>source_read.status</code></caption><thead><tr><th scope="col">Төлөв</th><th scope="col">Утга</th></tr></thead><tbody>
@@ -27,7 +27,7 @@
 <tr><td data-label="Төлөв"><code>never_read</code></td><td data-label="Утга">Өгөгдөл байхгүй.</td></tr>
 </tbody></table></div>
 <h2>Ханшийн түүхийн шалгалт</h2>
-<p><code>GET /v1/securities/{symbol}/price-integrity</code> мөргүй болон давхардсан огноо, ханш эсвэл ширхэг нь дутуу, буруу мөрүүдийг буцаана.</p></article>
+<p><code>GET /v1/securities/{symbol}/price-integrity</code> дутуу, давхардсан огноо, алдаатай мөрийг буцаана.</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
  <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Хандалтын түвшин</a><a href="/about/">T21-ийн тухай</a><a href="/ecosystem/">Экосистем</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

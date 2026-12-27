@@ -11,14 +11,14 @@
   <h2>Price row status</h2>
 <p><code>quality.reasons</code> returns the reasons when the status is not <code>pass</code>.</p>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><caption><code>quality.status</code></caption><thead><tr><th scope="col">Status</th><th scope="col">Meaning</th></tr></thead><tbody>
-<tr><td data-label="Status"><code>pass</code></td><td data-label="Meaning">Volume and all four prices are positive, and the low does not exceed the high.</td></tr>
-<tr><td data-label="Status"><code>no_trade</code></td><td data-label="Meaning">The security did not trade that day; volume is zero.</td></tr>
+<tr><td data-label="Status"><code>pass</code></td><td data-label="Meaning">Prices and volume are complete and consistent.</td></tr>
+<tr><td data-label="Status"><code>no_trade</code></td><td data-label="Meaning">The security did not trade that day.</td></tr>
 <tr><td data-label="Status"><code>review_required</code></td><td data-label="Meaning">A value is missing, invalid, or inconsistent.</td></tr>
 </tbody></table></div>
 <h2>Missing and zero</h2>
 <ul>
-<li><code>null</code>: there is no value. If a calculated figure is missing, <code>nulls</code> gives the reason.</li>
-<li><code>0</code>: the value is zero. Daily opening, high, low, and closing prices of zero return <code>null</code>.</li>
+<li><code>null</code>: there is no value. If a calculated figure is <code>null</code>, <code>nulls</code> returns the reason.</li>
+<li><code>0</code>: the value is zero.</li>
 </ul>
 <h2>Status of the data</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><caption><code>source_read.status</code></caption><thead><tr><th scope="col">Status</th><th scope="col">Meaning</th></tr></thead><tbody>
@@ -27,7 +27,7 @@
 <tr><td data-label="Status"><code>never_read</code></td><td data-label="Meaning">There is no data.</td></tr>
 </tbody></table></div>
 <h2>Price history checks</h2>
-<p><code>GET /v1/securities/{symbol}/price-integrity</code> returns dates without a row, duplicate dates, and rows with a missing or invalid price or volume.</p></article>
+<p><code>GET /v1/securities/{symbol}/price-integrity</code> returns missing dates, duplicate dates, and rows with missing or invalid values.</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
  <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Plans</a><a href="/en/about/">About</a><a href="/en/ecosystem/">Built on T21</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

@@ -38,13 +38,13 @@
 <tr><td data-label="Өгөгдөл">Санхүүгийн харьцаа, үнэлгээний түүх, нийт өгөөж, эрсдэлийн хэмжүүр, эзэмшлийн төвлөрөл, тайлангийн тулгалт</td><td data-label="Open">Багтаагүй</td><td data-label="Pro, Enterprise">Бүгд</td></tr>
 <tr><td data-label="Өгөгдөл">MCP</td><td data-label="Open">Албан ёсны статистик, өгөгдлийн багцын жагсаалт</td><td data-label="Pro, Enterprise">Бүх хэрэгсэл</td></tr>
 </tbody></table></div>
-<p>Open түвшний 90 хоногт сүүлийн арилжааны өдөр болон өмнөх хуанлийн 89 өдөр багтана. Түүнээс өмнөх огноонд HTTP 403, <code>outside_open_access</code> алдаа ирнэ. <a href="/pricing/">Хандалтын түвшин</a></p>
+<p>Open түвшинд сүүлийн 90 хоногоос өмнөх огноонд HTTP 403, <code>outside_open_access</code> алдаа буцаана. <a href="/pricing/">Хандалтын түвшин</a></p>
 <p>Хуваалтад тохируулсан ханш <code>market:read</code> scope шаардана. <code>shareholders</code> хүсэлтэд <code>ownership:read</code> scope байвал эрэмбэ, төвлөрлийн үзүүлэлтүүд багтана.</p>
-<p>Open түвшинд компанийн үйл явдлаас зөвхөн ногдол ашгийг 90 хоногоор хязгаарлана. Ногдол ашгийн бүртгэлд <code>paid_from</code> нь <code>null</code> байна. Ногдол ашгийг аль үеийн ашгаас хуваарилсныг <code>disclosures:read</code> <span class="whole">scope-оор</span> авна.</p>
+<p>Open түвшний 90 хоногийн хязгаар компанийн үйл явдлаас зөвхөн ногдол ашигт үйлчилнэ. <code>paid_from</code> <code>disclosures:read</code> scope шаардана, Open түвшинд <code>null</code> буцаана.</p>
 <h2>Хариун дахь <code>access</code></h2>
 <p><code>access.tier</code> нь API key шаардахгүй хүсэлтэд <code>public</code>, Open түвшинд <code>open</code>, бүрэн хандалттай үед <code>full</code> байна.</p>
 <p>Open түвшинд <code>rule</code> багтсан хэсгийг заана: <code>all</code> бүх мөр, <code>window</code> сүүлийн 90 хоног, <code>latest</code> хамгийн сүүлийн тайлан, <code>current</code> одоогийн мэдээлэл. <code>window</code> үед <code>date_from</code>, <code>date_to</code> нь 90 хоногийн эхний ба сүүлийн өдөр.</p>
-<p><code>rows_withheld</code> нь хуудаслахаас өмнө Open түвшний хязгаараар хассан мөрийн тоо.</p>
+<p><code>rows_withheld</code> нь Open түвшинд багтаагүй мөрийн тоо.</p>
 <h2>API key шаардахгүй endpoint</h2>
 <ul>
 <li>Албан ёсны статистик: <code>GET /v1/macro/statistics</code>, <code>GET /v1/macro/statistics/{table_id}</code>, <code>GET /v1/macro/statistics/files/{file_name}</code></li>
@@ -66,7 +66,7 @@
 <pre class="doc-code" tabindex="0"><code>curl -X POST https://platform.t21.one/v1/token \
   -H "Content-Type: application/json" \
   -d "{\"credential_secret\": \"$T21_API_KEY\"}"</code></pre>
-<p>Хариунд <code>access_token</code>, <code>token_type</code>, <code>expires_in</code>, <code>scopes</code> ирнэ. <span class="whole">Token-ийг</span> API <span class="whole">key-гийн</span> адил илгээнэ. Token нь PASETO <code>v4.public</code> (Ed25519) хэлбэртэй.</p></article>
+<p>Хариу <code>access_token</code>, <code>token_type</code>, <code>expires_in</code>, <code>scopes</code> буцаана. <span class="whole">Token-ийг</span> API <span class="whole">key-гийн</span> адил илгээнэ. Token нь PASETO <code>v4.public</code> (Ed25519) хэлбэртэй.</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
  <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Хандалтын түвшин</a><a href="/about/">T21-ийн тухай</a><a href="/ecosystem/">Экосистем</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

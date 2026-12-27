@@ -8,7 +8,7 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 
 - [Өгөгдлийн каталог](https://t21.one/data/) · [Data catalog](https://t21.one/en/data/). Exchange prices, company financial statements, ownership, and dividends. Sources include exchanges, securities issuers, and Mongolia’s National Statistics Office.
 - [Securities](https://api.t21.one/v1/coverage) and [financial reports](https://api.t21.one/v1/coverage/census). Public coverage counts.
-- [Хувьцааны түүхэн ханш](https://t21.one/docs/guides/price-history/) · [Historical stock prices](https://t21.one/en/docs/guides/price-history/). Daily prices for Mongolian securities since 1999. Use traded or split-adjusted prices.
+- [Хувьцааны түүхэн ханш](https://t21.one/docs/guides/price-history/) · [Historical stock prices](https://t21.one/en/docs/guides/price-history/). Daily prices for Mongolian securities since 1999. Unadjusted or split-adjusted prices.
 - [Санхүүгийн тайлан](https://t21.one/docs/guides/financial-statements/) · [Financial statements](https://t21.one/en/docs/guides/financial-statements/). Read statement lines and verify the original document using its source URL and SHA-256 hash.
 - [Үнэлгээний түүх](https://t21.one/docs/guides/valuation-history/) · [Historical valuations](https://t21.one/en/docs/guides/valuation-history/). Trace P/E and P/B to the price and statements used on the trading day. The inputs endpoint provides the calculation inputs and result together.
 - [MCP guide](https://t21.one/en/docs/guides/mcp/). Connect an AI assistant to the public catalog and official statistics without an API key.
@@ -40,7 +40,7 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - [Architecture](https://t21.one/en/docs/concepts/architecture/): How data reaches your system, and how an API key is checked.
 - [Access](https://t21.one/en/docs/access/): API keys, scopes, plans, and rate limits.
 - [Error codes](https://t21.one/en/docs/errors/): Cause and fix of every error code.
-- [Өгөгдлийг файлаар татах](https://t21.one/docs/guides/dataset-files/) · [Download dataset files](https://t21.one/en/docs/guides/dataset-files/): 19+ datasets, 1,000,000+ rows in Parquet and CSV for quantitative research, backtesting, and machine learning. Daily prices since 1999. Financial statements since 2011. Total returns include dividends. Daily valuations use only statements published before the trading day.
+- [Өгөгдлийг файлаар татах](https://t21.one/docs/guides/dataset-files/) · [Download dataset files](https://t21.one/en/docs/guides/dataset-files/): 19+ datasets, 1,000,000+ rows in Parquet and CSV for quantitative research, backtesting, and machine learning. Daily prices start in 1999. Financial statements since 2011. Total returns include dividends. Daily valuations use only statements published before the trading day.
 - [Point-in-time](https://t21.one/en/docs/concepts/point-in-time/): The data as it was known on a given date.
 - [Data provenance](https://t21.one/en/docs/concepts/provenance/): Source URL and SHA-256 hash for a financial statement, and retrieval times.
 - [Data quality](https://t21.one/en/docs/concepts/data-quality/): Price row checks, and null and zero values.
@@ -64,7 +64,7 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - [Company profiles](https://t21.one/en/data/company-profiles/): Registered name, ISIN, founding and listing dates, chief executive, number of employees, and contact details. (updates: when the information changes; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
 - [Daily prices](https://t21.one/en/data/prices/): Daily open, high, low, and close prices, volume, and turnover for each listed security. (history: from 1999-12-09; updates: every trading day; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
 - [Intraday prices](https://t21.one/en/data/intraday-prices/): Prices during the trading session, every five minutes, with the change from the previous close. (history: from 2026-11-19; updates: every 5 minutes during trading hours; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV)
-- [Market indices](https://t21.one/en/data/indices/): Daily levels of market indices, including TOP-20, MSE-A, and MSE-B. (updates: every trading day; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV)
+- [Market indices](https://t21.one/en/data/indices/): Daily levels of the TOP-20, MSE-A, and MSE-B indices. (updates: every trading day; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV)
 - [Market capitalization](https://t21.one/en/data/market-capitalization/): Market capitalization and last price of each listed company. (updates: every trading day; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV)
 - [Block trades](https://t21.one/en/data/trades/): Price, volume, and turnover of block trades, by security and day. (updates: each day with a block trade; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV)
 - [Financial statements as filed](https://t21.one/en/data/statements/): Statement of financial position, income statement, statement of changes in equity, and cash flow statement, line by line. (history: from 2011; updates: when a new statement is published; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
@@ -72,13 +72,13 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - [Board and officials](https://t21.one/en/data/board-officials/): Board members, officials, and executives, with positions and shareholdings. (updates: when the information changes; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV)
 - [Company announcements](https://t21.one/en/data/announcements/): Title, full text, tables, links, and publication date of each announcement, in Mongolian. (updates: when a new announcement is published; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
 - [Dividends](https://t21.one/en/data/dividends/): Dividends per share and in total, with the decision, record, and payment dates. (history: from 2013; updates: when a dividend is announced; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV)
-- [Financial ratios](https://t21.one/en/data/financial-ratios/): Returns, margins, leverage, turnover, and growth, from the filed statements. (updates: when a new statement is published; delivery: API, MCP, Parquet, CSV)
+- [Financial ratios](https://t21.one/en/data/financial-ratios/): Returns, margins, leverage, turnover, and growth, by financial year. (updates: when a new statement is published; delivery: API, MCP, Parquet, CSV)
 - [Valuation history](https://t21.one/en/data/valuation-history/): Market capitalization, P/E, P/B, and earnings per share for each trading day, from the statements published before that day. (updates: every trading day; delivery: API, MCP, Parquet, CSV)
 - [Ownership concentration](https://t21.one/en/data/ownership-concentration/): Largest holder’s share, combined shares of the top three and top five holders, and the HHI. (updates: when the shareholder list is updated; delivery: API, MCP, Parquet, CSV)
 - [Risk measures](https://t21.one/en/data/risk-measures/): Volatility, maximum drawdown, the largest daily move, and return outliers. (updates: every trading day; delivery: API, Parquet, CSV)
-- [Total return](https://t21.one/en/data/total-return/): Price return and total return, dividends included, by trading day. (updates: every trading day; delivery: API, Parquet, CSV)
-- [Statement reconciliation](https://t21.one/en/data/statement-reconciliation/): Figures of the filed statements compared with the quarterly summary of the same period. (updates: when a new statement is published; delivery: API, Parquet, CSV)
-- [Official statistics](https://t21.one/en/data/official-statistics/): Prices, money, banking, exchange rates, securities, GDP, debt, budget, balance of payments, and other indicators. (updates: monthly or quarterly, depending on the table; source: National Statistics Office of Mongolia; delivery: API, MCP, Parquet, CSV)
+- [Total return](https://t21.one/en/data/total-return/): Price return and total return by trading day. (updates: every trading day; delivery: API, Parquet, CSV)
+- [Statement reconciliation](https://t21.one/en/data/statement-reconciliation/): Financial statement figures, quarterly summary figures, and the differences. (updates: when a new statement is published; delivery: API, Parquet, CSV)
+- [Official statistics](https://t21.one/en/data/official-statistics/): Prices, money, banking, exchange rates, securities, GDP, debt, budget, and balance of payments. (updates: monthly or quarterly, depending on the table; source: National Statistics Office of Mongolia; delivery: API, MCP, Parquet, CSV)
 
 ## Ecosystem projects
 
