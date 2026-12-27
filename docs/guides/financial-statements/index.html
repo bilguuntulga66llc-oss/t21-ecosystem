@@ -26,22 +26,23 @@ for filing in response["data"]["financial_statements"]:
             print(line["label"], line["values"])</code></pre>
 <h2>Параметр</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Параметр</th><th scope="col">Утга</th></tr></thead><tbody>
-<tr><td data-label="Параметр"><code>symbol</code></td><td data-label="Утга">Үнэт цаасны код, жишээ нь <code>APU</code>. Бондын кодын налуу зураасыг <code>%2F</code> гэж бичнэ.</td></tr>
+<tr><td data-label="Параметр"><code>symbol</code></td><td data-label="Утга">Үнэт цаасны код. Бондын код дахь налуу зураасыг <code>%2F</code> гэж бичнэ.</td></tr>
 <tr><td data-label="Параметр"><code>year</code></td><td data-label="Утга">Тайлант он. Орхивол хамгийн сүүлийн тайлан ирнэ.</td></tr>
 <tr><td data-label="Параметр"><code>quarter</code></td><td data-label="Утга">Тайлант үе дуусах улирал, 1–4. Жилийн тайлан <span class="whole">4-р</span> улиралд хамаарна.</td></tr>
-<tr><td data-label="Параметр"><code>published_by</code></td><td data-label="Утга">Нийтлэгдсэн огнооны дээд хязгаар, <code>YYYY-MM-DD</code>.</td></tr>
-<tr><td data-label="Параметр"><code>observed_by</code></td><td data-label="Утга">Огноо эсвэл цаг, ISO 8601. Тухайн үед мэдэгдэж байсан өгөгдлийг авна.</td></tr>
+<tr><td data-label="Параметр"><code>published_by</code></td><td data-label="Утга">Энэ өдөр болон түүнээс өмнө нийтлэгдсэн тайлан, <code>YYYY-MM-DD</code>.</td></tr>
+<tr><td data-label="Параметр"><code>observed_by</code></td><td data-label="Утга">Огноо эсвэл цаг (ISO 8601). Тухайн үед мэдэгдэж байсан өгөгдлийг буцаана.</td></tr>
 </tbody></table></div>
 <p><code>year</code>, <code>quarter</code>, <code>published_by</code>, <code>observed_by</code> нь <code>financials:read</code> scope шаардана.</p>
 <h2>Хариу</h2>
 <ul>
-<li><code>data.financial_statements</code>: тайлангууд. <code>statements</code>: санхүүгийн байдал, орлого, өмчийн өөрчлөлт, мөнгөн гүйлгээний тайлан. Нэг улиралд давтан нийтлэгдсэн файл нэг удаа орно.</li>
-<li><code>lines</code>: тайлангийн мөрүүд. <code>label</code> нь мөрийн нэр, <code>values</code> нь <code>columns</code>-ийн дарааллаар бичсэн дүн.</li>
+<li><code>data.financial_statements</code>: нэг улиралд давтан нийтэлсэн файлыг нэг удаа оруулна.</li>
+<li><code>statements</code>: санхүүгийн байдал, орлого, өмчийн өөрчлөлт, мөнгөн гүйлгээний тайлан.</li>
+<li><code>lines</code>: <code>label</code> нь мөрийн нэр, <code>values</code> нь <code>columns</code>-ийн дарааллаар бичсэн дүн.</li>
 <li><code>unit_multiplier</code>: дүнг төгрөгт шилжүүлэх үржүүлэгч, жишээ нь <code>1000</code>.</li>
 <li><code>foreign_unit</code>: төгрөгөөр бус тайлангийн валют, үржүүлэгч.</li>
 <li><code>data.filings</code>: нийтлэгдсэн бүх тайлан, давхардсан нь ч орно.</li>
 </ul>
-<p>Мөрийн нэр, дүнг тайланд бичсэнээр нь өгнө. Эх файлтай тулгах талбарууд: <a href="/docs/concepts/provenance/">Өгөгдлийн гарал үүсэл</a>.</p></article>
+<p>Мөрийн нэр, дүнг тайланд бичсэнээр нь өгнө. <a href="/docs/concepts/provenance/">Өгөгдлийн гарал үүсэл</a></p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
  <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Хандалтын түвшин</a><a href="/about/">T21-ийн тухай</a><a href="/ecosystem/">Экосистем</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

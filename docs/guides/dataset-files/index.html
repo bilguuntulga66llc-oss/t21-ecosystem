@@ -10,26 +10,25 @@
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Байршил"><a href="/docs/">Баримт бичиг</a> <span aria-hidden="true">/</span> Заавар <span aria-hidden="true">/</span> <span aria-current="page">Өгөгдлийг файлаар татах</span></nav><div class="docs-title"><h1>Өгөгдлийг файлаар татах</h1></div>
   <p class="doc-intro">Өгөгдлийн багцын бүтэн түүх, Parquet эсвэл CSV файлаар.</p>
 <h2>Шаардлага</h2>
-<p><a href="/docs/get-started/">API key</a>. <code>files:read</code> scope бүтэн файлыг, <code>open:read</code> 100 хүртэл мөртэй жишээ файлыг өгнө. Файлын жагсаалт, албан ёсны статистикийн файлд API key шаардахгүй.</p>
+<p>Бүтэн файлд <code>files:read</code>, 100 хүртэл мөртэй жишээ файлд <code>open:read</code> <span class="whole">scope-той</span> <a href="/docs/get-started/">API key</a> ашиглана. Файлын жагсаалт, албан ёсны статистикийн файлд API key шаардахгүй.</p>
 <h2>1. Багцын ID олох</h2>
 <pre class="doc-code" tabindex="0"><code>curl "https://api.t21.one/v1/datasets"</code></pre>
-<p>ID нь <code>dcterms:identifier</code> талбарт байна. Жишээ нь өдрийн ханш <code>ds_q48yyrcx</code>.</p>
+<p>Өдрийн ханшийн <code>dcterms:identifier</code> нь <code>ds_q48yyrcx</code>.</p>
 <h2>2. Файлуудыг жагсаах</h2>
 <pre class="doc-code" tabindex="0"><code>curl "https://api.t21.one/v1/datasets/ds_q48yyrcx/files"</code></pre>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Талбар</th><th scope="col">Утга</th></tr></thead><tbody>
-<tr><td data-label="Талбар"><code>file_name</code></td><td data-label="Утга">Файлын нэр. Агуулга өөрчлөгдвөл нэр нь өөрчлөгдөнө.</td></tr>
-<tr><td data-label="Талбар"><code>format</code></td><td data-label="Утга"><code>parquet</code> эсвэл <code>csv</code> (<span class="whole">gzip-ээр</span> шахсан).</td></tr>
-<tr><td data-label="Талбар"><code>sample</code></td><td data-label="Утга">Жишээ файл эсэх.</td></tr>
-<tr><td data-label="Талбар"><code>year</code></td><td data-label="Утга">Мөрүүдийн он. Нэг файлд бүх он багтсан бол <code>null</code>.</td></tr>
-<tr><td data-label="Талбар"><code>row_count</code>, <code>size_bytes</code></td><td data-label="Утга">Мөрийн тоо, файлын хэмжээ.</td></tr>
-<tr><td data-label="Талбар"><code>sha256</code></td><td data-label="Утга">Татсан файлаа шалгах SHA-256.</td></tr>
-<tr><td data-label="Талбар"><code>download_path</code></td><td data-label="Утга">Татах зам.</td></tr>
+<tr><td data-label="Талбар"><code>file_name</code></td><td data-label="Утга">Агуулга өөрчлөгдөхөд файлын нэр солигдоно.</td></tr>
+<tr><td data-label="Талбар"><code>format</code></td><td data-label="Утга"><code>parquet</code> эсвэл <span class="whole">gzip-ээр</span> шахсан <code>csv</code>. Баганын нэр <span class="whole">API-ийн</span> талбарын нэртэй ижил.</td></tr>
+<tr><td data-label="Талбар"><code>sample</code></td><td data-label="Утга">Жишээ файлд <code>true</code>, бүтэн файлд <code>false</code>.</td></tr>
+<tr><td data-label="Талбар"><code>year</code></td><td data-label="Утга">Бүх оныг хамарсан бол <code>null</code>.</td></tr>
+<tr><td data-label="Талбар"><code>row_count</code>, <code>size_bytes</code></td><td data-label="Утга">Мөрийн тоо, файлын хэмжээ (байт).</td></tr>
+<tr><td data-label="Талбар"><code>sha256</code></td><td data-label="Утга">Файлын хэш.</td></tr>
+<tr><td data-label="Талбар"><code>download_path</code></td><td data-label="Утга">Файлын харьцангуй зам.</td></tr>
 </tbody></table></div>
 <h2>3. Татах</h2>
-<p><code>download_path</code>-ыг <code>https://api.t21.one</code> хаягийн ард залгаж дуудна.</p>
 <pre class="doc-code" tabindex="0"><code>curl --fail -O "https://api.t21.one&lt;download_path&gt;" \
   -H "Authorization: Bearer $T21_API_KEY"</code></pre>
-<p>Python client <span class="whole">SHA-256-г</span> өөрөө шалгана. Доорх код жишээ файлыг татна. Бүтэн файлд <code>sample</code> нь <code>false</code>.</p>
+<p>Python client файлын SHA-256 хэшийг автоматаар шалгана.</p>
 <pre class="doc-code" tabindex="0"><code>from t21 import T21
 
 t21 = T21()
@@ -37,7 +36,7 @@ for file in t21.dataset_files("ds_q48yyrcx").all():
     if file["format"] == "parquet" and file["sample"]:
         t21.download(file, "data")</code></pre>
 <h2>Шинэчлэлт</h2>
-<p>Өмнөх хувилбарыг 90 хоног хадгална. Баганын нэр <span class="whole">API-ийн</span> талбарын нэртэй ижил.</p>
+<p>Өмнөх хувилбарыг 90 хоног хадгална.</p>
 <h2>Түүхэн өгөгдлөөр стратеги шалгах</h2>
 <p><a href="/data/prices/">Өдрийн ханш</a> 1999 оноос. <a href="/data/total-return/">Нийт өгөөжид</a> ногдол ашиг багтана. <a href="/docs/guides/valuation-history/">Өдрийн үнэлгээнд</a> тухайн арилжааны өдрөөс өмнө нийтлэгдсэн <a href="/data/statements/">санхүүгийн тайланг</a> ашиглана.</p></article>
 </div></main>

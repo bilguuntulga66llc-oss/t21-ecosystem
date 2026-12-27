@@ -8,9 +8,8 @@
   <form class="docs-search" role="search" data-docs-search hidden><label class="sr-only" for="docs-q">Баримт бичгээс хайх</label><input id="docs-q" name="q" type="search" placeholder="Хайх" maxlength="80" autocomplete="off"><p class="sr-only" data-search-status role="status" aria-live="polite"></p><ul class="docs-results" data-results hidden></ul></form>
   <nav class="docs-nav" aria-label="Баримт бичгийн цэс"><a class="docs-nav-home" href="/docs/">Баримт бичиг</a><ul><li class="docs-nav-single"><a href="/docs/get-started/">Эхлэх</a></li><li><span class="docs-nav-group">Заавар</span><ul><li><a href="/docs/guides/price-history/">Ханшийн түүх авах</a></li><li><a href="/docs/guides/financial-statements/">Санхүүгийн тайлан авах</a></li><li><a href="/docs/guides/valuation-history/">Үнэлгээг шалгах</a></li><li><a href="/docs/guides/ownership/">Хувь эзэмшлийн мэдээлэл авах</a></li><li><a href="/docs/guides/official-statistics/">Албан ёсны статистик авах</a></li><li><a href="/docs/guides/dataset-files/">Өгөгдлийг файлаар татах</a></li><li><a href="/docs/guides/mcp/"><span class="whole">MCP-ээр</span> холбох</a></li></ul></li><li><span class="docs-nav-group">Ойлголт</span><ul><li><a href="/docs/concepts/architecture/">Системийн бүтэц</a></li><li><a href="/docs/concepts/point-in-time/">Тухайн үеийн өгөгдөл</a></li><li><a href="/docs/concepts/provenance/">Өгөгдлийн гарал үүсэл</a></li><li><a href="/docs/concepts/data-quality/">Өгөгдлийн чанар</a></li><li><a href="/docs/concepts/data-integrity/">Өгөгдлийн бүрэн бүтэн байдал</a></li><li><a href="/docs/concepts/data-contracts/">Хариуны бүтэц ба хувилбар</a></li></ul></li><li class="docs-nav-single"><a href="/docs/access/" aria-current="page">Хандалт</a></li><li class="docs-nav-single"><a href="/docs/data-catalog/">Өгөгдлийн каталог</a></li><li><span class="docs-nav-group">Лавлах</span><ul><li><a href="https://api.t21.one/docs">API лавлах <span aria-hidden="true">↗</span></a></li><li><a href="/docs/errors/">Алдааны код</a></li><li><a href="/docs/changelog/">Өөрчлөлтийн түүх</a></li></ul></li></ul></nav>
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Байршил"><a href="/docs/">Баримт бичиг</a> <span aria-hidden="true">/</span> <span aria-current="page">Хандалт</span></nav><div class="docs-title"><h1>Хандалт</h1></div>
-  <p class="doc-intro">API <span class="whole">key-ийн</span> scope авах өгөгдлийг тодорхойлно.</p>
-<h2>API key</h2>
-<p>API <span class="whole">key-г</span> <a href="https://platform.t21.one/">Developer Platform</a>-д project дотор үүсгэж, хүсэлт бүрд аль нэг <span class="whole">header-ээр</span> илгээнэ:</p>
+  <h2>API key</h2>
+<p><a href="https://platform.t21.one/">Developer Platform</a>-д project дотроо API key үүсгэнэ. Түлхүүрээ дараах хоёр <span class="whole">header-ийн</span> аль нэгээр илгээнэ.</p>
 <ul>
 <li><code>Authorization: Bearer &lt;API key&gt;</code></li>
 <li><code>x-api-key: &lt;API key&gt;</code></li>
@@ -39,7 +38,7 @@
 <tr><td data-label="Өгөгдөл">Санхүүгийн харьцаа, үнэлгээний түүх, нийт өгөөж, эрсдэлийн хэмжүүр, эзэмшлийн төвлөрөл, тайлангийн тулгалт</td><td data-label="Open">Багтаагүй</td><td data-label="Pro, Enterprise">Бүгд</td></tr>
 <tr><td data-label="Өгөгдөл">MCP</td><td data-label="Open">Албан ёсны статистик</td><td data-label="Pro, Enterprise">Бүх хэрэгсэл</td></tr>
 </tbody></table></div>
-<p>90 хоногийг сүүлийн арилжааны өдрөөс ухарч тоолно. Түүнээс өмнөх огноонд HTTP 403, <code>outside_open_access</code> алдаа ирнэ. Төлбөр: <a href="/pricing/">Хандалтын түвшин</a>.</p>
+<p>90 хоногийг сүүлийн арилжааны өдрөөс ухарч тоолно. Түүнээс өмнөх огноонд HTTP 403, <code>outside_open_access</code> алдаа ирнэ. <a href="/pricing/">Хандалтын түвшин</a></p>
 <p>Хуваалтад тохируулсан ханш <code>market:read</code>, эзэмшигчдийн эрэмбэ, төвлөрөл <code>ownership:read</code>, ногдол ашгийн бүртгэлийн <code>paid_from</code> талбар <code>disclosures:read</code> scope шаардана.</p>
 <h2>Хариун дахь <code>access</code></h2>
 <p><code>access.tier</code> нь <code>full</code>, <code>open</code>, <code>public</code>-ийн аль нэг байна. Open түвшинд <code>rule</code> нь багтсан хэсгийг, <code>rows_withheld</code> нь багтаагүй мөрийн тоог, <code>date_from</code>, <code>date_to</code> нь 90 хоногийн эхлэл, төгсгөлийг заана.</p>
@@ -52,7 +51,7 @@
 <li>Үйлчилгээний төлөв: <code>GET /v1/system/health</code></li>
 </ul>
 <h2>Хүсэлтийн хязгаар</h2>
-<p>Хүсэлтийг минутаар тоолно. Хязгаар Pro, Enterprise түвшинд project бүрд, Open түвшинд бүртгэл бүрд, API <span class="whole">key-гүй</span> үед IP хаяг бүрд тусдаа.</p>
+<p>Минутын хязгаарыг Pro, Enterprise түвшинд project бүрээр, Open түвшинд бүртгэл бүрээр, API <span class="whole">key-гүй</span> үед IP хаяг бүрээр тооцно.</p>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Header</th><th scope="col">Утга</th></tr></thead><tbody>
 <tr><td data-label="Header"><code>X-RateLimit-Limit</code></td><td data-label="Утга">Минутанд илгээж болох хүсэлтийн тоо</td></tr>
 <tr><td data-label="Header"><code>X-RateLimit-Remaining</code></td><td data-label="Утга">Энэ минутад үлдсэн хүсэлтийн тоо</td></tr>

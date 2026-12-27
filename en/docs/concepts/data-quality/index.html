@@ -8,10 +8,9 @@
   <form class="docs-search" role="search" data-docs-search data-index="en" hidden><label class="sr-only" for="docs-q">Search the documentation</label><input id="docs-q" name="q" type="search" placeholder="Search" maxlength="80" autocomplete="off"><p class="sr-only" data-search-status role="status" aria-live="polite"></p><ul class="docs-results" data-results hidden></ul></form>
   <nav class="docs-nav" aria-label="Documentation"><a class="docs-nav-home" href="/en/docs/">Documentation</a><ul><li class="docs-nav-single"><a href="/en/docs/get-started/">Get started</a></li><li><span class="docs-nav-group">Guides</span><ul><li><a href="/en/docs/guides/price-history/">Get price history</a></li><li><a href="/en/docs/guides/financial-statements/">Get financial statements</a></li><li><a href="/en/docs/guides/valuation-history/">Verify a historical valuation</a></li><li><a href="/en/docs/guides/ownership/">Get ownership data</a></li><li><a href="/en/docs/guides/official-statistics/">Get official statistics</a></li><li><a href="/en/docs/guides/dataset-files/">Download dataset files</a></li><li><a href="/en/docs/guides/mcp/">Connect over MCP</a></li></ul></li><li><span class="docs-nav-group">Concepts</span><ul><li><a href="/en/docs/concepts/architecture/">Architecture</a></li><li><a href="/en/docs/concepts/point-in-time/">Point-in-time</a></li><li><a href="/en/docs/concepts/provenance/">Data provenance</a></li><li><a href="/en/docs/concepts/data-quality/" aria-current="page">Data quality</a></li><li><a href="/en/docs/concepts/data-integrity/">Data integrity</a></li><li><a href="/en/docs/concepts/data-contracts/">Data contracts</a></li></ul></li><li class="docs-nav-single"><a href="/en/docs/access/">Access</a></li><li class="docs-nav-single"><a href="/en/docs/data-catalog/">Data catalog</a></li><li><span class="docs-nav-group">Reference</span><ul><li><a href="https://api.t21.one/docs">API reference <span aria-hidden="true">↗</span></a></li><li><a href="/en/docs/errors/">Error codes</a></li><li><a href="/en/docs/changelog/">Changelog</a></li></ul></li></ul></nav>
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Breadcrumb"><a href="/en/docs/">Documentation</a> <span aria-hidden="true">/</span> Concepts <span aria-hidden="true">/</span> <span aria-current="page">Data quality</span></nav><div class="docs-title"><h1>Data quality</h1></div>
-  <p class="doc-intro">A missing value is <code>null</code>, never zero.</p>
-<h2>Status of a price row</h2>
-<p>The status is in <code>quality.status</code>, and the checks a row failed are in <code>quality.reasons</code>.</p>
-<div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Status</th><th scope="col">Meaning</th></tr></thead><tbody>
+  <h2>Price row status</h2>
+<p><code>quality.reasons</code> returns the reasons when the status is not <code>pass</code>.</p>
+<div class="table-scroll" tabindex="0"><table class="doc-table"><caption><code>quality.status</code></caption><thead><tr><th scope="col">Status</th><th scope="col">Meaning</th></tr></thead><tbody>
 <tr><td data-label="Status"><code>pass</code></td><td data-label="Meaning">The security traded and all four prices are present.</td></tr>
 <tr><td data-label="Status"><code>no_trade</code></td><td data-label="Meaning">The security did not trade that day.</td></tr>
 <tr><td data-label="Status"><code>review_required</code></td><td data-label="Meaning">A value is missing or contradicts another.</td></tr>
@@ -27,8 +26,8 @@
 <tr><td data-label="Status"><code>source_error</code></td><td data-label="Meaning">The source was unavailable.</td></tr>
 <tr><td data-label="Status"><code>never_read</code></td><td data-label="Meaning">There is no data.</td></tr>
 </tbody></table></div>
-<h2>Checks of a price history</h2>
-<p><code>GET /v1/securities/{symbol}/price-integrity</code> returns the results of the checks on a security’s price history.</p></article>
+<h2>Price history checks</h2>
+<p><code>GET /v1/securities/{symbol}/price-integrity</code></p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
  <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Plans</a><a href="/en/about/">About</a><a href="/en/ecosystem/">Built on T21</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

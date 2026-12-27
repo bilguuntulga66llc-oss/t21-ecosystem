@@ -8,9 +8,8 @@
   <form class="docs-search" role="search" data-docs-search hidden><label class="sr-only" for="docs-q">Баримт бичгээс хайх</label><input id="docs-q" name="q" type="search" placeholder="Хайх" maxlength="80" autocomplete="off"><p class="sr-only" data-search-status role="status" aria-live="polite"></p><ul class="docs-results" data-results hidden></ul></form>
   <nav class="docs-nav" aria-label="Баримт бичгийн цэс"><a class="docs-nav-home" href="/docs/">Баримт бичиг</a><ul><li class="docs-nav-single"><a href="/docs/get-started/">Эхлэх</a></li><li><span class="docs-nav-group">Заавар</span><ul><li><a href="/docs/guides/price-history/">Ханшийн түүх авах</a></li><li><a href="/docs/guides/financial-statements/">Санхүүгийн тайлан авах</a></li><li><a href="/docs/guides/valuation-history/">Үнэлгээг шалгах</a></li><li><a href="/docs/guides/ownership/">Хувь эзэмшлийн мэдээлэл авах</a></li><li><a href="/docs/guides/official-statistics/">Албан ёсны статистик авах</a></li><li><a href="/docs/guides/dataset-files/">Өгөгдлийг файлаар татах</a></li><li><a href="/docs/guides/mcp/" aria-current="page"><span class="whole">MCP-ээр</span> холбох</a></li></ul></li><li><span class="docs-nav-group">Ойлголт</span><ul><li><a href="/docs/concepts/architecture/">Системийн бүтэц</a></li><li><a href="/docs/concepts/point-in-time/">Тухайн үеийн өгөгдөл</a></li><li><a href="/docs/concepts/provenance/">Өгөгдлийн гарал үүсэл</a></li><li><a href="/docs/concepts/data-quality/">Өгөгдлийн чанар</a></li><li><a href="/docs/concepts/data-integrity/">Өгөгдлийн бүрэн бүтэн байдал</a></li><li><a href="/docs/concepts/data-contracts/">Хариуны бүтэц ба хувилбар</a></li></ul></li><li class="docs-nav-single"><a href="/docs/access/">Хандалт</a></li><li class="docs-nav-single"><a href="/docs/data-catalog/">Өгөгдлийн каталог</a></li><li><span class="docs-nav-group">Лавлах</span><ul><li><a href="https://api.t21.one/docs">API лавлах <span aria-hidden="true">↗</span></a></li><li><a href="/docs/errors/">Алдааны код</a></li><li><a href="/docs/changelog/">Өөрчлөлтийн түүх</a></li></ul></li></ul></nav>
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Байршил"><a href="/docs/">Баримт бичиг</a> <span aria-hidden="true">/</span> Заавар <span aria-hidden="true">/</span> <span aria-current="page"><span class="whole">MCP-ээр</span> холбох</span></nav><div class="docs-title"><h1><span class="whole">MCP-ээр</span> холбох</h1></div>
-  <p class="doc-intro">AI агентаа <span class="whole">T21-ийн</span> өгөгдөлтэй холбоно.</p>
-<h2>Шаардлага</h2>
-<p>Хэрэгслийн <span class="whole">scope-той</span> <a href="/docs/get-started/">API key</a>. Эдгээр scope Pro, Enterprise <a href="/docs/access/">түвшинд</a> багтана. Түлхүүрээ <code>T21_API_KEY</code> орчны хувьсагчид хадгална.</p>
+  <h2>Хамгаалагдсан MCP</h2>
+<p><a href="/docs/access/">Pro, Enterprise</a> түвшинд ашиглах хэрэгслийнхээ <span class="whole">scope-той</span> <a href="/docs/get-started/">API key</a> үүсгэнэ. Түлхүүрээ <code>T21_API_KEY</code> орчны хувьсагчид хадгална.</p>
 <h2>Серверийн хаяг</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Хаяг</th><th scope="col">Өгөгдөл</th><th scope="col">API key</th></tr></thead><tbody>
 <tr><td data-label="Хаяг"><code>https://mcp.t21.one/mcp/authenticated</code></td><td data-label="Өгөгдөл">Доорх хэрэгслүүд</td><td data-label="API key">Шаардана</td></tr>
@@ -57,12 +56,12 @@
   }
 }</code></pre>
 <h2>Codex</h2>
-<p><code>~/.codex/config.toml</code> файлд:</p>
+<p><code>~/.codex/config.toml</code></p>
 <pre class="doc-code" tabindex="0"><code>[mcp_servers.t21]
 url = "https://mcp.t21.one/mcp/authenticated"
 bearer_token_env_var = "T21_API_KEY"</code></pre>
 <h2>Бусад клиент</h2>
-<p>Streamable HTTP дэмждэг клиентэд хаягийг өгч, түлхүүрийг <code>Authorization: Bearer &lt;API key&gt;</code> <span class="whole">header-ээр</span> дамжуулна. SSE ашигладаг бол хаяг нь <code>https://mcp.t21.one/sse</code>.</p>
+<p>Streamable HTTP ашиглахдаа түлхүүрээ <code>Authorization: Bearer &lt;API key&gt;</code> <span class="whole">header-ээр</span> дамжуулна. SSE ашигладаг бол хаяг нь <code>https://mcp.t21.one/sse</code>.</p>
 <p>Зөвхөн локал сервер ажиллуулдаг клиентэд <a href="https://platform.t21.one/sdk/python/t21.py">Python client</a> ашиглана:</p>
 <pre class="doc-code" tabindex="0"><code>python3 t21.py mcp</code></pre>
 <h2>Хэрэгсэл</h2>

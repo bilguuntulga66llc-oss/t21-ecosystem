@@ -23,10 +23,10 @@ for row in t21.prices("APU", limit=5).rows:
 <p><code>rows</code> returns the first page, and <code>all()</code> returns every page.</p>
 <h2>Parameters</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Parameter</th><th scope="col">Meaning</th></tr></thead><tbody>
-<tr><td data-label="Parameter"><code>symbol</code></td><td data-label="Meaning">The trading symbol, such as <code>APU</code>. In a bond symbol, write each slash as <code>%2F</code>.</td></tr>
+<tr><td data-label="Parameter"><code>symbol</code></td><td data-label="Meaning">Trading symbol. Encode each slash in a bond symbol as <code>%2F</code>.</td></tr>
 <tr><td data-label="Parameter"><code>date_from</code>, <code>date_to</code></td><td data-label="Meaning">The first and last trading day, <code>YYYY-MM-DD</code>.</td></tr>
 <tr><td data-label="Parameter"><code>basis</code></td><td data-label="Meaning"><code>raw</code>: prices as traded. <code>split_adjusted</code>: prices adjusted for share splits, with the <code>market:read</code> scope. Default: <code>raw</code>.</td></tr>
-<tr><td data-label="Parameter"><code>limit</code></td><td data-label="Meaning">The number of rows on a page, 1–1,000. Default: 100.</td></tr>
+<tr><td data-label="Parameter"><code>limit</code></td><td data-label="Meaning">1–1,000 rows per page. Default: 100.</td></tr>
 <tr><td data-label="Parameter"><code>cursor</code></td><td data-label="Meaning">The <code>next_cursor</code> of the previous response.</td></tr>
 </tbody></table></div>
 <h2>Response</h2>

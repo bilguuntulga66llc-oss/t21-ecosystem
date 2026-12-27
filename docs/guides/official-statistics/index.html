@@ -24,10 +24,10 @@ for cell in t21.statistics_table("DT_NSO_0700_008V1").all():
     print(cell["categories"], cell["value"])</code></pre>
 <h2>Параметр</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Параметр</th><th scope="col">Утга</th></tr></thead><tbody>
-<tr><td data-label="Параметр"><code>table_id</code></td><td data-label="Утга">Хүснэгтийн ID, жишээ нь <code>DT_NSO_0700_008V1</code>.</td></tr>
+<tr><td data-label="Параметр"><code>table_id</code></td><td data-label="Утга"><code>data.tables</code> жагсаалтын ID.</td></tr>
 <tr><td data-label="Параметр"><code>select</code></td><td data-label="Утга">Авах ангилал, <code>dimension=code,code;dimension=code</code> хэлбэрээр. Орхивол бүтэн хүснэгт ирнэ.</td></tr>
-<tr><td data-label="Параметр"><code>observed_by</code></td><td data-label="Утга">Огноо эсвэл цаг, ISO 8601. Тухайн үед мэдэгдэж байсан өгөгдлийг авна.</td></tr>
-<tr><td data-label="Параметр"><code>limit</code>, <code>cursor</code></td><td data-label="Утга">Нэг хуудасны мөрийн тоо, 1–1,000, анхдагч утга 100. Дараагийн хуудсыг өмнөх хариуны <code>next_cursor</code>-оор авна.</td></tr>
+<tr><td data-label="Параметр"><code>observed_by</code></td><td data-label="Утга">Огноо эсвэл цаг (ISO 8601). Тухайн үед мэдэгдэж байсан өгөгдлийг буцаана.</td></tr>
+<tr><td data-label="Параметр"><code>limit</code>, <code>cursor</code></td><td data-label="Утга">Хуудсанд 1–1,000 мөр. Анхдагч утга 100. Дараагийн хуудсанд <code>next_cursor</code>-ыг ашиглана.</td></tr>
 </tbody></table></div>
 <h2>Хариу</h2>
 <ul>
@@ -37,7 +37,7 @@ for cell in t21.statistics_table("DT_NSO_0700_008V1").all():
 <li><code>data.source_updated_at</code>, <code>data.source_url</code>: <span class="whole">ҮСХ-ны</span> шинэчилсэн огноо, хүснэгтийн хаяг.</li>
 </ul>
 <h2>Файлаар татах</h2>
-<p>Хүснэгтүүдийг Parquet, CSV <a href="/docs/guides/dataset-files/">файлаар</a> татна.</p></article>
+<p><a href="/docs/guides/dataset-files/">Parquet, CSV</a></p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
  <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Хандалтын түвшин</a><a href="/about/">T21-ийн тухай</a><a href="/ecosystem/">Экосистем</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

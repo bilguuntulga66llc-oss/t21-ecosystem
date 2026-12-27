@@ -8,9 +8,8 @@
   <form class="docs-search" role="search" data-docs-search data-index="en" hidden><label class="sr-only" for="docs-q">Search the documentation</label><input id="docs-q" name="q" type="search" placeholder="Search" maxlength="80" autocomplete="off"><p class="sr-only" data-search-status role="status" aria-live="polite"></p><ul class="docs-results" data-results hidden></ul></form>
   <nav class="docs-nav" aria-label="Documentation"><a class="docs-nav-home" href="/en/docs/">Documentation</a><ul><li class="docs-nav-single"><a href="/en/docs/get-started/">Get started</a></li><li><span class="docs-nav-group">Guides</span><ul><li><a href="/en/docs/guides/price-history/">Get price history</a></li><li><a href="/en/docs/guides/financial-statements/">Get financial statements</a></li><li><a href="/en/docs/guides/valuation-history/">Verify a historical valuation</a></li><li><a href="/en/docs/guides/ownership/">Get ownership data</a></li><li><a href="/en/docs/guides/official-statistics/">Get official statistics</a></li><li><a href="/en/docs/guides/dataset-files/">Download dataset files</a></li><li><a href="/en/docs/guides/mcp/">Connect over MCP</a></li></ul></li><li><span class="docs-nav-group">Concepts</span><ul><li><a href="/en/docs/concepts/architecture/">Architecture</a></li><li><a href="/en/docs/concepts/point-in-time/">Point-in-time</a></li><li><a href="/en/docs/concepts/provenance/">Data provenance</a></li><li><a href="/en/docs/concepts/data-quality/">Data quality</a></li><li><a href="/en/docs/concepts/data-integrity/">Data integrity</a></li><li><a href="/en/docs/concepts/data-contracts/">Data contracts</a></li></ul></li><li class="docs-nav-single"><a href="/en/docs/access/" aria-current="page">Access</a></li><li class="docs-nav-single"><a href="/en/docs/data-catalog/">Data catalog</a></li><li><span class="docs-nav-group">Reference</span><ul><li><a href="https://api.t21.one/docs">API reference <span aria-hidden="true">↗</span></a></li><li><a href="/en/docs/errors/">Error codes</a></li><li><a href="/en/docs/changelog/">Changelog</a></li></ul></li></ul></nav>
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Breadcrumb"><a href="/en/docs/">Documentation</a> <span aria-hidden="true">/</span> <span aria-current="page">Access</span></nav><div class="docs-title"><h1>Access</h1></div>
-  <p class="doc-intro">The scopes of an API key determine the data it returns.</p>
-<h2>API keys</h2>
-<p>Create an API key in a project in the <a href="https://platform.t21.one/">Developer Platform</a> and send it with every request in one of these headers:</p>
+  <h2>API keys</h2>
+<p>Create an API key in your <a href="https://platform.t21.one/">Developer Platform</a> project. Send it in either header.</p>
 <ul>
 <li><code>Authorization: Bearer &lt;API key&gt;</code></li>
 <li><code>x-api-key: &lt;API key&gt;</code></li>
@@ -39,7 +38,7 @@
 <tr><td data-label="Data">Financial ratios, valuation history, total return, risk measures, ownership concentration, and statement reconciliation</td><td data-label="Open">Not included</td><td data-label="Pro and Enterprise">All</td></tr>
 <tr><td data-label="Data">MCP</td><td data-label="Open">Official statistics</td><td data-label="Pro and Enterprise">All tools</td></tr>
 </tbody></table></div>
-<p>The 90 days are counted back from the latest trading day. A request for an earlier date returns HTTP 403 with <code>outside_open_access</code>. For prices, see <a href="/en/pricing/">Plans</a>.</p>
+<p>The 90 days are counted back from the latest trading day. A request for an earlier date returns HTTP 403 with <code>outside_open_access</code>. <a href="/en/pricing/">Plans</a></p>
 <p>Split-adjusted prices need the <code>market:read</code> scope. Shareholder rankings and concentration need <code>ownership:read</code>. The <code>paid_from</code> field of the dividend register needs <code>disclosures:read</code>.</p>
 <h2><code>access</code> in a response</h2>
 <p><code>access.tier</code> is <code>full</code>, <code>open</code>, or <code>public</code>. On the Open plan, <code>rule</code> names the part included, <code>rows_withheld</code> counts the rows not included, and <code>date_from</code> and <code>date_to</code> give the start and end of the 90 days.</p>
@@ -52,7 +51,7 @@
 <li>Service status: <code>GET /v1/system/health</code></li>
 </ul>
 <h2>Rate limits</h2>
-<p>Requests are counted per minute. The limit applies to each project on Pro and Enterprise, to each account on Open, and to each IP address without an API key.</p>
+<p>Per-minute limits apply per project on Pro and Enterprise, per account on Open, and per IP address without an API key.</p>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Header</th><th scope="col">Meaning</th></tr></thead><tbody>
 <tr><td data-label="Header"><code>X-RateLimit-Limit</code></td><td data-label="Meaning">Requests allowed in a minute</td></tr>
 <tr><td data-label="Header"><code>X-RateLimit-Remaining</code></td><td data-label="Meaning">Requests left in this minute</td></tr>

@@ -21,8 +21,7 @@
   --data-urlencode "date_from=$TRADING_DATE" \
   --data-urlencode "date_to=$TRADING_DATE" \
   --data-urlencode "observed_by=$AS_OF"</code></pre>
-<p>Find the trading day in <code>data.valuations</code>.</p>
-<div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody>
+<div class="table-scroll" tabindex="0"><table class="doc-table"><caption><code>data.valuations</code></caption><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody>
 <tr><td data-label="Field"><code>close</code></td><td data-label="Meaning">Closing price</td></tr>
 <tr><td data-label="Field"><code>measures.pe</code>, <code>measures.pb</code></td><td data-label="Meaning">P/E and P/B for the trading day</td></tr>
 <tr><td data-label="Field"><code>earnings_key</code></td><td data-label="Meaning">Key to the earnings used in <code>data.earnings</code></td></tr>
@@ -34,7 +33,7 @@
   --data-urlencode "date_from=$TRADING_DATE" \
   --data-urlencode "date_to=$TRADING_DATE" \
   --data-urlencode "observed_by=$AS_OF"</code></pre>
-<p>The <code>data</code> object contains the request parameters, inputs, and calculated result. Use <code>bundle_id</code> to identify that exact combination.</p>
+<p><code>bundle_id</code> identifies the exact set of parameters, inputs, and results in <code>data</code>.</p>
 <p><a href="/en/data/valuation-history/">Valuation history</a> · <a href="/en/docs/concepts/point-in-time/">Point-in-time data</a></p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>

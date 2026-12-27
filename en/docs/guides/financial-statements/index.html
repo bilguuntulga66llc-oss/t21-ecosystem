@@ -26,22 +26,23 @@ for filing in response["data"]["financial_statements"]:
             print(line["label"], line["values"])</code></pre>
 <h2>Parameters</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Parameter</th><th scope="col">Meaning</th></tr></thead><tbody>
-<tr><td data-label="Parameter"><code>symbol</code></td><td data-label="Meaning">The trading symbol, such as <code>APU</code>. In a bond symbol, write each slash as <code>%2F</code>.</td></tr>
+<tr><td data-label="Parameter"><code>symbol</code></td><td data-label="Meaning">Trading symbol. Encode each slash in a bond symbol as <code>%2F</code>.</td></tr>
 <tr><td data-label="Parameter"><code>year</code></td><td data-label="Meaning">The financial year. Default: the latest statement.</td></tr>
 <tr><td data-label="Parameter"><code>quarter</code></td><td data-label="Meaning">The quarter in which the period ends, 1–4. An annual statement is quarter 4.</td></tr>
-<tr><td data-label="Parameter"><code>published_by</code></td><td data-label="Meaning">The last publication date to include, <code>YYYY-MM-DD</code>.</td></tr>
-<tr><td data-label="Parameter"><code>observed_by</code></td><td data-label="Meaning">A date or time in ISO 8601 format. Returns the data as it was known then.</td></tr>
+<tr><td data-label="Parameter"><code>published_by</code></td><td data-label="Meaning">Statements published on or before this date, <code>YYYY-MM-DD</code>.</td></tr>
+<tr><td data-label="Parameter"><code>observed_by</code></td><td data-label="Meaning">Date or time (ISO 8601). Returns the data as it was known then.</td></tr>
 </tbody></table></div>
 <p><code>year</code>, <code>quarter</code>, <code>published_by</code>, and <code>observed_by</code> need the <code>financials:read</code> scope.</p>
 <h2>Response</h2>
 <ul>
-<li><code>data.financial_statements</code>: the statements. <code>statements</code>: financial position, income, changes in equity, and cash flow. A file published again for the same quarter appears once.</li>
-<li><code>lines</code>: the lines of a statement. <code>label</code> is the name of the line and <code>values</code> its figures, in the order of <code>columns</code>.</li>
+<li><code>data.financial_statements</code>: a file published more than once for a quarter appears once.</li>
+<li><code>statements</code>: financial position, income, changes in equity, and cash flow.</li>
+<li><code>lines</code>: each row has a <code>label</code> and <code>values</code> in the order of <code>columns</code>.</li>
 <li><code>unit_multiplier</code>: the number that converts a figure to tugrik, such as <code>1000</code>.</li>
 <li><code>foreign_unit</code>: the currency and multiplier of a statement that is not in tugrik.</li>
 <li><code>data.filings</code>: all publication entries, including repeats.</li>
 </ul>
-<p>Line names and figures are as filed, in Mongolian. Fields that trace a figure to the original file: <a href="/en/docs/concepts/provenance/">Data provenance</a>.</p></article>
+<p>Line names and figures are as filed, in Mongolian. <a href="/en/docs/concepts/provenance/">Data provenance</a></p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
  <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Plans</a><a href="/en/about/">About</a><a href="/en/ecosystem/">Built on T21</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

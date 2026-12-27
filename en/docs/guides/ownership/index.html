@@ -23,9 +23,9 @@ for holder in ownership["entities"]:
     print(holder["name"], holder["percent"])</code></pre>
 <h2>Parameters</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Parameter</th><th scope="col">Meaning</th></tr></thead><tbody>
-<tr><td data-label="Parameter"><code>symbol</code></td><td data-label="Meaning">The trading symbol, such as <code>APU</code>. In a bond symbol, write each slash as <code>%2F</code>.</td></tr>
+<tr><td data-label="Parameter"><code>symbol</code></td><td data-label="Meaning">Trading symbol. Encode each slash in a bond symbol as <code>%2F</code>.</td></tr>
 <tr><td data-label="Parameter"><code>top_n</code></td><td data-label="Meaning">The number of shareholders in <code>top_holders</code>, 1–100. Default: 10.</td></tr>
-<tr><td data-label="Parameter"><code>observed_by</code></td><td data-label="Meaning">A date or time in ISO 8601 format. Returns the data as it was known then. Needs the <code>ownership:read</code> scope.</td></tr>
+<tr><td data-label="Parameter"><code>observed_by</code></td><td data-label="Meaning">Date or time (ISO 8601). Returns the data as it was known then. Needs the <code>ownership:read</code> scope.</td></tr>
 </tbody></table></div>
 <h2>Response</h2>
 <ul>
@@ -37,7 +37,7 @@ for holder in ownership["entities"]:
 </ul>
 <p>Concentration measures are <code>null</code> on Open. Concentration alone: <code>GET /v1/companies/{symbol}/ownership-concentration</code>, with the <code>analytics:read</code> scope.</p>
 <h2>History</h2>
-<p><code>GET /v1/companies/{symbol}/shareholders/history</code> returns the holdings by date. Each date has only the shareholders whose holding was updated that day. For every holding on a date, set <code>as_of</code>.</p>
+<p>For each date, <code>GET /v1/companies/{symbol}/shareholders/history</code> lists only the shareholders whose holding was updated that day. For every holding on a date, set <code>as_of</code>.</p>
 <p><code>GET /v1/companies/{symbol}/shareholders/changes</code> returns the current list, the history, and the changes together. Both need the <code>ownership:read</code> scope.</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>

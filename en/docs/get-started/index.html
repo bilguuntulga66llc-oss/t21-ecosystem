@@ -16,7 +16,7 @@
   -H "Authorization: Bearer $T21_API_KEY"</code></pre>
 <p>The response lists the last five trading days of APU in <code>data.prices</code>.</p>
 <h2>3. Use the Python client</h2>
-<p>Python 3.9 or later. No other package is needed.</p>
+<p>Python 3.9 or later. No additional packages required.</p>
 <pre class="doc-code" tabindex="0"><code>curl -O https://platform.t21.one/sdk/python/t21.py</code></pre>
 <pre class="doc-code" tabindex="0"><code>from t21 import T21
 
@@ -24,7 +24,7 @@ t21 = T21()
 for row in t21.prices("APU", limit=5).rows:
     print(row["date"], row["close"])</code></pre>
 <h2>4. Connect over MCP</h2>
-<p>On Pro and Enterprise, an AI agent gets the data over MCP. Setup: <a href="/en/docs/guides/mcp/">Connect over MCP</a>.</p>
+<p>Authenticated MCP is part of Pro and Enterprise. <a href="/en/docs/guides/mcp/">Client configuration</a></p>
 <h2>Next steps</h2>
 <ul class="doc-links"><li><a href="/en/docs/guides/price-history/">Get price history</a></li><li><a href="/en/docs/access/">Scopes and plans</a></li><li><a href="/en/docs/errors/">Error codes</a></li></ul></article>
 </div></main>

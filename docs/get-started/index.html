@@ -16,7 +16,7 @@
   -H "Authorization: Bearer $T21_API_KEY"</code></pre>
 <p><span class="whole">APU-ийн</span> сүүлийн таван арилжааны өдрийн ханш <code>data.prices</code>-д ирнэ.</p>
 <h2>3. Python client ашиглах</h2>
-<p>Python 3.9 ба түүнээс хойшхи хувилбар. Нэмэлт сан шаардахгүй.</p>
+<p>Python 3.9 ба түүнээс хойших хувилбар. Нэмэлт сан шаардахгүй.</p>
 <pre class="doc-code" tabindex="0"><code>curl -O https://platform.t21.one/sdk/python/t21.py</code></pre>
 <pre class="doc-code" tabindex="0"><code>from t21 import T21
 
@@ -24,7 +24,7 @@ t21 = T21()
 for row in t21.prices("APU", limit=5).rows:
     print(row["date"], row["close"])</code></pre>
 <h2>4. <span class="whole">MCP-ээр</span> холбох</h2>
-<p>Pro, Enterprise түвшинд AI агент өгөгдлийг <span class="whole">MCP-ээр</span> авна. Тохиргоо: <a href="/docs/guides/mcp/"><span class="whole">MCP-ээр</span> холбох</a>.</p>
+<p>Хамгаалагдсан MCP Pro, Enterprise түвшинд багтана. <a href="/docs/guides/mcp/">Клиентийн тохиргоо</a></p>
 <h2>Дараагийн алхам</h2>
 <ul class="doc-links"><li><a href="/docs/guides/price-history/">Ханшийн түүх авах</a></li><li><a href="/docs/access/">Scope, хандалтын түвшин</a></li><li><a href="/docs/errors/">Алдааны код</a></li></ul></article>
 </div></main>

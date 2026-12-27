@@ -23,9 +23,9 @@ for holder in ownership["entities"]:
     print(holder["name"], holder["percent"])</code></pre>
 <h2>Параметр</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Параметр</th><th scope="col">Утга</th></tr></thead><tbody>
-<tr><td data-label="Параметр"><code>symbol</code></td><td data-label="Утга">Үнэт цаасны код, жишээ нь <code>APU</code>. Бондын кодын налуу зураасыг <code>%2F</code> гэж бичнэ.</td></tr>
+<tr><td data-label="Параметр"><code>symbol</code></td><td data-label="Утга">Үнэт цаасны код. Бондын код дахь налуу зураасыг <code>%2F</code> гэж бичнэ.</td></tr>
 <tr><td data-label="Параметр"><code>top_n</code></td><td data-label="Утга"><code>top_holders</code> жагсаалтын эзэмшигчийн тоо, 1–100. Анхдагч утга 10.</td></tr>
-<tr><td data-label="Параметр"><code>observed_by</code></td><td data-label="Утга">Огноо эсвэл цаг, ISO 8601. Тухайн үед мэдэгдэж байсан өгөгдлийг авна. <code>ownership:read</code> scope шаардана.</td></tr>
+<tr><td data-label="Параметр"><code>observed_by</code></td><td data-label="Утга">Огноо эсвэл цаг (ISO 8601). Тухайн үед мэдэгдэж байсан өгөгдлийг буцаана. <code>ownership:read</code> scope шаардана.</td></tr>
 </tbody></table></div>
 <h2>Хариу</h2>
 <ul>
@@ -37,7 +37,7 @@ for holder in ownership["entities"]:
 </ul>
 <p>Төвлөрлийн үзүүлэлт Open түвшинд <code>null</code> байна. Зөвхөн төвлөрөл: <code>GET /v1/companies/{symbol}/ownership-concentration</code>, <code>analytics:read</code> scope.</p>
 <h2>Түүх</h2>
-<p><code>GET /v1/companies/{symbol}/shareholders/history</code> эзэмшлийг огноогоор өгнө. Огноо бүрд тухайн өдөр хувь нь шинэчлэгдсэн эзэмшигчид л багтана. Тухайн өдрийн бүх эзэмшлийг <code>as_of</code> параметрээр авна.</p>
+<p><code>GET /v1/companies/{symbol}/shareholders/history</code> эзэмшлийн түүхийг өгнө. Огноо бүрд тухайн өдөр хувь нь шинэчлэгдсэн эзэмшигчид л багтана. Тухайн өдрийн бүх эзэмшлийг <code>as_of</code> параметрээр авна.</p>
 <p><code>GET /v1/companies/{symbol}/shareholders/changes</code> одоогийн жагсаалт, түүх, өөрчлөлтийг хамтад нь өгнө. Хоёулаа <code>ownership:read</code> scope шаардана.</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
