@@ -27,7 +27,7 @@ for cell in t21.statistics_table("DT_NSO_0700_008V1").all():
 <tr><td data-label="Parameter"><code>table_id</code></td><td data-label="Meaning">Table ID from <code>data.tables</code>.</td></tr>
 <tr><td data-label="Parameter"><code>select</code></td><td data-label="Meaning">The categories to keep, written as <code>dimension=code,code;dimension=code</code>. Default: the whole table.</td></tr>
 <tr><td data-label="Parameter"><code>observed_by</code></td><td data-label="Meaning">Date or time (ISO 8601). Returns the data as it was known then.</td></tr>
-<tr><td data-label="Parameter"><code>limit</code>, <code>cursor</code></td><td data-label="Meaning">1–1,000 rows per page. Default: 100. Pass <code>next_cursor</code> to fetch the next page.</td></tr>
+<tr><td data-label="Parameter"><code>limit</code>, <code>cursor</code></td><td data-label="Meaning">1–1,000 rows per page. Default: 100. Pass <code>data.next_cursor</code> as <code>cursor</code> to fetch the next page.</td></tr>
 </tbody></table></div>
 <h2>Response</h2>
 <ul>

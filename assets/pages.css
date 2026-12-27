@@ -584,9 +584,11 @@
   font-size: 15px;
 }
 /* Keep long API identifiers inside their columns on compact laptops. */
-.inner .doc-table code {
-  white-space: normal;
-  overflow-wrap: anywhere;
+@media (max-width: 1100px) {
+  .inner .doc-table code {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
 }
 .inner .doc-table caption {
   text-align: left;

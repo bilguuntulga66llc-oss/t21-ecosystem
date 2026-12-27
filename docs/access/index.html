@@ -36,12 +36,15 @@
 <tr><td data-label="Өгөгдөл">Албан ёсны статистик</td><td data-label="Open">Бүгд</td><td data-label="Pro, Enterprise">Бүгд</td></tr>
 <tr><td data-label="Өгөгдөл">Өгөгдлийн файл</td><td data-label="Open">100 хүртэл мөртэй жишээ файл</td><td data-label="Pro, Enterprise">Бүтэн файл</td></tr>
 <tr><td data-label="Өгөгдөл">Санхүүгийн харьцаа, үнэлгээний түүх, нийт өгөөж, эрсдэлийн хэмжүүр, эзэмшлийн төвлөрөл, тайлангийн тулгалт</td><td data-label="Open">Багтаагүй</td><td data-label="Pro, Enterprise">Бүгд</td></tr>
-<tr><td data-label="Өгөгдөл">MCP</td><td data-label="Open">Албан ёсны статистик</td><td data-label="Pro, Enterprise">Бүх хэрэгсэл</td></tr>
+<tr><td data-label="Өгөгдөл">MCP</td><td data-label="Open">Албан ёсны статистик, өгөгдлийн багцын жагсаалт</td><td data-label="Pro, Enterprise">Бүх хэрэгсэл</td></tr>
 </tbody></table></div>
-<p>90 хоногийг сүүлийн арилжааны өдрөөс ухарч тоолно. Түүнээс өмнөх огноонд HTTP 403, <code>outside_open_access</code> алдаа ирнэ. <a href="/pricing/">Хандалтын түвшин</a></p>
-<p>Хуваалтад тохируулсан ханш <code>market:read</code>, эзэмшигчдийн эрэмбэ, төвлөрөл <code>ownership:read</code>, ногдол ашгийн бүртгэлийн <code>paid_from</code> талбар <code>disclosures:read</code> scope шаардана.</p>
+<p>Open түвшний 90 хоногт сүүлийн арилжааны өдөр болон өмнөх хуанлийн 89 өдөр багтана. Түүнээс өмнөх огноонд HTTP 403, <code>outside_open_access</code> алдаа ирнэ. <a href="/pricing/">Хандалтын түвшин</a></p>
+<p>Хуваалтад тохируулсан ханш <code>market:read</code> scope шаардана. <code>shareholders</code> хүсэлтэд <code>ownership:read</code> scope байвал эрэмбэ, төвлөрлийн үзүүлэлтүүд багтана.</p>
+<p>Open түвшинд компанийн үйл явдлаас зөвхөн ногдол ашгийг 90 хоногоор хязгаарлана. Ногдол ашгийн бүртгэлд <code>paid_from</code> нь <code>null</code> байна. Ногдол ашгийг аль үеийн ашгаас хуваарилсныг <code>disclosures:read</code> <span class="whole">scope-оор</span> авна.</p>
 <h2>Хариун дахь <code>access</code></h2>
-<p><code>access.tier</code> нь <code>full</code>, <code>open</code>, <code>public</code>-ийн аль нэг байна. Open түвшинд <code>rule</code> нь багтсан хэсгийг, <code>rows_withheld</code> нь багтаагүй мөрийн тоог, <code>date_from</code>, <code>date_to</code> нь 90 хоногийн эхлэл, төгсгөлийг заана.</p>
+<p><code>access.tier</code> нь API key шаардахгүй хүсэлтэд <code>public</code>, Open түвшинд <code>open</code>, бүрэн хандалттай үед <code>full</code> байна.</p>
+<p>Open түвшинд <code>rule</code> багтсан хэсгийг заана: <code>all</code> бүх мөр, <code>window</code> сүүлийн 90 хоног, <code>latest</code> хамгийн сүүлийн тайлан, <code>current</code> одоогийн мэдээлэл. <code>window</code> үед <code>date_from</code>, <code>date_to</code> нь 90 хоногийн эхний ба сүүлийн өдөр.</p>
+<p><code>rows_withheld</code> нь хуудаслахаас өмнө Open түвшний хязгаараар хассан мөрийн тоо.</p>
 <h2>API key шаардахгүй endpoint</h2>
 <ul>
 <li>Албан ёсны статистик: <code>GET /v1/macro/statistics</code>, <code>GET /v1/macro/statistics/{table_id}</code>, <code>GET /v1/macro/statistics/files/{file_name}</code></li>
@@ -51,7 +54,7 @@
 <li>Үйлчилгээний төлөв: <code>GET /v1/system/health</code></li>
 </ul>
 <h2>Хүсэлтийн хязгаар</h2>
-<p>Минутын хязгаарыг Pro, Enterprise түвшинд project бүрээр, Open түвшинд бүртгэл бүрээр, API <span class="whole">key-гүй</span> үед IP хаяг бүрээр тооцно.</p>
+<p>Минутын хязгаарыг бүрэн хандалттай үед project бүрээр, Open түвшинд бүртгэл бүрээр, API key шаардахгүй хүсэлтэд IP хаяг бүрээр тооцно.</p>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Header</th><th scope="col">Утга</th></tr></thead><tbody>
 <tr><td data-label="Header"><code>X-RateLimit-Limit</code></td><td data-label="Утга">Минутанд илгээж болох хүсэлтийн тоо</td></tr>
 <tr><td data-label="Header"><code>X-RateLimit-Remaining</code></td><td data-label="Утга">Энэ минутад үлдсэн хүсэлтийн тоо</td></tr>

@@ -14,7 +14,7 @@
 <h2>2. Send a request over HTTP</h2>
 <pre class="doc-code" tabindex="0"><code>curl "https://api.t21.one/v1/securities/APU/prices?limit=5" \
   -H "Authorization: Bearer $T21_API_KEY"</code></pre>
-<p>The response lists the last five trading days of APU in <code>data.prices</code>.</p>
+<p><code>data.prices</code> returns the five most recent daily price rows for APU.</p>
 <h2>3. Use the Python client</h2>
 <p>Python 3.9 or later. No additional packages required.</p>
 <pre class="doc-code" tabindex="0"><code>curl -O https://platform.t21.one/sdk/python/t21.py</code></pre>

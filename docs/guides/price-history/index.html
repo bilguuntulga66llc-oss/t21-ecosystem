@@ -10,7 +10,7 @@
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Байршил"><a href="/docs/">Баримт бичиг</a> <span aria-hidden="true">/</span> Заавар <span aria-hidden="true">/</span> <span aria-current="page">Ханшийн түүх авах</span></nav><div class="docs-title"><h1>Ханшийн түүх авах</h1></div>
   <p class="doc-intro">Үнэт цаасны өдрийн ханш: арилжаалагдсан эсвэл хуваалтад тохируулсан.</p>
 <h2>Шаардлага</h2>
-<p><a href="/docs/get-started/">API key</a>. <code>open:read</code> scope сүүлийн 90 хоногийг, <code>market:read</code> бүтэн түүхийг өгнө.</p>
+<p><a href="/docs/get-started/">API key</a>. <code>open:read</code> scope сүүлийн 90 хоногийг, <code>market:read</code> бүтэн түүхийг буцаана.</p>
 <h2>HTTP</h2>
 <pre class="doc-code" tabindex="0"><code>curl "https://api.t21.one/v1/securities/APU/prices?limit=5" \
   -H "Authorization: Bearer $T21_API_KEY"</code></pre>
@@ -20,27 +20,27 @@
 t21 = T21()
 for row in t21.prices("APU", limit=5).rows:
     print(row["date"], row["close"], row["volume"])</code></pre>
-<p><code>rows</code> нь эхний хуудсыг, <code>all()</code> нь бүх хуудсыг өгнө.</p>
+<p><code>rows</code> тухайн хуудасны мөрүүдийг, <code>all()</code> тухайн хуудаснаас эхлэн бүх мөрийг буцаана.</p>
 <h2>Параметр</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Параметр</th><th scope="col">Утга</th></tr></thead><tbody>
 <tr><td data-label="Параметр"><code>symbol</code></td><td data-label="Утга">Үнэт цаасны код. Бондын код дахь налуу зураасыг <code>%2F</code> гэж бичнэ.</td></tr>
-<tr><td data-label="Параметр"><code>date_from</code>, <code>date_to</code></td><td data-label="Утга">Эхний ба сүүлийн арилжааны өдөр, <code>YYYY-MM-DD</code>.</td></tr>
-<tr><td data-label="Параметр"><code>basis</code></td><td data-label="Утга"><code>raw</code>: арилжаалагдсан ханш. <code>split_adjusted</code>: хуваалтад тохируулсан ханш, <code>market:read</code> scope шаардана. Анхдагч утга <code>raw</code>.</td></tr>
+<tr><td data-label="Параметр"><code>date_from</code>, <code>date_to</code></td><td data-label="Утга">Эхний ба сүүлийн арилжааны өдөр, <code>YYYY-MM-DD</code>. Хоёулаа багтана.</td></tr>
+<tr><td data-label="Параметр"><code>basis</code></td><td data-label="Утга"><code>raw</code>: арилжаалагдсан ханш. <code>split_adjusted</code>: хуваалтад тохируулсан ханш, ширхэг. <code>market:read</code> scope шаардана. Анхдагч утга <code>raw</code>.</td></tr>
 <tr><td data-label="Параметр"><code>limit</code></td><td data-label="Утга">Хуудсанд 1–1,000 мөр. Анхдагч утга 100.</td></tr>
-<tr><td data-label="Параметр"><code>cursor</code></td><td data-label="Утга">Өмнөх хариуны <code>next_cursor</code>.</td></tr>
+<tr><td data-label="Параметр"><code>cursor</code></td><td data-label="Утга">Өмнөх хариуны <code>data.next_cursor</code> утгыг өөрчлөлгүй дамжуулна.</td></tr>
 </tbody></table></div>
 <h2>Хариу</h2>
 <p><code>data.prices</code> сүүлийн өдрөөс эхэлнэ. Хувьцааны ханш төгрөгөөр.</p>
 <ul>
 <li><code>date</code>: арилжааны өдөр.</li>
-<li><code>open</code>, <code>high</code>, <code>low</code>, <code>close</code>: нээлт, дээд, доод, хаалтын ханш.</li>
-<li><code>change</code>, <code>change_percent</code>: өмнөх хаалтын ханшаас өөрчлөгдсөн дүн, хувь (1.5 = 1.5%).</li>
+<li><code>open</code>, <code>high</code>, <code>low</code>, <code>close</code>: нээлт, дээд, доод, хаалтын ханш. Утга дутуу, тэг эсвэл сөрөг бол тухайн талбар <code>null</code> байна.</li>
+<li><code>change</code>, <code>change_percent</code>: өмнөх эерэг хаалтын ханшаас тооцсон өөрчлөлт, дүн ба хувиар (1.5 = 1.5%). Аль нэг хаалтын ханш байхгүй бол хоёулаа <code>null</code> байна.</li>
 <li><code>volume</code>: арилжсан ширхэг.</li>
-<li><code>quality.status</code>: <code>pass</code> нь арилжаатай, <code>no_trade</code> нь арилжаагүй, <code>review_required</code> нь утга дутуу эсвэл зөрүүтэй өдөр.</li>
+<li><code>quality.status</code>: <a href="/docs/concepts/data-quality/">ханшийн мөрийн төлөв</a>. Төлөв <code>pass</code> биш бол <code>quality.reasons</code> шалтгааныг буцаана.</li>
 </ul>
 <p>Багцын арилжаа: <code>GET /v1/securities/{symbol}/block-trades</code>.</p>
 <h2>Үнийн дүн, хэлцлийн тоо</h2>
-<p><code>GET /v1/securities/{symbol}/trading-history</code> өдөр бүрийн арилжааны бүртгэлийг, <code>GET /v1/trading-snapshots</code> өдрийн эцсийн бүртгэлийг өгнө. Хэлцлийн тоо <span class="whole">2012-07-02-оос</span> эхэлнэ.</p>
+<p><code>GET /v1/securities/{symbol}/trading-history</code> өдөр бүрийн арилжааны бүртгэлийг, <code>GET /v1/trading-snapshots</code> өдрийн эцсийн бүртгэлийг буцаана. Хэлцлийн тоо <span class="whole">2012-07-02-оос</span> эхэлнэ.</p>
 <p><a href="/docs/guides/dataset-files/">Өгөгдлийг файлаар татах</a> · Parquet, CSV</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>

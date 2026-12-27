@@ -24,14 +24,15 @@
 <li><code>type</code>: the URL of the explanation.</li>
 <li><code>detail</code>: what happened and how to fix it. The wording can change.</li>
 <li><code>request_id</code>: the ID of the request.</li>
+<li>When present, each entry in <code>errors</code> gives the <code>parameter</code>, <code>code</code>, and <code>detail</code>.</li>
 </ul>
 <h2>Retries</h2>
-<p>After HTTP 429, 502, 503, or 504, wait for the time in the <code>Retry-After</code> header and send the request again. Without the header, wait longer after each attempt. The Python client retries for you. For other 4xx errors, correct the request.</p>
+<p>After HTTP 429, 502, 503, or 504, wait for the time in the <code>Retry-After</code> header and send the request again. Without the header, wait longer after each attempt. By default, the Python client retries up to twice if the wait is at most 60 seconds. For other 4xx errors, correct the request.</p>
 <h2>Requests</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Code</th><th scope="col">HTTP</th><th scope="col">Meaning</th></tr></thead><tbody>
-<tr><td data-label="Code"><span id="invalid_parameter"></span><code>invalid_parameter</code></td><td data-label="HTTP">422</td><td data-label="Meaning">A parameter value is not valid. <code>errors</code> gives the reason.</td></tr>
+<tr><td data-label="Code"><span id="invalid_parameter"></span><code>invalid_parameter</code></td><td data-label="HTTP">422</td><td data-label="Meaning">A parameter is missing or its value is not valid. <code>detail</code> and, when present, <code>errors</code> give the reason.</td></tr>
 <tr><td data-label="Code"><span id="unknown_parameter"></span><code>unknown_parameter</code></td><td data-label="HTTP">422</td><td data-label="Meaning">The endpoint has no such parameter. Check the name in the API reference.</td></tr>
-<tr><td data-label="Code"><span id="invalid_cursor"></span><code>invalid_cursor</code></td><td data-label="HTTP">422</td><td data-label="Meaning">The cursor is incomplete or from another request. Pass <code>next_cursor</code> unchanged and keep the other parameters.</td></tr>
+<tr><td data-label="Code"><span id="invalid_cursor"></span><code>invalid_cursor</code></td><td data-label="HTTP">422</td><td data-label="Meaning">The cursor is invalid or belongs to another request. Pass <code>data.next_cursor</code> unchanged. Only <code>limit</code> can change.</td></tr>
 <tr><td data-label="Code"><span id="invalid_request"></span><code>invalid_request</code></td><td data-label="HTTP">400, 422</td><td data-label="Meaning">The request is malformed or lacks a required field. Compare it with the API reference.</td></tr>
 <tr><td data-label="Code"><span id="symbol_not_found"></span><code>symbol_not_found</code></td><td data-label="HTTP">404</td><td data-label="Meaning">No security has this symbol. Find symbols with <code>GET /v1/securities</code>.</td></tr>
 <tr><td data-label="Code"><span id="company_data_not_found"></span><code>company_data_not_found</code></td><td data-label="HTTP">404</td><td data-label="Meaning">This company has no such data. Check the symbol with <code>GET /v1/securities</code>.</td></tr>
@@ -54,7 +55,7 @@
 <h2>Scopes and the Open plan</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Code</th><th scope="col">HTTP</th><th scope="col">Meaning</th></tr></thead><tbody>
 <tr><td data-label="Code"><span id="scope_missing"></span><code>scope_missing</code></td><td data-label="HTTP">403</td><td data-label="Meaning">The API key lacks a required scope. Request it in the Developer Platform, then create a new key.</td></tr>
-<tr><td data-label="Code"><span id="outside_open_access"></span><code>outside_open_access</code></td><td data-label="HTTP">403</td><td data-label="Meaning">The Open plan does not include this period or file. What it includes: <a href="/en/docs/access/">Access</a>.</td></tr>
+<tr><td data-label="Code"><span id="outside_open_access"></span><code>outside_open_access</code></td><td data-label="HTTP">403</td><td data-label="Meaning">The requested period, filter, calculation, or file falls outside the <a href="/en/docs/access/">Open plan</a>.</td></tr>
 </tbody></table></div>
 <h2>Rate limits and availability</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Code</th><th scope="col">HTTP</th><th scope="col">Meaning</th></tr></thead><tbody>

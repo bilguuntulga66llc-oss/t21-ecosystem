@@ -12,14 +12,14 @@
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Параметр</th><th scope="col">Утга</th><th scope="col">Жишээ endpoint</th></tr></thead><tbody>
 <tr><td data-label="Параметр"><code>date_from</code>, <code>date_to</code></td><td data-label="Утга">Эхний ба сүүлийн арилжааны өдөр</td><td data-label="Жишээ endpoint"><code>GET /v1/securities/{symbol}/prices</code></td></tr>
 <tr><td data-label="Параметр"><code>published_by</code></td><td data-label="Утга">Энэ өдөр болон түүнээс өмнө нийтлэгдсэн тайлан</td><td data-label="Жишээ endpoint"><code>GET /v1/companies/{symbol}/financial-statements</code></td></tr>
-<tr><td data-label="Параметр"><code>observed_by</code></td><td data-label="Утга">Тухайн үед мэдэгдэж байсан өгөгдөл, хожмын засваргүй</td><td data-label="Жишээ endpoint"><code>GET /v1/companies/{symbol}/shareholders</code></td></tr>
+<tr><td data-label="Параметр"><code>observed_by</code></td><td data-label="Утга">Тухайн үед мэдэгдэж байсан өгөгдлийг хожмын засваргүй буцаана. Зөвхөн огноо өгвөл тухайн өдрийг UTC цагаар дуустал тооцно.</td><td data-label="Жишээ endpoint"><code>GET /v1/companies/{symbol}/shareholders</code></td></tr>
 </tbody></table></div>
 <h2>Хариун дахь хугацааны талбар</h2>
 <ul>
 <li><code>date</code>: арилжааны өдөр.</li>
 <li><code>period_end</code>: тайлант үеийн сүүлийн өдөр.</li>
 <li><code>published_date</code>: тайлан нийтлэгдсэн огноо.</li>
-<li><code>captured_at</code>: өгөгдлийг эх сурвалжаас хамгийн сүүлд авсан цаг. Хэд хэдэн эх сурвалжтай бол хамгийн эртнийх. Түүнээс хойш өнгөрсөн секундийг <code>Age</code> <span class="whole">header-т</span> өгнө.</li>
+<li><code>captured_at</code>: өгөгдлийг эх сурвалжаас амжилттай авсан сүүлийн цаг. Хэд хэдэн эх сурвалжтай бол хамгийн эртнийх. Энэ цаг тодорхой бол <code>Age</code> header түүнээс хойш өнгөрсөн секундийг заана.</li>
 <li><code>source_updated_at</code>: эх сурвалжийн шинэчилсэн цаг.</li>
 <li><code>content_first_observed_at</code>: энэ агуулгыг анх авсан цаг.</li>
 <li><code>generated_at</code>: хариуг бэлдсэн цаг.</li>

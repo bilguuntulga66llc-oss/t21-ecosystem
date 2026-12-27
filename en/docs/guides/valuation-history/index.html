@@ -13,7 +13,7 @@
 <p>A Pro or Enterprise <a href="/en/docs/access/">API key</a> with the <code>analytics:read</code> scope.</p>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Variable</th><th scope="col">Value</th></tr></thead><tbody>
 <tr><td data-label="Variable"><code>TRADING_DATE</code></td><td data-label="Value">Trading day, <code class="date-format">YYYY-MM-DD</code></td></tr>
-<tr><td data-label="Variable"><code>AS_OF</code></td><td data-label="Value">Observation cutoff in ISO 8601 format. Revisions recorded after this time are excluded.</td></tr>
+<tr><td data-label="Variable"><code>AS_OF</code></td><td data-label="Value">Date and time in ISO 8601 format. Returns the data as it was known then.</td></tr>
 </tbody></table></div>
 <h2>Match the price to the statements</h2>
 <pre class="doc-code" tabindex="0"><code>curl --get "https://api.t21.one/v1/securities/APU/valuation-history" \
@@ -24,8 +24,9 @@
 <div class="table-scroll" tabindex="0"><table class="doc-table"><caption><code>data.valuations</code></caption><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody>
 <tr><td data-label="Field"><code>close</code></td><td data-label="Meaning">Closing price</td></tr>
 <tr><td data-label="Field"><code>measures.pe</code>, <code>measures.pb</code></td><td data-label="Meaning">P/E and P/B for the trading day</td></tr>
-<tr><td data-label="Field"><code>earnings_key</code></td><td data-label="Meaning">Key to the earnings used in <code>data.earnings</code></td></tr>
-<tr><td data-label="Field"><code>balance_key</code></td><td data-label="Meaning">Key to the balance sheet used in <code>data.balances</code></td></tr>
+<tr><td data-label="Field"><code>earnings_key</code></td><td data-label="Meaning">Key in <code>data.earnings</code>, or <code>null</code> if no earnings were published before that day.</td></tr>
+<tr><td data-label="Field"><code>balance_key</code></td><td data-label="Meaning">Key in <code>data.balances</code>, or <code>null</code> if no balance sheet was published before that day.</td></tr>
+<tr><td data-label="Field"><code>nulls</code></td><td data-label="Meaning">Returns the reason for each missing input or measure by field name.</td></tr>
 </tbody></table></div>
 <h2>Retrieve the calculation inputs</h2>
 <pre class="doc-code" tabindex="0"><code>curl --get "https://api.t21.one/v1/securities/APU/valuation-history/inputs" \

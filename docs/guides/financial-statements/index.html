@@ -10,7 +10,7 @@
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Байршил"><a href="/docs/">Баримт бичиг</a> <span aria-hidden="true">/</span> Заавар <span aria-hidden="true">/</span> <span aria-current="page">Санхүүгийн тайлан авах</span></nav><div class="docs-title"><h1>Санхүүгийн тайлан авах</h1></div>
   <p class="doc-intro">Компанийн мэдүүлсэн санхүүгийн тайлан, мөр бүрээр.</p>
 <h2>Шаардлага</h2>
-<p><a href="/docs/get-started/">API key</a>. <code>open:read</code> scope хамгийн сүүлийн тайланг, <code>financials:read</code> бүх тайланг өгнө.</p>
+<p><a href="/docs/get-started/">API key</a>. <code>open:read</code> scope зөвхөн сүүлийн тайланг, <code>financials:read</code> сонгосон үеийн тайлангуудыг буцаана.</p>
 <h2>HTTP</h2>
 <pre class="doc-code" tabindex="0"><code>curl "https://api.t21.one/v1/companies/APU/financial-statements" \
   -H "Authorization: Bearer $T21_API_KEY"</code></pre>
@@ -27,22 +27,24 @@ for filing in response["data"]["financial_statements"]:
 <h2>Параметр</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Параметр</th><th scope="col">Утга</th></tr></thead><tbody>
 <tr><td data-label="Параметр"><code>symbol</code></td><td data-label="Утга">Үнэт цаасны код. Бондын код дахь налуу зураасыг <code>%2F</code> гэж бичнэ.</td></tr>
-<tr><td data-label="Параметр"><code>year</code></td><td data-label="Утга">Тайлант он. Орхивол хамгийн сүүлийн тайлан ирнэ.</td></tr>
-<tr><td data-label="Параметр"><code>quarter</code></td><td data-label="Утга">Тайлант үе дуусах улирал, 1–4. Жилийн тайлан <span class="whole">4-р</span> улиралд хамаарна.</td></tr>
+<tr><td data-label="Параметр"><code>year</code></td><td data-label="Утга">Тайлант он, 1990–2100.</td></tr>
+<tr><td data-label="Параметр"><code>quarter</code></td><td data-label="Утга">Тайлант үе дуусах улирал, 1–4. Жилийн тайлан <span class="whole">4-р</span> улиралд хамаарна. <code>year</code> заагаагүй бол бүх оны тухайн улирлыг сонгоно.</td></tr>
 <tr><td data-label="Параметр"><code>published_by</code></td><td data-label="Утга">Энэ өдөр болон түүнээс өмнө нийтлэгдсэн тайлан, <code>YYYY-MM-DD</code>.</td></tr>
 <tr><td data-label="Параметр"><code>observed_by</code></td><td data-label="Утга">Огноо эсвэл цаг (ISO 8601). Тухайн үед мэдэгдэж байсан өгөгдлийг буцаана.</td></tr>
 </tbody></table></div>
 <p><code>year</code>, <code>quarter</code>, <code>published_by</code>, <code>observed_by</code> нь <code>financials:read</code> scope шаардана.</p>
+<p><code>year</code>, <code>quarter</code> өгөөгүй бол файлтай хамгийн сүүлийн үеийн, хамгийн сүүлд нийтэлсэн нэг тайланг буцаана.</p>
 <h2>Хариу</h2>
 <ul>
 <li><code>data.financial_statements</code>: нэг улиралд давтан нийтэлсэн файлыг нэг удаа оруулна.</li>
 <li><code>statements</code>: санхүүгийн байдал, орлого, өмчийн өөрчлөлт, мөнгөн гүйлгээний тайлан.</li>
 <li><code>lines</code>: <code>label</code> нь мөрийн нэр, <code>values</code> нь <code>columns</code>-ийн дарааллаар бичсэн дүн.</li>
-<li><code>unit_multiplier</code>: дүнг төгрөгт шилжүүлэх үржүүлэгч, жишээ нь <code>1000</code>.</li>
+<li><code>unit_multiplier</code>: дүнг төгрөгт шилжүүлэх үржүүлэгч. Мянган төгрөгөөр бичсэн тайланд <code>1000</code>, нэг нэгжгүй бол <code>null</code> байна.</li>
+<li><code>unit_scope</code> нь <code>column</code> бол багана бүрийн үржүүлэгчийг <code>column_metadata[].unit_multiplier</code> талбараас авна.</li>
 <li><code>foreign_unit</code>: төгрөгөөр бус тайлангийн валют, үржүүлэгч.</li>
-<li><code>data.filings</code>: нийтлэгдсэн бүх тайлан, давхардсан нь ч орно.</li>
+<li><code>data.filings</code>: нийтэлсэн бүх тайлан, давхардсан нь ч орно. <code>published_by</code> энэ жагсаалтыг шүүнэ. <code>year</code>, <code>quarter</code> нөлөөлөхгүй.</li>
 </ul>
-<p>Мөрийн нэр, дүнг тайланд бичсэнээр нь өгнө. <a href="/docs/concepts/provenance/">Өгөгдлийн гарал үүсэл</a></p></article>
+<p>Мөрийн нэр, дүнг тайланд бичсэнээр нь буцаана. <a href="/docs/concepts/provenance/">Өгөгдлийн гарал үүсэл</a></p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
  <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Хандалтын түвшин</a><a href="/about/">T21-ийн тухай</a><a href="/ecosystem/">Экосистем</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

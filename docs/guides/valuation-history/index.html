@@ -13,7 +13,7 @@
 <p>Pro эсвэл Enterprise түвшний <a href="/docs/access/">API key</a>, <code>analytics:read</code> scope.</p>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Хувьсагч</th><th scope="col">Утга</th></tr></thead><tbody>
 <tr><td data-label="Хувьсагч"><code>TRADING_DATE</code></td><td data-label="Утга">Арилжааны өдөр, <code class="date-format">YYYY-MM-DD</code></td></tr>
-<tr><td data-label="Хувьсагч"><code>AS_OF</code></td><td data-label="Утга">ISO 8601 хэлбэрээр заасан огноо, цаг. Үүнээс хойших засварууд хариунд орохгүй.</td></tr>
+<tr><td data-label="Хувьсагч"><code>AS_OF</code></td><td data-label="Утга">ISO 8601 хэлбэрээр заасан огноо, цаг. Тухайн үед мэдэгдэж байсан өгөгдлийг буцаана.</td></tr>
 </tbody></table></div>
 <h2>Ханш, тайлангийн дүнг тулгах</h2>
 <pre class="doc-code" tabindex="0"><code>curl --get "https://api.t21.one/v1/securities/APU/valuation-history" \
@@ -24,8 +24,9 @@
 <div class="table-scroll" tabindex="0"><table class="doc-table"><caption><code>data.valuations</code></caption><thead><tr><th scope="col">Талбар</th><th scope="col">Утга</th></tr></thead><tbody>
 <tr><td data-label="Талбар"><code>close</code></td><td data-label="Утга">Хаалтын ханш</td></tr>
 <tr><td data-label="Талбар"><code>measures.pe</code>, <code>measures.pb</code></td><td data-label="Утга">Тухайн өдрийн P/E, P/B</td></tr>
-<tr><td data-label="Талбар"><code>earnings_key</code></td><td data-label="Утга">Ашгийн дүнг <code>data.earnings</code> дотроос олох түлхүүр</td></tr>
-<tr><td data-label="Талбар"><code>balance_key</code></td><td data-label="Утга">Санхүүгийн байдлын тайланг <code>data.balances</code> дотроос олох түлхүүр</td></tr>
+<tr><td data-label="Талбар"><code>earnings_key</code></td><td data-label="Утга"><code>data.earnings</code> дэх ашгийн дүнгийн түлхүүр. Тухайн өдрөөс өмнө нийтэлсэн тайлангүй бол <code>null</code> байна.</td></tr>
+<tr><td data-label="Талбар"><code>balance_key</code></td><td data-label="Утга"><code>data.balances</code> дахь санхүүгийн байдлын тайлангийн түлхүүр. Тухайн өдрөөс өмнө нийтэлсэн тайлангүй бол <code>null</code> байна.</td></tr>
+<tr><td data-label="Талбар"><code>nulls</code></td><td data-label="Утга">Хоосон дүн, үзүүлэлт бүрийн шалтгааныг талбарын нэрээр буцаана.</td></tr>
 </tbody></table></div>
 <h2>Тооцооны эх өгөгдлийг авах</h2>
 <pre class="doc-code" tabindex="0"><code>curl --get "https://api.t21.one/v1/securities/APU/valuation-history/inputs" \

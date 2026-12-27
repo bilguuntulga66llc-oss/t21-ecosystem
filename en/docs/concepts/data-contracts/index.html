@@ -14,11 +14,11 @@
 <tr><td data-label="Field"><code>generated_at</code></td><td data-label="Meaning">When the response was produced, in UTC</td></tr>
 <tr><td data-label="Field"><code>request_id</code></td><td data-label="Meaning">The ID of the request</td></tr>
 <tr><td data-label="Field"><code>endpoint</code>, <code>params</code></td><td data-label="Meaning">The endpoint and the parameters used</td></tr>
-<tr><td data-label="Field"><code>access</code></td><td data-label="Meaning">The <a href="/en/docs/access/">plan</a> of the API key</td></tr>
+<tr><td data-label="Field"><code>access</code></td><td data-label="Meaning">The <a href="/en/docs/access/">access tier</a> applied to this request</td></tr>
 <tr><td data-label="Field"><code>data</code></td><td data-label="Meaning">The data</td></tr>
 </tbody></table></div>
 <h2>Lists</h2>
-<p><code>limit</code> is the number of rows on a page, up to 1,000. While <code>has_more</code> is <code>true</code>, pass <code>next_cursor</code> as <code>cursor</code> and keep the other parameters. Lists ordered by time start with the newest row. In the Python client, <code>all()</code> gets every page.</p>
+<p><code>limit</code> sets the maximum rows per page, from 1 to 1,000. The default is 100. When <code>data.has_more</code> is <code>true</code>, pass <code>data.next_cursor</code> as <code>cursor</code> on the next request. Only <code>limit</code> can change. On the last page, <code>data.next_cursor</code> is <code>null</code>. Lists ordered by time start with the newest row. In the Python client, <code>all()</code> yields rows from the current page through the last page.</p>
 <h2>Versions</h2>
 <p>T21 can add endpoints, optional parameters, response fields, and error codes to <code>/v1/</code>. Write clients that ignore fields they do not know.</p>
 <p>A breaking change removes or renames something, changes a type, unit, or meaning, makes a parameter required, or adds a value to a response <code>enum</code>. It is released as <code>/v2/</code>, and <code>/v1/</code> runs alongside it for at least 12 months.</p>

@@ -22,16 +22,17 @@
 <ul>
 <li><code>code</code>: алдааны код, <code>/v1/</code> хувилбарт өөрчлөгдөхгүй.</li>
 <li><code>type</code>: алдааны тайлбарын хаяг.</li>
-<li><code>detail</code>: юу болсон, яаж засах. Бичвэр нь өөрчлөгдөж болно.</li>
+<li><code>detail</code>: алдааны шалтгаан, засах арга. Бичвэр нь өөрчлөгдөж болно.</li>
 <li><code>request_id</code>: хүсэлтийн ID.</li>
+<li><code>errors</code> ирсэн бол алдаа бүрийн <code>parameter</code>, <code>code</code>, <code>detail</code>-ийг агуулна.</li>
 </ul>
 <h2>Дахин илгээх</h2>
-<p>HTTP 429, 502, 503, 504 алдаанд <code>Retry-After</code> <span class="whole">header-т</span> заасан секундийн дараа дахин илгээнэ. Header байхгүй бол оролдлого бүрд илүү удаан хүлээнэ. Python client өөрөө дахин илгээнэ. Бусад 4xx алдаанд хүсэлтээ засна.</p>
+<p>HTTP 429, 502, 503, 504 алдаанд <code>Retry-After</code> <span class="whole">header-т</span> заасан секундийн дараа дахин илгээнэ. Header байхгүй бол оролдлого бүрд илүү удаан хүлээнэ. Хүлээх хугацаа 60 секундээс хэтрээгүй бол Python client анхдагч тохиргоогоор хоёр хүртэл удаа дахин илгээнэ. Бусад 4xx алдаанд хүсэлтээ засна.</p>
 <h2>Хүсэлт</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Код</th><th scope="col">HTTP</th><th scope="col">Тайлбар</th></tr></thead><tbody>
-<tr><td data-label="Код"><span id="invalid_parameter"></span><code>invalid_parameter</code></td><td data-label="HTTP">422</td><td data-label="Тайлбар">Параметрийн утга буруу. Шалтгаан <code>errors</code> талбарт байна.</td></tr>
+<tr><td data-label="Код"><span id="invalid_parameter"></span><code>invalid_parameter</code></td><td data-label="HTTP">422</td><td data-label="Тайлбар">Параметр дутуу эсвэл утга нь буруу. Шалтгааныг <code>detail</code>, ирсэн бол <code>errors</code> заана.</td></tr>
 <tr><td data-label="Код"><span id="unknown_parameter"></span><code>unknown_parameter</code></td><td data-label="HTTP">422</td><td data-label="Тайлбар"><span class="whole">Endpoint-д</span> ийм параметр байхгүй. Нэрийг API лавлахаас шалгана.</td></tr>
-<tr><td data-label="Код"><span id="invalid_cursor"></span><code>invalid_cursor</code></td><td data-label="HTTP">422</td><td data-label="Тайлбар">Cursor дутуу эсвэл өөр хүсэлтийнх. Өмнөх хуудасны <code>next_cursor</code>-ыг тэр чигээр нь, бусад параметрийг хэвээр илгээнэ.</td></tr>
+<tr><td data-label="Код"><span id="invalid_cursor"></span><code>invalid_cursor</code></td><td data-label="HTTP">422</td><td data-label="Тайлбар">Cursor хүчингүй эсвэл өөр хүсэлтийнх. Өмнөх хариуны <code>data.next_cursor</code> утгыг өөрчлөлгүй дамжуулна. Зөвхөн <code>limit</code> утгыг өөрчилж болно.</td></tr>
 <tr><td data-label="Код"><span id="invalid_request"></span><code>invalid_request</code></td><td data-label="HTTP">400, 422</td><td data-label="Тайлбар">Хүсэлтийн бүтэц буруу эсвэл шаардлагатай талбар дутуу. API лавлахтай тулгана.</td></tr>
 <tr><td data-label="Код"><span id="symbol_not_found"></span><code>symbol_not_found</code></td><td data-label="HTTP">404</td><td data-label="Тайлбар">Ийм кодтой үнэт цаас байхгүй. Кодыг <code>GET /v1/securities</code> хүсэлтээр хайна.</td></tr>
 <tr><td data-label="Код"><span id="company_data_not_found"></span><code>company_data_not_found</code></td><td data-label="HTTP">404</td><td data-label="Тайлбар">Энэ компанид ийм өгөгдөл байхгүй. Кодыг <code>GET /v1/securities</code> хүсэлтээр шалгана.</td></tr>
@@ -54,7 +55,7 @@
 <h2>Scope ба Open түвшин</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Код</th><th scope="col">HTTP</th><th scope="col">Тайлбар</th></tr></thead><tbody>
 <tr><td data-label="Код"><span id="scope_missing"></span><code>scope_missing</code></td><td data-label="HTTP">403</td><td data-label="Тайлбар">API <span class="whole">key-д</span> хэрэгтэй scope алга. <span class="whole">Scope-ийг</span> Developer <span class="whole">Platform-оос</span> хүсэж, зөвшөөрсний дараа шинэ түлхүүр үүсгэнэ.</td></tr>
-<tr><td data-label="Код"><span id="outside_open_access"></span><code>outside_open_access</code></td><td data-label="HTTP">403</td><td data-label="Тайлбар">Энэ хугацаа эсвэл файл Open түвшинд багтаагүй. Багтах өгөгдөл: <a href="/docs/access/">Хандалт</a>.</td></tr>
+<tr><td data-label="Код"><span id="outside_open_access"></span><code>outside_open_access</code></td><td data-label="HTTP">403</td><td data-label="Тайлбар">Хүссэн хугацаа, шүүлтүүр, тооцоолол эсвэл файл <a href="/docs/access/">Open түвшинд</a> багтаагүй.</td></tr>
 </tbody></table></div>
 <h2>Хүсэлтийн хязгаар ба үйлчилгээ</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Код</th><th scope="col">HTTP</th><th scope="col">Тайлбар</th></tr></thead><tbody>

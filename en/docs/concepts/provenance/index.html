@@ -12,10 +12,10 @@
 <h2>Retrieval from the source</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><caption><code>source_read</code></caption><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody>
 <tr><td data-label="Field"><code>status</code></td><td data-label="Meaning">Data status</td></tr>
-<tr><td data-label="Field"><code>captured_at</code></td><td data-label="Meaning">Retrieval time</td></tr>
+<tr><td data-label="Field"><code>captured_at</code></td><td data-label="Meaning">Last successful retrieval of the data in this response</td></tr>
 <tr><td data-label="Field"><code>content_first_observed_at</code></td><td data-label="Meaning">Time this content was first recorded</td></tr>
 <tr><td data-label="Field"><code>content_sha256</code></td><td data-label="Meaning">SHA-256 of the content</td></tr>
-<tr><td data-label="Field"><code>latest_attempt</code></td><td data-label="Meaning">Latest request to the source</td></tr>
+<tr><td data-label="Field"><code>latest_attempt</code></td><td data-label="Meaning">Time and status of the latest request to the source</td></tr>
 </tbody></table></div>
 <h2>Financial statements</h2>
 <p><code>GET /v1/companies/{symbol}/financial-statements</code> describes the original file of each statement in the <code>file</code> field.</p>
@@ -26,7 +26,7 @@
 <tr><td data-label="Field"><code>raster_backed</code></td><td data-label="Meaning">Whether the pages are scanned images</td></tr>
 </tbody></table></div>
 <h2>Calculated figures</h2>
-<p>Figures calculated by T21 have their inputs in <code>sources</code> and their formulas in <code>formulas</code>. <code>GET /v1/securities/{symbol}/valuation-history/inputs</code> returns every input needed to calculate a valuation again.</p>
+<p>For financial ratios, <code>sources</code> lists the data sources and <code>formulas</code> gives the formula for each measure. <code>GET /v1/securities/{symbol}/valuation-history/inputs</code> returns every input needed to calculate a valuation again.</p>
 <h2>List of sources</h2>
 <p>Official sources: Exchanges, securities issuers, and Mongolia’s National Statistics Office</p>
 <p><code>GET /v1/sources</code> lists the sources and the name of each in responses.</p></article>

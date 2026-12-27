@@ -12,17 +12,19 @@
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Шалгалт</th><th scope="col">Тайлбар</th></tr></thead><tbody>
 <tr><td data-label="Шалгалт">SHA-256</td><td data-label="Тайлбар">Агуулгыг <span class="whole">SHA-256-тай</span> нь хадгалж, хариу бүрд тулгана.</td></tr>
 <tr><td data-label="Шалгалт">Засварын түүх</td><td data-label="Тайлбар">Засварыг өмнөх утгын хажууд нэмж хадгална.</td></tr>
-<tr><td data-label="Шалгалт">Transparency log</td><td data-label="Тайлбар">Бичлэг бүр Merkle модонд нэмэгдэнэ. Өмнөх бичлэг өөрчлөгдвөл модны хэш таарахгүй.</td></tr>
+<tr><td data-label="Шалгалт">Transparency log</td><td data-label="Тайлбар">Өгөгдлийг Merkle модонд бүртгэнэ. Өмнөх өгөгдөл өөрчлөгдвөл модны хэш зөрнө.</td></tr>
 </tbody></table></div>
 <h2>Transparency <span class="whole">log-ийг</span> шалгах</h2>
 <ol class="doc-links">
-<li><code>GET /v1/transparency-log/head</code> хүсэлтээр <code>tree_size</code>, <code>root_hash</code>-ийг авч хадгална.</li>
-<li>Дараа нь <code>GET /v1/transparency-log/proofs/consistency</code> хүсэлтэд хуучин, шинэ хэмжээг өгч, хуучин лог шинэ логт багтсаныг шалгана.</li>
-<li>Нэг бичлэг лог дотор байгааг <code>GET /v1/transparency-log/proofs/inclusion</code> хүсэлтээр шалгана.</li>
+<li><code>GET /v1/transparency-log/head</code> логийн <code>tree_size</code>, <code>root_hash</code>-ийг буцаана. Дараагийн шалгалтад хадгална.</li>
+<li><code>GET /v1/transparency-log/proofs/consistency</code> хуучин лог шинэ логт багтсаны баталгааг буцаана. Параметр: <code>first</code> хуучин, <code>second</code> шинэ логийн <code>tree_size</code>.</li>
+<li><code>GET /v1/transparency-log/proofs/inclusion</code> өгөгдөл логт орсны баталгааг буцаана. Параметр: өгөгдлийн <code>index</code>, логийн <code>tree_size</code>.</li>
 </ol>
 <p>Баталгаа RFC <span class="whole">9162-ын</span> бүтэцтэй. API key шаардахгүй.</p>
 <h2>Тайлангийн тулгалт</h2>
-<p><code>GET /v1/companies/{symbol}/statement-reconciliation</code> нэг компанийн, <code>GET /v1/statement-reconciliation</code> бүх компанийн тайлан, улирлын нэгтгэсэн үзүүлэлтийн утга, зөрүүг өгнө. <code>analytics:read</code> scope шаардана.</p></article>
+<p><code>GET /v1/companies/{symbol}/statement-reconciliation</code> компанийн тайлан, улирлын нэгтгэлийн ижил үзүүлэлт бүрийн хоёр утга, зөрүүг буцаана.</p>
+<p><code>GET /v1/statement-reconciliation</code> ижил үеийн тайлан, улирлын нэгтгэлтэй компани бүрийн таарсан, зөрсөн дүнгийн тоо, зөрүүг буцаана.</p>
+<p>Хоёр хүсэлтэд <code>analytics:read</code> scope шаардана.</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
  <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Хандалтын түвшин</a><a href="/about/">T21-ийн тухай</a><a href="/ecosystem/">Экосистем</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

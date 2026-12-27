@@ -12,17 +12,19 @@
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Check</th><th scope="col">Meaning</th></tr></thead><tbody>
 <tr><td data-label="Check">SHA-256</td><td data-label="Meaning">Content is stored with its SHA-256. Every response is checked against it.</td></tr>
 <tr><td data-label="Check">Correction history</td><td data-label="Meaning">A correction is stored beside the earlier value.</td></tr>
-<tr><td data-label="Check">Transparency log</td><td data-label="Meaning">Every record is added to a Merkle tree. If an earlier record changes, the hash of the tree no longer matches.</td></tr>
+<tr><td data-label="Check">Transparency log</td><td data-label="Meaning">The log commits data to a Merkle tree. Altering earlier data changes the root hash.</td></tr>
 </tbody></table></div>
 <h2>Check the transparency log</h2>
 <ol class="doc-links">
-<li>Get <code>tree_size</code> and <code>root_hash</code> from <code>GET /v1/transparency-log/head</code> and keep them.</li>
-<li>Later, pass the old and the new size to <code>GET /v1/transparency-log/proofs/consistency</code> and check that the old tree is part of the new one.</li>
-<li>Use <code>GET /v1/transparency-log/proofs/inclusion</code> to check that one record is in the log.</li>
+<li><code>GET /v1/transparency-log/head</code> returns the log’s <code>tree_size</code> and <code>root_hash</code>. Keep both for the next check.</li>
+<li><code>GET /v1/transparency-log/proofs/consistency</code> returns proof that the new log contains the old one unchanged. Parameters: <code>first</code> is the <code>tree_size</code> of the old log, <code>second</code> of the new one.</li>
+<li><code>GET /v1/transparency-log/proofs/inclusion</code> returns proof that the data is in the log. Parameters: the <code>index</code> of the data and the <code>tree_size</code> of the log.</li>
 </ol>
 <p>The proofs follow RFC 9162. These endpoints need no API key.</p>
 <h2>Statement reconciliation</h2>
-<p>The figures of a statement and of the quarterly summary, with the difference: <code>GET /v1/companies/{symbol}/statement-reconciliation</code> for one company, <code>GET /v1/statement-reconciliation</code> for all. Both need the <code>analytics:read</code> scope.</p></article>
+<p><code>GET /v1/companies/{symbol}/statement-reconciliation</code> returns both values and the difference for each figure that a financial statement and the quarterly summary share.</p>
+<p><code>GET /v1/statement-reconciliation</code> returns, for each company with the same period in both sources, the number of figures that match or differ, and the differences.</p>
+<p>Both requests require the <code>analytics:read</code> scope.</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
  <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Plans</a><a href="/en/about/">About</a><a href="/en/ecosystem/">Built on T21</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

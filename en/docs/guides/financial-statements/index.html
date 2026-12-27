@@ -10,7 +10,7 @@
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Breadcrumb"><a href="/en/docs/">Documentation</a> <span aria-hidden="true">/</span> Guides <span aria-hidden="true">/</span> <span aria-current="page">Get financial statements</span></nav><div class="docs-title"><h1>Get financial statements</h1></div>
   <p class="doc-intro">The financial statements a company filed, line by line.</p>
 <h2>Requirements</h2>
-<p>An <a href="/en/docs/get-started/">API key</a>. The <code>open:read</code> scope returns the latest statement, and <code>financials:read</code> returns all of them.</p>
+<p>An <a href="/en/docs/get-started/">API key</a>. The <code>open:read</code> scope returns only the latest statement, and <code>financials:read</code> returns statements for the selected periods.</p>
 <h2>HTTP</h2>
 <pre class="doc-code" tabindex="0"><code>curl "https://api.t21.one/v1/companies/APU/financial-statements" \
   -H "Authorization: Bearer $T21_API_KEY"</code></pre>
@@ -27,20 +27,22 @@ for filing in response["data"]["financial_statements"]:
 <h2>Parameters</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Parameter</th><th scope="col">Meaning</th></tr></thead><tbody>
 <tr><td data-label="Parameter"><code>symbol</code></td><td data-label="Meaning">Trading symbol. Encode each slash in a bond symbol as <code>%2F</code>.</td></tr>
-<tr><td data-label="Parameter"><code>year</code></td><td data-label="Meaning">The financial year. Default: the latest statement.</td></tr>
-<tr><td data-label="Parameter"><code>quarter</code></td><td data-label="Meaning">The quarter in which the period ends, 1–4. An annual statement is quarter 4.</td></tr>
+<tr><td data-label="Parameter"><code>year</code></td><td data-label="Meaning">Financial year, 1990–2100.</td></tr>
+<tr><td data-label="Parameter"><code>quarter</code></td><td data-label="Meaning">The quarter in which the period ends, 1–4. An annual statement is quarter 4. Omit <code>year</code> to select that quarter across all years.</td></tr>
 <tr><td data-label="Parameter"><code>published_by</code></td><td data-label="Meaning">Statements published on or before this date, <code>YYYY-MM-DD</code>.</td></tr>
 <tr><td data-label="Parameter"><code>observed_by</code></td><td data-label="Meaning">Date or time (ISO 8601). Returns the data as it was known then.</td></tr>
 </tbody></table></div>
 <p><code>year</code>, <code>quarter</code>, <code>published_by</code>, and <code>observed_by</code> need the <code>financials:read</code> scope.</p>
+<p>Omit both <code>year</code> and <code>quarter</code> to get one statement, the last published for the latest period with an available file.</p>
 <h2>Response</h2>
 <ul>
 <li><code>data.financial_statements</code>: a file published more than once for a quarter appears once.</li>
 <li><code>statements</code>: financial position, income, changes in equity, and cash flow.</li>
 <li><code>lines</code>: each row has a <code>label</code> and <code>values</code> in the order of <code>columns</code>.</li>
-<li><code>unit_multiplier</code>: the number that converts a figure to tugrik, such as <code>1000</code>.</li>
+<li><code>unit_multiplier</code>: the number that converts a figure to tugrik, such as <code>1000</code>, or <code>null</code> if the statement has no single unit.</li>
+<li>When <code>unit_scope</code> is <code>column</code>, use <code>column_metadata[].unit_multiplier</code> for each column.</li>
 <li><code>foreign_unit</code>: the currency and multiplier of a statement that is not in tugrik.</li>
-<li><code>data.filings</code>: all publication entries, including repeats.</li>
+<li><code>data.filings</code>: all publication entries, including repeats. <code>published_by</code> filters this list. <code>year</code> and <code>quarter</code> do not.</li>
 </ul>
 <p>Line names and figures are as filed, in Mongolian. <a href="/en/docs/concepts/provenance/">Data provenance</a></p></article>
 </div></main>
