@@ -123,8 +123,15 @@
 .inner .data-domain:hover {
   background-color: #f6f9ff;
 }
+.inner .data-groups {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
 .inner .data-domain .data-head {
   display: block;
+  color: var(--ink);
+  text-decoration: none;
 }
 .inner .data-domain .data-head :is(h2, h3) {
   font-size: clamp(18px, 1.45vw, 23px);
@@ -133,16 +140,12 @@
   font-weight: 550;
   margin: 0;
 }
-.inner .data-domain .data-head a {
-  color: var(--ink);
-  text-decoration: none;
-}
-.inner .data-domain .data-head a::after {
+.inner .data-domain .data-head::after {
   content: '';
   position: absolute;
   inset: 0;
 }
-.inner .data-domain:hover .data-head a {
+.inner .data-domain:hover .data-head {
   color: var(--blue);
 }
 .inner .data-domain p {
@@ -423,7 +426,7 @@
 .manual {
   padding-block: clamp(46px, 5vw, 80px) clamp(78px, 8vw, 123px);
 }
-.manual header {
+.manual-title {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -528,7 +531,7 @@
   .manual {
     padding-block: 36px 62px;
   }
-  .manual header {
+  .manual-title {
     display: block;
   }
   .manual .docs-search,

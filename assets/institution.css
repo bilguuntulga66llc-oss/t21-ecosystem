@@ -87,12 +87,12 @@
   --link: #bcd1ff;
   --sub: #d0dcef;
 }
-.companion .related {
+.companion .dataset-links {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 30px;
 }
-.t21 .companion .related > a {
+.t21 .companion .dataset-links > a {
   border-top: 1px solid var(--ink);
   position: relative;
   display: block;
@@ -107,7 +107,7 @@
   color: var(--blue);
   transition: transform 0.16s;
 }
-.t21 .companion .related > a:hover {
+.t21 .companion .dataset-links > a:hover {
   color: var(--blue);
 }
 .record {
@@ -125,29 +125,29 @@
 .record p {
   max-width: 30em;
 }
-.t21 .register {
+.t21 .statement-facts {
   border-block: 1.5px solid var(--ink);
 }
-.register div {
+.statement-facts div {
   display: grid;
   grid-template-columns: 36% 1fr;
   align-items: baseline;
   gap: 16px;
   padding-block: 19px;
 }
-.register div + div,
+.statement-facts div + div,
 .plans dl > div,
 .t21 .sheets li {
   border-top: 1px solid var(--rule);
 }
-.register dt {
+.statement-facts dt {
   font-size: 15px;
   color: var(--sub);
 }
-.register dd {
+.statement-facts dd {
   font-weight: 550;
 }
-.register dd a {
+.statement-facts dd a {
   color: var(--blue);
 }
 .trace-content {
@@ -202,7 +202,7 @@
   margin-top: 6px;
   color: var(--sub);
 }
-.companion .related {
+.companion .dataset-links {
   grid-template-columns: repeat(3, 1fr);
   padding-bottom: 82px;
 }
@@ -211,18 +211,18 @@
   margin: 0;
   font-size: clamp(26px, 2.1vw, 33px);
 }
-.t21 .companion .related > a {
+.t21 .companion .dataset-links > a {
   font-size: clamp(17px, 1.34vw, 21px);
   font-weight: 530;
   letter-spacing: -0.03em;
 }
 
 @media (max-width: 1199px) {
-  .register div {
+  .statement-facts div {
     grid-template-columns: 34% 1fr;
     gap: 8px;
   }
-  .register dd {
+  .statement-facts dd {
     font-size: 15px;
   }
   .record {
@@ -256,7 +256,7 @@
   .t21 .textlink {
     font-size: 14px;
   }
-  .companion .related {
+  .companion .dataset-links {
     gap: 20px;
   }
   .record h1 {
@@ -265,12 +265,12 @@
   .record {
     gap: 4%;
   }
-  .register div {
+  .statement-facts div {
     grid-template-columns: 35% 1fr;
     padding-block: 14px;
   }
-  .register dt,
-  .register dd {
+  .statement-facts dt,
+  .statement-facts dd {
     font-size: 14px;
   }
   .trace-content {
@@ -321,13 +321,13 @@
     font-size: clamp(33px, 8.8vw, 51px);
     letter-spacing: -0.046em;
   }
-  .register {
+  .statement-facts {
     margin-top: 34px;
   }
-  .register div {
+  .statement-facts div {
     grid-template-columns: 36% auto;
   }
-  .register dd {
+  .statement-facts dd {
     font-size: 15px;
   }
   .trace-content {
@@ -350,14 +350,14 @@
   .inside {
     gap: 36px;
   }
-  .companion .related {
+  .companion .dataset-links {
     display: block;
     padding-bottom: 52px;
   }
   .companion h2 {
     margin-bottom: 19px;
   }
-  .t21 .companion .related > a {
+  .t21 .companion .dataset-links > a {
     border-color: var(--line);
     padding-block: 17px;
     font-size: 16px;
@@ -395,10 +395,10 @@
   .t21 .login {
     font-size: 12px;
   }
-  .register div {
+  .statement-facts div {
     display: block;
   }
-  .register dd {
+  .statement-facts dd {
     margin-top: 3px;
   }
 }
@@ -421,7 +421,7 @@
   position: relative;
   z-index: 1;
 }
-.cover-copy {
+.platform-intro {
   padding-block: clamp(68px, 6.5vw, 110px) clamp(150px, 12.6vw, 235px);
   width: 62%;
 }
@@ -437,7 +437,7 @@
 :lang(en) .cover h1 {
   font-size: clamp(49px, 5.12vw, 83px);
 }
-.cover p {
+.cover p:not(.actions) {
   font-size: clamp(17px, 1.39vw, 21px);
   max-width: 26em;
   line-height: 1.53;
@@ -460,16 +460,16 @@
   padding-block: clamp(22px, 2.3vw, 40px) clamp(38px, 3.15vw, 55px);
 }
 @media (max-width: 1199px) {
-  .cover-copy {
+  .platform-intro {
     width: 66%;
   }
 }
 @media (max-width: 1000px) {
-  .cover-copy {
+  .platform-intro {
     padding-block: 60px 145px;
     width: 64%;
   }
-  .cover p {
+  .cover p:not(.actions) {
     max-width: 23em;
   }
   :lang(en) .cover h1 {
@@ -482,7 +482,7 @@
   }
 }
 @media (max-width: 740px) {
-  .cover-copy {
+  .platform-intro {
     padding-block: 38px 0;
     width: 100%;
   }
@@ -493,7 +493,7 @@
   :lang(en) .cover h1 {
     font-size: clamp(34px, 9.7vw, 57px);
   }
-  .cover p {
+  .cover p:not(.actions) {
     margin-top: 18px;
     max-width: 27em;
     width: 100%;
@@ -594,7 +594,7 @@
 .history a + a {
   border-top: 1px solid var(--line);
 }
-.history time {
+.history data {
   display: inline-flex;
   align-items: baseline;
   gap: 0.35em;
@@ -705,6 +705,16 @@
 }
 .t21 .topic summary {
   text-wrap: pretty;
+}
+.t21 .topic summary h3 {
+  display: flex;
+  align-items: inherit;
+  justify-content: inherit;
+  gap: inherit;
+  width: 100%;
+  font: inherit;
+  letter-spacing: inherit;
+  text-wrap: inherit;
 }
 @media (max-width: 960px) {
   .finder-head {
@@ -868,6 +878,10 @@
   background: var(--blue);
   color: white;
   border-color: var(--blue);
+}
+.t21 :is(.proof-items, .methods) {
+  color: inherit;
+  text-wrap: inherit;
 }
 .proof-items {
   grid-column: 1/-1;

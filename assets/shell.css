@@ -339,7 +339,7 @@ dialog video {
   min-width: 0;
 }
 .split h2,
-.related h2,
+.dataset-links h2,
 .how h2,
 .entitlements h2 {
   margin-bottom: 28px;
@@ -349,7 +349,7 @@ dialog video {
   margin-bottom: 28px;
 }
 .sheets li,
-.related > a,
+.dataset-links > a,
 .routes > div {
   display: flex;
   align-items: center;
@@ -362,10 +362,10 @@ dialog video {
   color: var(--link);
   font-size: 13px;
 }
-.related > a {
+.dataset-links > a {
   justify-content: space-between;
 }
-.related > a .i {
+.dataset-links > a .i {
   color: var(--link);
 }
 
@@ -457,9 +457,13 @@ body [hidden] {
 .technical {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: clamp(55px, 8vw, 128px);
+  grid-template-rows: auto 1fr;
+  column-gap: clamp(55px, 8vw, 128px);
   border-top: 1px solid var(--ink);
   padding: 49px 0 80px;
+}
+.technical > div {
+  grid-row: span 2;
 }
 .technical dl {
   margin-top: 24px;
@@ -484,7 +488,7 @@ body [hidden] {
 .technical .doc-links code {
   color: var(--blue);
 }
-.technical .endpoints p {
+.technical > p {
   margin-top: 18px;
   font-size: 14px;
 }
@@ -606,10 +610,15 @@ body [hidden] {
     padding-block: 42px;
   }
   .technical {
-    gap: 20px;
+    grid-template-rows: auto;
+    row-gap: 0;
+  }
+  .technical > div {
+    grid-row: auto;
+    margin-bottom: 20px;
   }
   .split h2,
-  .related h2 {
+  .dataset-links h2 {
     margin-bottom: 21px;
   }
   .actions {
