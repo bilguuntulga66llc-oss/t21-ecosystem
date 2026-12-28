@@ -8,10 +8,10 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 
 - [Өгөгдлийн каталог](https://t21.one/data/) · [Data catalog](https://t21.one/en/data/). Exchange prices, company financial statements, ownership, and dividends. Sources include exchanges, securities issuers, and Mongolia’s National Statistics Office.
 - [Securities](https://api.t21.one/v1/coverage) and [financial reports](https://api.t21.one/v1/coverage/census). Public coverage counts.
-- [Хувьцааны түүхэн ханш](https://t21.one/docs/guides/price-history/) · [Historical stock prices](https://t21.one/en/docs/guides/price-history/). Daily prices for Mongolian securities since 1999. Unadjusted or split-adjusted prices.
+- [Хувьцааны түүхэн ханш](https://t21.one/docs/guides/price-history/) · [Historical stock prices](https://t21.one/en/docs/guides/price-history/). Daily prices for Mongolian securities since 1999. API key required. `open:read` covers the last 90 days of unadjusted prices. `market:read` covers the full history and split-adjusted prices.
 - [Санхүүгийн тайлан](https://t21.one/docs/guides/financial-statements/) · [Financial statements](https://t21.one/en/docs/guides/financial-statements/). Read statement lines and verify the original document using its source URL and SHA-256 hash.
 - [Үнэлгээний түүх](https://t21.one/docs/guides/valuation-history/) · [Historical valuations](https://t21.one/en/docs/guides/valuation-history/). Trace P/E and P/B to the price and statements used on the trading day. The inputs endpoint provides the calculation inputs and result together.
-- [MCP guide](https://t21.one/en/docs/guides/mcp/). Connect an AI agent to the public catalog and official statistics without an API key.
+- [MCP guide](https://t21.one/en/docs/guides/mcp/): Connect an AI agent to T21. Tools that need no API key: `list_datasets`, `list_macro_tables`, `get_macro_statistics`.
 
 ## Interfaces
 
