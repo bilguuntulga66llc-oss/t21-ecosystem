@@ -140,6 +140,13 @@
   font-weight: 550;
   margin: 0;
 }
+.inner .data-domain .data-head data {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.9375rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
 .inner .data-domain .data-head::after {
   content: '';
   position: absolute;
@@ -625,9 +632,6 @@
   letter-spacing: -0.014em;
   line-height: 1.67;
 }
-.inner .about .parts dt {
-  font-weight: 580;
-}
 .inner .product-row,
 .inner .entry,
 .inner .detail-facts {
@@ -931,5 +935,259 @@
 @media (max-width: 399px) {
   .file-summary strong {
     font-size: clamp(15px, 4.57vw, 18px);
+  }
+}
+
+.stock-lead,
+.stock-guides {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+  gap: 42px 6%;
+}
+.stock-lead {
+  padding-block: clamp(48px, 6.2vw, 92px);
+  align-items: center;
+}
+.inner .stock-lead h1 {
+  max-width: 16ch;
+  text-wrap: balance;
+}
+.stock-lead-content p,
+.stock-guide-content p {
+  text-wrap: pretty;
+}
+.stock-lead-content p {
+  margin: 22px 0 26px;
+  max-width: 46ch;
+  color: var(--muted);
+  font-size: clamp(17px, 1.35vw, 20px);
+  line-height: 1.55;
+}
+.stock-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 24px;
+  align-items: center;
+}
+.stock-actions .text-link,
+.stock-series .text-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.stock-request {
+  background: var(--ink);
+  color: white;
+  border-radius: 3px;
+  min-width: 0;
+}
+.stock-picker {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-inline: 24px;
+  padding: 10px 0;
+  border-bottom: 1px solid #ffffff38;
+  min-height: 64px;
+}
+.stock-picker strong {
+  font: 550 16px var(--mono);
+  letter-spacing: 0.04em;
+  color: #b6caff;
+  border-right: 1px solid #ffffff52;
+  padding-right: 16px;
+}
+.stock-picker select {
+  min-width: 0;
+  width: 100%;
+  font: 500 16px var(--sans);
+  color: white;
+  background: var(--ink);
+  min-height: 44px;
+  border: 0;
+  cursor: pointer;
+}
+.stock-picker select:focus-visible,
+.inner .stock-request :is(.copy-code, pre):focus-visible {
+  outline: 2px solid white;
+  outline-offset: 2px;
+}
+.inner .stock-request .code-block {
+  margin: 0;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto auto;
+}
+.inner .stock-request .code-block::before {
+  content: 'cURL';
+  grid-row: 1;
+  grid-column: 1;
+  color: #b6caff;
+  font: 14px/1.5 var(--mono);
+  align-self: center;
+  padding-left: 24px;
+}
+.inner .stock-request .copy-code {
+  position: static;
+  grid-area: 1/2;
+  min-height: 48px;
+  padding: 0 24px;
+}
+.inner .stock-request pre.doc-code {
+  grid-area: 2/1/3/-1;
+  font: 14px/1.8 var(--mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  padding: 6px 24px 30px;
+  border: none;
+  margin: 0;
+  background: transparent;
+}
+.stock-request pre.doc-code code {
+  font: inherit;
+  white-space: inherit;
+  overflow-wrap: inherit;
+}
+.stock-request code span {
+  color: #b6caff;
+}
+.stock-series {
+  border-top: 1px solid var(--ink);
+}
+.stock-series > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 16px;
+  padding: 24px 0 14px;
+}
+.inner.page-stock-api h2 {
+  font-size: clamp(25px, 2.1vw, 34px);
+  margin: 0;
+}
+.stock-series ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.stock-series a:not(.text-link),
+.stock-guide-content a {
+  display: grid;
+  align-items: baseline;
+  grid-template-columns: minmax(0, 27fr) minmax(0, 36fr) minmax(0, 37fr) 20px;
+  gap: 24px;
+  padding-block: 22px;
+  border-block-end: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+}
+.stock-series li:first-child a {
+  border-top: 1px solid var(--line);
+}
+.stock-series strong {
+  font-size: clamp(18px, 1.44vw, 22px);
+  font-weight: 550;
+  line-height: 1.3;
+  letter-spacing: -0.028em;
+}
+.stock-series li span:not([aria-hidden]) {
+  color: var(--muted);
+}
+.stock-series code {
+  font: 13px/1.65 var(--mono);
+  background: transparent;
+  padding: 0;
+  overflow-wrap: anywhere;
+}
+.stock-series li [aria-hidden],
+.stock-guide-content [aria-hidden] {
+  font-size: 20px;
+  color: var(--blue);
+}
+.stock-series li a:hover strong,
+.stock-guide-content a:hover {
+  color: var(--blue);
+}
+.stock-guide-content a[aria-describedby] {
+  border-block-end: 0;
+  padding-bottom: 6px;
+}
+.stock-guide-content p {
+  margin: 0;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  line-height: 1.55;
+}
+.stock-guides {
+  padding-block: clamp(42px, 5vw, 72px) clamp(68px, 7vw, 100px);
+}
+.inner .stock-guide-content h2 {
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--ink);
+}
+.stock-guide-content a {
+  grid-template-columns: minmax(0, 1fr) 20px;
+  padding-block: 15px;
+  font-weight: 500;
+  font-size: clamp(16px, 1.25vw, 19px);
+}
+@media (max-width: 1100px) {
+  .stock-series a:not(.text-link) {
+    grid-template-columns: minmax(0, 38fr) minmax(0, 62fr) 20px;
+    gap: 8px 20px;
+  }
+  .stock-series code {
+    grid-column: 2;
+    grid-row: 2;
+  }
+}
+@media (max-width: 860px) {
+  .stock-lead,
+  .stock-guides {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 34px;
+  }
+  .inner .stock-lead h1 {
+    max-width: 23ch;
+  }
+  .stock-lead-content p {
+    max-width: 56ch;
+  }
+}
+@media (max-width: 650px) {
+  .stock-actions {
+    gap: 4px 16px;
+  }
+  .stock-picker {
+    margin-inline: 16px;
+    gap: 8px;
+  }
+  .stock-picker strong {
+    padding-right: 10px;
+  }
+  .inner .stock-request pre.doc-code {
+    font-size: 13px;
+    padding: 4px 16px 24px;
+  }
+  .inner .stock-request .code-block::before {
+    padding-left: 16px;
+  }
+  .inner .stock-request .copy-code {
+    padding: 0 16px;
+  }
+  .stock-series a:not(.text-link) {
+    grid-template-columns: minmax(0, 1fr) 20px;
+    gap: 8px;
+  }
+  .stock-series li [aria-hidden] {
+    grid-area: 1/2;
+  }
+  .stock-series li span:not([aria-hidden]) {
+    grid-column: 1/-1;
+  }
+  .stock-series code {
+    grid-area: 3/1/4/-1;
   }
 }

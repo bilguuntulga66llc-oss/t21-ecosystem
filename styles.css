@@ -34,10 +34,6 @@
 .about .facts{margin:0;padding-left:20px;display:grid;gap:6px}
 .about section>p{margin:0}
 .about section>*+p{margin-top:12px}
-.about .parts{margin:0;display:grid;gap:18px}.about section>p+.parts{margin-top:18px}
-.about .parts dt{font-weight:700}
-.about .parts dd{margin:4px 0 0;color:var(--muted)}
-.about .parts .text-link{display:flex;width:max-content;min-height:44px;margin:2px 0 0}
 .see-also{margin:24px 0 48px}
 @media(max-width:1000px){.home-intro{gap:36px}}
 @media(max-width:700px){.home-intro{grid-template-columns:minmax(0,1fr);gap:28px}.film-play{padding:12px}}

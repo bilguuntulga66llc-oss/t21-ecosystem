@@ -1,3 +1,5 @@
+const searchSpelling = (query) => query.replace(/(^|\s)ноогдол(?=\s|$)/gu, '$1ногдол');
+
 async function enhanceDocsSearch(form) {
   const input = form.elements.namedItem('q');
   const list = form.querySelector('[data-results]');
@@ -24,7 +26,7 @@ async function enhanceDocsSearch(form) {
     textKey: fold(entry.text),
   }));
   function render() {
-    const words = fold(input.value.trim().slice(0, 80)).split(/\s+/).filter(Boolean);
+    const words = searchSpelling(fold(input.value.trim().slice(0, 80))).split(/\s+/).filter(Boolean);
     list.replaceChildren();
     if (!words.length) {
       list.hidden = true;
@@ -106,29 +108,45 @@ function enhanceCode(pre, labels) {
   status.setAttribute('role', 'status');
   block.append(pre, button, status);
   let restore;
+  function reset() {
+    clearTimeout(restore);
+    button.textContent = labels.copy;
+    status.textContent = '';
+    status.className = 'sr-only';
+  }
+  pre.closest('.stock-request')?.addEventListener('change', reset);
   button.addEventListener('click', async () => {
     clearTimeout(restore);
     status.textContent = '';
+    const sample = code.textContent;
     let copied = true;
     try {
-      await navigator.clipboard.writeText(code.textContent);
+      await navigator.clipboard.writeText(sample);
     } catch {
       copied = false;
     }
+    if (sample !== code.textContent) return;
     button.textContent = copied ? labels.done : labels.copy;
     status.className = copied ? 'sr-only' : 'copy-note';
     status.textContent = copied ? labels.done : labels.failed;
-    restore = setTimeout(() => {
-      button.textContent = labels.copy;
-      status.className = 'sr-only';
-      status.textContent = '';
-    }, 3000);
+    restore = setTimeout(reset, 3000);
   });
 }
 
 if (navigator.clipboard) {
   const labels = COPY_LABELS[document.documentElement.lang] ?? COPY_LABELS.en;
   for (const pre of document.querySelectorAll('.doc-code')) enhanceCode(pre, labels);
+}
+
+const stockPicker = document.querySelector('.stock-picker select');
+if (stockPicker) {
+  const request = document.querySelector('#stock-sample span');
+  const showRequest = () => { request.textContent = stockPicker.value; };
+  document.querySelector('.stock-picker span').hidden = true;
+  stockPicker.hidden = false;
+  stockPicker.addEventListener('change', showRequest);
+  window.addEventListener('pageshow', showRequest);
+  showRequest();
 }
 
 const docsSearch = document.querySelector('[data-docs-search]');
@@ -200,7 +218,7 @@ if (input) {
   }
   let fileQuery = false;
   function apply() {
-    const query = fold(input.value),
+    const query = searchSpelling(fold(input.value)),
       tokens = query.split(/\s+/);
     fileQuery = /^(parquet|csv|backtest(?:ing)?|файл татах|(?:bulk )?download)$/.test(query);
     if (shortcut) {
