@@ -10,9 +10,9 @@
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Breadcrumb"><a href="/en/docs/">Documentation</a> <span aria-hidden="true">/</span> Concepts <span aria-hidden="true">/</span> <span aria-current="page">Point-in-time</span></nav><div class="docs-title"><h1>Point-in-time</h1></div>
   <h2>Time parameters</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Parameter</th><th scope="col">Meaning</th><th scope="col">Endpoint</th></tr></thead><tbody>
-<tr><td data-label="Parameter"><code>date_from</code>, <code>date_to</code></td><td data-label="Meaning">First and last trading days</td><td data-label="Endpoint"><code>GET /v1/securities/{symbol}/prices</code></td></tr>
-<tr><td data-label="Parameter"><code>published_by</code></td><td data-label="Meaning">Statements published on or before this date</td><td data-label="Endpoint"><code>GET /v1/companies/{symbol}/financial-statements</code></td></tr>
-<tr><td data-label="Parameter"><code>observed_by</code></td><td data-label="Meaning">Returns the data known at the cutoff, excluding later revisions. A date alone means the end of that day, UTC.</td><td data-label="Endpoint"><code>GET /v1/companies/{symbol}/shareholders</code></td></tr>
+<tr><td data-label="Parameter"><code>date_from</code>, <code>date_to</code></td><td data-label="Meaning">First and last trading days</td><td data-label="Endpoint"><a href="/en/docs/api/prices/"><code>GET /v1/securities/{symbol}/prices</code></a></td></tr>
+<tr><td data-label="Parameter"><code>published_by</code></td><td data-label="Meaning">Statements published on or before this date</td><td data-label="Endpoint"><a href="/en/docs/api/financial-statements/"><code>GET /v1/companies/{symbol}/financial-statements</code></a></td></tr>
+<tr><td data-label="Parameter"><code>observed_by</code></td><td data-label="Meaning">Returns the data known at the cutoff, excluding later revisions. A date alone means the end of that day, UTC.</td><td data-label="Endpoint"><a href="/en/docs/api/shareholders/"><code>GET /v1/companies/{symbol}/shareholders</code></a></td></tr>
 </tbody></table></div>
 <h2>Time fields in a response</h2>
 <ul>
@@ -20,7 +20,7 @@
 </ul>
 <p>All times are in UTC.</p>
 <h2>Valuation history</h2>
-<p><code>GET /v1/securities/{symbol}/valuation-history</code> uses only statements published before the trading day. <a href="/en/docs/guides/valuation-history/">Get valuation history</a>.</p>
+<p><a href="/en/docs/api/valuation-history/"><code>GET /v1/securities/{symbol}/valuation-history</code></a> uses only statements published before the trading day. <a href="/en/docs/guides/valuation-history/">Get valuation history</a>.</p>
 <h2>Corrections</h2>
 <p>Original and corrected values are kept, and so are announcements removed from the source.</p></article>
 </div></main>

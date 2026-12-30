@@ -57,9 +57,9 @@
 <h2>Endpoints that need no API key</h2>
 <ul>
 <li>Official statistics: <code>GET /v1/macro/statistics</code>, <code>GET /v1/macro/statistics/{table_id}</code>, <code>GET /v1/macro/statistics/files/{file_name}</code></li>
-<li>Catalog: <code>GET /v1/datasets</code>, <code>GET /v1/datasets/{dataset_id}/files</code>, <code>GET /v1/system/endpoints</code></li>
+<li>Catalog: <code>GET /v1/datasets</code>, <a href="/en/docs/api/dataset-files/"><code>GET /v1/datasets/{dataset_id}/files</code></a>, <code>GET /v1/system/endpoints</code></li>
 <li>Coverage and sources: <code>GET /v1/coverage</code>, <code>GET /v1/coverage/census</code>, <code>GET /v1/sources</code>, <code>GET /v1/sources/{key}/census</code></li>
-<li>Transparency log: <code>GET /v1/transparency-log/head</code>, <code>GET /v1/transparency-log/leaves/{index}</code>, <code>GET /v1/transparency-log/proofs/inclusion</code>, <code>GET /v1/transparency-log/proofs/consistency</code></li>
+<li>Transparency log: <a href="/en/docs/api/log-head/"><code>GET /v1/transparency-log/head</code></a>, <code>GET /v1/transparency-log/leaves/{index}</code>, <a href="/en/docs/api/inclusion-proof/"><code>GET /v1/transparency-log/proofs/inclusion</code></a>, <a href="/en/docs/api/consistency-proof/"><code>GET /v1/transparency-log/proofs/consistency</code></a></li>
 <li>Service status: <code>GET /v1/system/health</code></li>
 </ul>
 <h2>Rate limits</h2>

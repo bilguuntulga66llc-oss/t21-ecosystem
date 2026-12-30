@@ -53,6 +53,31 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - [Data contracts](https://t21.one/en/docs/concepts/data-contracts/): Response structure, pagination, and versions.
 - [API endpoints and scopes](https://t21.one/en/docs/data-catalog/): The endpoints of each dataset and the scope for its full history.
 
+## REST API operations
+
+- [Хувьцааны өдрийн ханшийн API](https://t21.one/docs/api/prices/) · [Daily stock prices API](https://t21.one/en/docs/api/prices/)
+- [Өдрийн доторх ханшийн API](https://t21.one/docs/api/intraday-prices/) · [Intraday stock prices API](https://t21.one/en/docs/api/intraday-prices/)
+- [Компанийн санхүүгийн тайлангийн API](https://t21.one/docs/api/financial-statements/) · [Company financial statements API](https://t21.one/en/docs/api/financial-statements/)
+- [Улирлын санхүүгийн хураангуйн API](https://t21.one/docs/api/financial-summary/) · [Quarterly financial summary API](https://t21.one/en/docs/api/financial-summary/)
+- [Санхүүгийн тайлангийн тулгалтын API](https://t21.one/docs/api/statement-reconciliation/) · [Financial statement reconciliation API](https://t21.one/en/docs/api/statement-reconciliation/)
+- [Санхүүгийн харьцааны API](https://t21.one/docs/api/financial-ratios/) · [Financial ratios API](https://t21.one/en/docs/api/financial-ratios/)
+- [Өдрийн үнэлгээний API](https://t21.one/docs/api/valuation-history/) · [Daily valuation history API](https://t21.one/en/docs/api/valuation-history/)
+- [Үнэлгээний эх өгөгдлийн API](https://t21.one/docs/api/valuation-inputs/) · [Valuation inputs API](https://t21.one/en/docs/api/valuation-inputs/)
+- [Томоохон хувьцаа эзэмшигчдийн API](https://t21.one/docs/api/shareholders/) · [Major shareholders API](https://t21.one/en/docs/api/shareholders/)
+- [Хувь эзэмшлийн түүхийн API](https://t21.one/docs/api/shareholder-history/) · [Shareholder history API](https://t21.one/en/docs/api/shareholder-history/)
+- [Хувь эзэмшлийн өөрчлөлтийн API](https://t21.one/docs/api/shareholder-changes/) · [Shareholder changes API](https://t21.one/en/docs/api/shareholder-changes/)
+- [Хувь эзэмшлийн төвлөрлийн API](https://t21.one/docs/api/ownership-concentration/) · [Ownership concentration API](https://t21.one/en/docs/api/ownership-concentration/)
+- [Ногдол ашгийн бүртгэлийн API](https://t21.one/docs/api/dividend-register/) · [Mongolian dividend register API](https://t21.one/en/docs/api/dividend-register/)
+- [Ногдол ашгийн мэдэгдлийн API](https://t21.one/docs/api/dividends/) · [Dividend announcements API](https://t21.one/en/docs/api/dividends/)
+- [Компанийн үйл явдлын API](https://t21.one/docs/api/corporate-actions/) · [Corporate actions API](https://t21.one/en/docs/api/corporate-actions/)
+- [Хувьцааны нийт өгөөжийн API](https://t21.one/docs/api/total-return/) · [Stock total return API](https://t21.one/en/docs/api/total-return/)
+- [Хувьцааны эрсдэлийн хэмжүүрийн API](https://t21.one/docs/api/risk/) · [Stock risk measures API](https://t21.one/en/docs/api/risk/)
+- [Өгөгдлийн файлын жагсаалтын API](https://t21.one/docs/api/dataset-files/) · [Dataset file index API](https://t21.one/en/docs/api/dataset-files/)
+- [Өгөгдлийн файл татах API](https://t21.one/docs/api/download-file/) · [Dataset file download API](https://t21.one/en/docs/api/download-file/)
+- [Өгөгдлийн логийн хэмжээ ба хэш](https://t21.one/docs/api/log-head/) · [Transparency log head API](https://t21.one/en/docs/api/log-head/)
+- [Өгөгдөл логт орсны нотолгоо](https://t21.one/docs/api/inclusion-proof/) · [Log inclusion proof API](https://t21.one/en/docs/api/inclusion-proof/)
+- [Логийн бүрэн бүтэн байдлын нотолгоо](https://t21.one/docs/api/consistency-proof/) · [Log consistency proof API](https://t21.one/en/docs/api/consistency-proof/)
+
 ## Listings and directories
 
 - [Official MCP Registry: one.t21/foundation](https://registry.modelcontextprotocol.io/v0.1/servers/one.t21%2Ffoundation/versions/latest): The MCP server of T21.

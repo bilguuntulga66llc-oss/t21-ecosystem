@@ -16,43 +16,46 @@
 <div><code>/v1<wbr>/companies<wbr>/{symbol}</code></div></td> <td data-label="Scope (full history)"><code>reference:read</code></td></tr>
 <tr><td data-label="Data">Market capitalization</td> <td data-label="Endpoint"><div><code>/v1<wbr>/companies</code></div></td> <td data-label="Scope (full history)"><code>reference:read</code></td></tr>
 <tr><td data-label="Data">Daily prices</td> <td data-label="Endpoint"><div><code>/v1<wbr>/prices</code></div>
-<div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/prices</code></div></td> <td data-label="Scope (full history)"><code>market:read</code></td></tr>
+<div><a href="/en/docs/api/prices/"><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/prices</code></a></div></td> <td data-label="Scope (full history)"><code>market:read</code></td></tr>
 <tr><td data-label="Data">Trading day details</td> <td data-label="Endpoint"><div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/trading-history</code></div>
 <div><code>/v1<wbr>/trading-snapshots</code></div></td> <td data-label="Scope (full history)"><code>market:read</code></td></tr>
 <tr><td data-label="Data">Block trades</td> <td data-label="Endpoint"><div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/block-trades</code></div></td> <td data-label="Scope (full history)"><code>market:read</code></td></tr>
 <tr><td data-label="Data">Indices</td> <td data-label="Endpoint"><div><code>/v1<wbr>/indices<wbr>/{name}</code></div></td> <td data-label="Scope (full history)"><code>market:read</code></td></tr>
 <tr><td data-label="Data">Intraday prices</td> <td data-label="Endpoint"><div><code>/v1<wbr>/intraday-prices</code></div>
-<div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/intraday-prices</code></div></td> <td data-label="Scope (full history)"><code>market:read</code></td></tr>
-<tr><td data-label="Data">Risk measures</td> <td data-label="Endpoint"><div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/risk</code></div></td> <td data-label="Scope (full history)"><code>market:read</code></td></tr>
-<tr><td data-label="Data">Total return</td> <td data-label="Endpoint"><div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/total-return</code></div></td> <td data-label="Scope (full history)"><code>market:read</code></td></tr>
-<tr><td data-label="Data">Financial statements</td> <td data-label="Endpoint"><div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/financial-statements</code></div>
-<div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/financial-summary</code></div>
+<div><a href="/en/docs/api/intraday-prices/"><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/intraday-prices</code></a></div></td> <td data-label="Scope (full history)"><code>market:read</code></td></tr>
+<tr><td data-label="Data">Risk measures</td> <td data-label="Endpoint"><div><a href="/en/docs/api/risk/"><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/risk</code></a></div></td> <td data-label="Scope (full history)"><code>market:read</code></td></tr>
+<tr><td data-label="Data">Total return</td> <td data-label="Endpoint"><div><a href="/en/docs/api/total-return/"><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/total-return</code></a></div></td> <td data-label="Scope (full history)"><code>market:read</code></td></tr>
+<tr><td data-label="Data">Financial statements</td> <td data-label="Endpoint"><div><a href="/en/docs/api/financial-statements/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/financial-statements</code></a></div>
+<div><a href="/en/docs/api/financial-summary/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/financial-summary</code></a></div>
 <div><code>/v1<wbr>/financial-summaries</code></div></td> <td data-label="Scope (full history)"><code>financials:read</code></td></tr>
-<tr><td data-label="Data">Shareholders</td> <td data-label="Endpoint"><div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/shareholders</code></div>
-<div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/shareholders<wbr>/history</code></div>
-<div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/shareholders<wbr>/changes</code></div></td> <td data-label="Scope (full history)"><code>ownership:read</code></td></tr>
+<tr><td data-label="Data">Shareholders</td> <td data-label="Endpoint"><div><a href="/en/docs/api/shareholders/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/shareholders</code></a></div>
+<div><a href="/en/docs/api/shareholder-history/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/shareholders<wbr>/history</code></a></div>
+<div><a href="/en/docs/api/shareholder-changes/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/shareholders<wbr>/changes</code></a></div></td> <td data-label="Scope (full history)"><code>ownership:read</code></td></tr>
 <tr><td data-label="Data">Governance</td> <td data-label="Endpoint"><div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/governance</code></div></td> <td data-label="Scope (full history)"><code>ownership:read</code></td></tr>
 <tr><td data-label="Data">Financial ratios</td> <td data-label="Endpoint"><div><code>/v1<wbr>/financial-ratios</code></div>
-<div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/financial-ratios</code></div></td> <td data-label="Scope (full history)"><code>analytics:read</code></td></tr>
-<tr><td data-label="Data">Valuation history</td> <td data-label="Endpoint"><div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/valuation-history</code></div>
-<div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/valuation-history<wbr>/inputs</code></div></td> <td data-label="Scope (full history)"><code>analytics:read</code></td></tr>
+<div><a href="/en/docs/api/financial-ratios/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/financial-ratios</code></a></div></td> <td data-label="Scope (full history)"><code>analytics:read</code></td></tr>
+<tr><td data-label="Data">Valuation history</td> <td data-label="Endpoint"><div><a href="/en/docs/api/valuation-history/"><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/valuation-history</code></a></div>
+<div><a href="/en/docs/api/valuation-inputs/"><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/valuation-history<wbr>/inputs</code></a></div></td> <td data-label="Scope (full history)"><code>analytics:read</code></td></tr>
 <tr><td data-label="Data">Ownership concentration</td> <td data-label="Endpoint"><div><code>/v1<wbr>/ownership-concentration</code></div>
-<div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/ownership-concentration</code></div></td> <td data-label="Scope (full history)"><code>analytics:read</code></td></tr>
+<div><a href="/en/docs/api/ownership-concentration/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/ownership-concentration</code></a></div></td> <td data-label="Scope (full history)"><code>analytics:read</code></td></tr>
 <tr><td data-label="Data">Statement reconciliation</td> <td data-label="Endpoint"><div><code>/v1<wbr>/statement-reconciliation</code></div>
-<div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/statement-reconciliation</code></div></td> <td data-label="Scope (full history)"><code>analytics:read</code></td></tr>
+<div><a href="/en/docs/api/statement-reconciliation/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/statement-reconciliation</code></a></div></td> <td data-label="Scope (full history)"><code>analytics:read</code></td></tr>
 <tr><td data-label="Data">Knowledge graph</td> <td data-label="Endpoint"><div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/knowledge-graph</code></div></td> <td data-label="Scope (full history)"><code>analytics:read</code></td></tr>
 <tr><td data-label="Data">Price history checks</td> <td data-label="Endpoint"><div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/price-integrity</code></div></td> <td data-label="Scope (full history)"><code>analytics:read</code></td></tr>
 <tr><td data-label="Data">Announcements</td> <td data-label="Endpoint"><div><code>/v1<wbr>/disclosures</code></div>
 <div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/announcements</code></div>
 <div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/disclosure-summary</code></div></td> <td data-label="Scope (full history)"><code>disclosures:read</code></td></tr>
-<tr><td data-label="Data">Dividends and corporate actions</td> <td data-label="Endpoint"><div><code>/v1<wbr>/dividends</code></div>
-<div><code>/v1<wbr>/dividend-register</code></div>
-<div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/corporate-actions</code></div></td> <td data-label="Scope (full history)"><code>disclosures:read</code></td></tr>
+<tr><td data-label="Data">Dividends and corporate actions</td> <td data-label="Endpoint"><div><a href="/en/docs/api/dividends/"><code>/v1<wbr>/dividends</code></a></div>
+<div><a href="/en/docs/api/dividend-register/"><code>/v1<wbr>/dividend-register</code></a></div>
+<div><a href="/en/docs/api/corporate-actions/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/corporate-actions</code></a></div></td> <td data-label="Scope (full history)"><code>disclosures:read</code></td></tr>
 <tr><td data-label="Data">Official statistics</td> <td data-label="Endpoint"><div><code>/v1<wbr>/macro<wbr>/statistics</code></div>
 <div><code>/v1<wbr>/macro<wbr>/statistics<wbr>/{table_id}</code></div>
 <div><code>/v1<wbr>/macro<wbr>/statistics<wbr>/files<wbr>/{file_name}</code></div></td> <td data-label="Scope (full history)">Not required</td></tr>
-<tr><td data-label="Data">File list</td> <td data-label="Endpoint"><div><code>/v1<wbr>/datasets<wbr>/{dataset_id}<wbr>/files</code></div></td> <td data-label="Scope (full history)">Not required</td></tr>
-<tr><td data-label="Data">Full files</td> <td data-label="Endpoint"><div><code>/v1<wbr>/datasets<wbr>/{dataset_id}<wbr>/files<wbr>/{file_name}</code></div></td> <td data-label="Scope (full history)"><code>files:read</code></td></tr>
+<tr><td data-label="Data">Data integrity</td> <td data-label="Endpoint"><div><a href="/en/docs/api/log-head/"><code>/v1<wbr>/transparency-log<wbr>/head</code></a></div>
+<div><a href="/en/docs/api/inclusion-proof/"><code>/v1<wbr>/transparency-log<wbr>/proofs<wbr>/inclusion</code></a></div>
+<div><a href="/en/docs/api/consistency-proof/"><code>/v1<wbr>/transparency-log<wbr>/proofs<wbr>/consistency</code></a></div></td> <td data-label="Scope (full history)">Not required</td></tr>
+<tr><td data-label="Data">File list</td> <td data-label="Endpoint"><div><a href="/en/docs/api/dataset-files/"><code>/v1<wbr>/datasets<wbr>/{dataset_id}<wbr>/files</code></a></div></td> <td data-label="Scope (full history)">Not required</td></tr>
+<tr><td data-label="Data">Full files</td> <td data-label="Endpoint"><div><a href="/en/docs/api/download-file/"><code>/v1<wbr>/datasets<wbr>/{dataset_id}<wbr>/files<wbr>/{file_name}</code></a></div></td> <td data-label="Scope (full history)"><code>files:read</code></td></tr>
 </tbody></table></section>
 <h2 id="coverage">Data coverage</h2>
 <p>File dates and row counts are available without an API key.</p>

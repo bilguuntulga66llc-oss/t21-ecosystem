@@ -16,43 +16,46 @@
 <div><code>/v1<wbr>/companies<wbr>/{symbol}</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>reference:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Зах зээлийн үнэлгээ</td> <td data-label="Endpoint"><div><code>/v1<wbr>/companies</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>reference:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Өдрийн ханш</td> <td data-label="Endpoint"><div><code>/v1<wbr>/prices</code></div>
-<div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/prices</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>market:read</code></td></tr>
+<div><a href="/docs/api/prices/"><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/prices</code></a></div></td> <td data-label="Scope (бүтэн түүх)"><code>market:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Өдрийн арилжааны дэлгэрэнгүй</td> <td data-label="Endpoint"><div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/trading-history</code></div>
 <div><code>/v1<wbr>/trading-snapshots</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>market:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Багцын арилжаа</td> <td data-label="Endpoint"><div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/block-trades</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>market:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Индекс</td> <td data-label="Endpoint"><div><code>/v1<wbr>/indices<wbr>/{name}</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>market:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Өдрийн доторх ханш</td> <td data-label="Endpoint"><div><code>/v1<wbr>/intraday-prices</code></div>
-<div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/intraday-prices</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>market:read</code></td></tr>
-<tr><td data-label="Өгөгдөл">Эрсдэлийн хэмжүүр</td> <td data-label="Endpoint"><div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/risk</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>market:read</code></td></tr>
-<tr><td data-label="Өгөгдөл">Нийт өгөөж</td> <td data-label="Endpoint"><div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/total-return</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>market:read</code></td></tr>
-<tr><td data-label="Өгөгдөл">Санхүүгийн тайлан</td> <td data-label="Endpoint"><div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/financial-statements</code></div>
-<div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/financial-summary</code></div>
+<div><a href="/docs/api/intraday-prices/"><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/intraday-prices</code></a></div></td> <td data-label="Scope (бүтэн түүх)"><code>market:read</code></td></tr>
+<tr><td data-label="Өгөгдөл">Эрсдэлийн хэмжүүр</td> <td data-label="Endpoint"><div><a href="/docs/api/risk/"><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/risk</code></a></div></td> <td data-label="Scope (бүтэн түүх)"><code>market:read</code></td></tr>
+<tr><td data-label="Өгөгдөл">Нийт өгөөж</td> <td data-label="Endpoint"><div><a href="/docs/api/total-return/"><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/total-return</code></a></div></td> <td data-label="Scope (бүтэн түүх)"><code>market:read</code></td></tr>
+<tr><td data-label="Өгөгдөл">Санхүүгийн тайлан</td> <td data-label="Endpoint"><div><a href="/docs/api/financial-statements/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/financial-statements</code></a></div>
+<div><a href="/docs/api/financial-summary/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/financial-summary</code></a></div>
 <div><code>/v1<wbr>/financial-summaries</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>financials:read</code></td></tr>
-<tr><td data-label="Өгөгдөл">Хувьцаа эзэмшигч</td> <td data-label="Endpoint"><div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/shareholders</code></div>
-<div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/shareholders<wbr>/history</code></div>
-<div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/shareholders<wbr>/changes</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>ownership:read</code></td></tr>
+<tr><td data-label="Өгөгдөл">Хувьцаа эзэмшигч</td> <td data-label="Endpoint"><div><a href="/docs/api/shareholders/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/shareholders</code></a></div>
+<div><a href="/docs/api/shareholder-history/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/shareholders<wbr>/history</code></a></div>
+<div><a href="/docs/api/shareholder-changes/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/shareholders<wbr>/changes</code></a></div></td> <td data-label="Scope (бүтэн түүх)"><code>ownership:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Засаглал</td> <td data-label="Endpoint"><div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/governance</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>ownership:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Санхүүгийн харьцаа</td> <td data-label="Endpoint"><div><code>/v1<wbr>/financial-ratios</code></div>
-<div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/financial-ratios</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>analytics:read</code></td></tr>
-<tr><td data-label="Өгөгдөл">Үнэлгээний түүх</td> <td data-label="Endpoint"><div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/valuation-history</code></div>
-<div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/valuation-history<wbr>/inputs</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>analytics:read</code></td></tr>
+<div><a href="/docs/api/financial-ratios/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/financial-ratios</code></a></div></td> <td data-label="Scope (бүтэн түүх)"><code>analytics:read</code></td></tr>
+<tr><td data-label="Өгөгдөл">Үнэлгээний түүх</td> <td data-label="Endpoint"><div><a href="/docs/api/valuation-history/"><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/valuation-history</code></a></div>
+<div><a href="/docs/api/valuation-inputs/"><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/valuation-history<wbr>/inputs</code></a></div></td> <td data-label="Scope (бүтэн түүх)"><code>analytics:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Эзэмшлийн төвлөрөл</td> <td data-label="Endpoint"><div><code>/v1<wbr>/ownership-concentration</code></div>
-<div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/ownership-concentration</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>analytics:read</code></td></tr>
+<div><a href="/docs/api/ownership-concentration/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/ownership-concentration</code></a></div></td> <td data-label="Scope (бүтэн түүх)"><code>analytics:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Тайлангийн тулгалт</td> <td data-label="Endpoint"><div><code>/v1<wbr>/statement-reconciliation</code></div>
-<div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/statement-reconciliation</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>analytics:read</code></td></tr>
+<div><a href="/docs/api/statement-reconciliation/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/statement-reconciliation</code></a></div></td> <td data-label="Scope (бүтэн түүх)"><code>analytics:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Мэдлэгийн граф</td> <td data-label="Endpoint"><div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/knowledge-graph</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>analytics:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Ханшийн түүхийн шалгалт</td> <td data-label="Endpoint"><div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/price-integrity</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>analytics:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Мэдэгдэл</td> <td data-label="Endpoint"><div><code>/v1<wbr>/disclosures</code></div>
 <div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/announcements</code></div>
 <div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/disclosure-summary</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>disclosures:read</code></td></tr>
-<tr><td data-label="Өгөгдөл">Ногдол ашиг, компанийн үйл явдал</td> <td data-label="Endpoint"><div><code>/v1<wbr>/dividends</code></div>
-<div><code>/v1<wbr>/dividend-register</code></div>
-<div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/corporate-actions</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>disclosures:read</code></td></tr>
+<tr><td data-label="Өгөгдөл">Ногдол ашиг, компанийн үйл явдал</td> <td data-label="Endpoint"><div><a href="/docs/api/dividends/"><code>/v1<wbr>/dividends</code></a></div>
+<div><a href="/docs/api/dividend-register/"><code>/v1<wbr>/dividend-register</code></a></div>
+<div><a href="/docs/api/corporate-actions/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/corporate-actions</code></a></div></td> <td data-label="Scope (бүтэн түүх)"><code>disclosures:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Албан ёсны статистик</td> <td data-label="Endpoint"><div><code>/v1<wbr>/macro<wbr>/statistics</code></div>
 <div><code>/v1<wbr>/macro<wbr>/statistics<wbr>/{table_id}</code></div>
 <div><code>/v1<wbr>/macro<wbr>/statistics<wbr>/files<wbr>/{file_name}</code></div></td> <td data-label="Scope (бүтэн түүх)">Шаардахгүй</td></tr>
-<tr><td data-label="Өгөгдөл">Файлын жагсаалт</td> <td data-label="Endpoint"><div><code>/v1<wbr>/datasets<wbr>/{dataset_id}<wbr>/files</code></div></td> <td data-label="Scope (бүтэн түүх)">Шаардахгүй</td></tr>
-<tr><td data-label="Өгөгдөл">Бүтэн файл</td> <td data-label="Endpoint"><div><code>/v1<wbr>/datasets<wbr>/{dataset_id}<wbr>/files<wbr>/{file_name}</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>files:read</code></td></tr>
+<tr><td data-label="Өгөгдөл">Өгөгдлийн бүрэн бүтэн байдал</td> <td data-label="Endpoint"><div><a href="/docs/api/log-head/"><code>/v1<wbr>/transparency-log<wbr>/head</code></a></div>
+<div><a href="/docs/api/inclusion-proof/"><code>/v1<wbr>/transparency-log<wbr>/proofs<wbr>/inclusion</code></a></div>
+<div><a href="/docs/api/consistency-proof/"><code>/v1<wbr>/transparency-log<wbr>/proofs<wbr>/consistency</code></a></div></td> <td data-label="Scope (бүтэн түүх)">Шаардахгүй</td></tr>
+<tr><td data-label="Өгөгдөл">Файлын жагсаалт</td> <td data-label="Endpoint"><div><a href="/docs/api/dataset-files/"><code>/v1<wbr>/datasets<wbr>/{dataset_id}<wbr>/files</code></a></div></td> <td data-label="Scope (бүтэн түүх)">Шаардахгүй</td></tr>
+<tr><td data-label="Өгөгдөл">Бүтэн файл</td> <td data-label="Endpoint"><div><a href="/docs/api/download-file/"><code>/v1<wbr>/datasets<wbr>/{dataset_id}<wbr>/files<wbr>/{file_name}</code></a></div></td> <td data-label="Scope (бүтэн түүх)"><code>files:read</code></td></tr>
 </tbody></table></section>
 <h2 id="coverage">Хамрах хүрээ</h2>
 <p>Файлын огноо, мөрийн тоог үзэхэд API түлхүүр шаардахгүй.</p>

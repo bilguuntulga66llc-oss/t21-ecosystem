@@ -21,6 +21,7 @@
 <p><a href="/en/docs/data-catalog/#coverage">Dataset ID</a> · <code>dcterms:identifier</code>. Daily prices: <code>ds_q48yyrcx</code>.</p>
 <h2>2. List the files</h2>
 <pre class="doc-code" tabindex="0"><code>curl "https://api.t21.one/v1/datasets/ds_q48yyrcx/files"</code></pre>
+<p><a href="/en/docs/api/dataset-files/">Dataset file index API</a></p>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody>
 <tr><td data-label="Field"><code>sample</code></td><td data-label="Meaning">If <code>true</code>, the file is available with <code>open:read</code>.</td></tr>
 <tr><td data-label="Field"><code>file_name</code></td><td data-label="Meaning">Changes when the file contents change.</td></tr>
@@ -30,6 +31,7 @@
 <h2>3. Download</h2>
 <pre class="doc-code" tabindex="0"><code>curl --fail -O "https://api.t21.one&lt;download_path&gt;" \
   -H "Authorization: Bearer $T21_API_KEY"</code></pre>
+<p><a href="/en/docs/api/download-file/">Dataset file download API</a></p>
 <p>The Python client verifies the SHA-256 checksum automatically.</p>
 <pre class="doc-code" tabindex="0"><code>from t21 import T21
 

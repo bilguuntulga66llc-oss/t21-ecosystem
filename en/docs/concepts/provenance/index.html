@@ -16,10 +16,10 @@
 <tr><td data-label="Field"><code>latest_attempt</code></td><td data-label="Meaning">Time and status of the latest request to the source</td></tr>
 </tbody></table></div>
 <h2>Financial statements</h2>
-<p><code>GET /v1/companies/{symbol}/financial-statements</code> returns <code>source_url</code>, <code>sha256</code>, and <code>format</code> in the <code>file</code> field of each statement.</p>
+<p><a href="/en/docs/api/financial-statements/"><code>GET /v1/companies/{symbol}/financial-statements</code></a> returns <code>source_url</code>, <code>sha256</code>, and <code>format</code> in the <code>file</code> field of each statement.</p>
 <p><code>raster_backed</code>: <code>true</code> for a scanned PDF with a text layer.</p>
 <h2>Calculated figures</h2>
-<p>For financial ratios, <code>sources</code> lists the data sources and <code>formulas</code> gives the formula for each measure. <code>GET /v1/securities/{symbol}/valuation-history/inputs</code> returns every input needed to calculate a valuation again.</p>
+<p>For financial ratios, <code>sources</code> lists the data sources and <code>formulas</code> gives the formula for each measure. <a href="/en/docs/api/valuation-inputs/"><code>GET /v1/securities/{symbol}/valuation-history/inputs</code></a> returns every input needed to calculate a valuation again.</p>
 <h2>List of sources</h2>
 <p>Official sources: Exchanges, securities issuers, and Mongolia’s National Statistics Office</p>
 <p><code>GET /v1/sources</code></p></article>

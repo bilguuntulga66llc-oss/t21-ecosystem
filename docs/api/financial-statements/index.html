@@ -1,0 +1,442 @@
+<!doctype html><html lang="mn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Компанийн санхүүгийн тайлангийн API · T21</title><meta name="description" content="Монголын компаниудын санхүүгийн тайланг 2011 оноос мөр бүрээр, эх баримттай нь буцаана. Он, улирал заагаагүй бол эх файлтай сүүлийн тайланг авна."><meta property="og:type" content="website"><meta property="og:site_name" content="T21"><meta property="og:locale" content="mn_MN"><meta property="og:title" content="Компанийн санхүүгийн тайлангийн API"><meta property="og:description" content="Монголын компаниудын санхүүгийн тайланг 2011 оноос мөр бүрээр, эх баримттай нь буцаана. Он, улирал заагаагүй бол эх файлтай сүүлийн тайланг авна."><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#244bd8"><meta name="color-scheme" content="light"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23244bd8' d='M0 0h32v32H0z'/%3E%3Cpath fill='white' d='M6 7h20v5h-7v14h-6V12H6z'/%3E%3C/svg%3E"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/assets/shell.css"><link rel="stylesheet" href="/assets/pages.css"><script type="module" src="/app.js"></script><link rel="canonical" href="https://t21.one/docs/api/financial-statements/"><meta property="og:url" content="https://t21.one/docs/api/financial-statements/"><link rel="alternate" hreflang="mn" href="https://t21.one/docs/api/financial-statements/"><link rel="alternate" hreflang="en" href="https://t21.one/en/docs/api/financial-statements/"><link rel="alternate" hreflang="x-default" href="https://t21.one/docs/api/financial-statements/"><meta property="og:image" content="https://t21.one/og-mn.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="T21, Монголын санхүүгийн өгөгдлийн платформ"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://t21.one/#organization","name":"T21","url":"https://t21.one/"},{"@type":"TechArticle","@id":"https://t21.one/docs/api/financial-statements/#article","headline":"Компанийн санхүүгийн тайлангийн API","about":[{"@id":"https://t21.one/data/statements/#dataset"}],"description":"Монголын компаниудын санхүүгийн тайланг 2011 оноос мөр бүрээр, эх баримттай нь буцаана. Он, улирал заагаагүй бол эх файлтай сүүлийн тайланг авна.","url":"https://t21.one/docs/api/financial-statements/","inLanguage":"mn","publisher":{"@id":"https://t21.one/#organization"}},{"@type":"BreadcrumbList","@id":"https://t21.one/docs/api/financial-statements/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Баримт бичиг","item":"https://t21.one/docs/"},{"@type":"ListItem","position":2,"name":"API endpoint ба scope","item":"https://t21.one/docs/data-catalog/"},{"@type":"ListItem","position":3,"name":"Компанийн санхүүгийн тайлангийн API","item":"https://t21.one/docs/api/financial-statements/"}]}]}</script></head><body class="inner page-page">
+  <a class="skip" href="#main">Агуулга руу шилжих</a>
+ <header class="top"><div class="wrap mast"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a>
+ <div class="tools"><a class="language" href="/en/docs/api/financial-statements/" hreflang="en" lang="en">English</a>
+ <a class="login" href="https://platform.t21.one/">Нэвтрэх<svg class="i i-up" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+ <button type="button" class="menu" aria-label="Цэс" aria-expanded="false" aria-controls="site-nav"><svg class="i i-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg><svg class="i i-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><nav id="site-nav" aria-label="Үндсэн цэс"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/" aria-current="page">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a></nav></div></header>
+  <main id="main" tabindex="-1" class="wrap"><div class="docs-layout">
+  <form class="docs-search" role="search" data-docs-search hidden><label class="sr-only" for="docs-q">Баримт бичгээс хайх</label><input id="docs-q" name="q" type="search" placeholder="Хайх" maxlength="80" autocomplete="off"><p class="sr-only" data-search-status role="status" aria-live="polite"></p><ul class="docs-results" data-results hidden></ul></form>
+  <nav class="docs-nav" aria-label="Баримт бичгийн цэс"><a class="docs-nav-home" href="/docs/">Баримт бичиг</a><ul><li class="docs-nav-single"><a href="/docs/get-started/">Эхлэх</a></li><li><span class="docs-nav-group">Заавар</span><ul><li><a href="/docs/guides/price-history/">Ханшийн түүх авах</a></li><li><a href="/docs/guides/financial-statements/">Санхүүгийн тайлан авах</a></li><li><a href="/docs/guides/valuation-history/">Үнэлгээний түүх авах</a></li><li><a href="/docs/guides/ownership/">Хувь эзэмшлийн мэдээлэл авах</a></li><li><a href="/docs/guides/official-statistics/">Албан ёсны статистик авах</a></li><li><a href="/docs/guides/dataset-files/">Өгөгдлийг файлаар татах</a></li><li><a href="/docs/guides/mcp/"><span class="whole">MCP-ээр</span> холбох</a></li></ul></li><li><span class="docs-nav-group">Ойлголт</span><ul><li><a href="/docs/concepts/architecture/">Системийн бүтэц</a></li><li><a href="/docs/concepts/point-in-time/">Тухайн үеийн өгөгдөл</a></li><li><a href="/docs/concepts/provenance/">Өгөгдлийн гарал үүсэл</a></li><li><a href="/docs/concepts/data-quality/">Өгөгдлийн чанар</a></li><li><a href="/docs/concepts/data-integrity/">Өгөгдлийн бүрэн бүтэн байдал</a></li><li><a href="/docs/concepts/data-contracts/">Хариуны бүтэц ба хувилбар</a></li></ul></li><li class="docs-nav-single"><a href="/docs/access/">Хандалт</a></li><li class="docs-nav-single"><a href="/docs/data-catalog/">API endpoint ба scope</a></li><li><span class="docs-nav-group">Лавлах</span><ul><li><a href="https://api.t21.one/docs">API лавлах <span aria-hidden="true">↗</span></a></li><li><a href="/docs/errors/">Алдааны код</a></li><li><a href="/docs/changelog/">Өөрчлөлтийн түүх</a></li></ul></li></ul></nav>
+  <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Байршил"><a href="/docs/">Баримт бичиг</a> <span aria-hidden="true">/</span> <a href="/docs/data-catalog/">API endpoint ба scope</a> <span aria-hidden="true">/</span> <span aria-current="page">Компанийн санхүүгийн тайлангийн API</span></nav><div class="docs-title"><h1>Компанийн санхүүгийн тайлангийн API</h1></div>
+  <div class="api-operation">
+ <p class="api-method"><code>GET <wbr>/v1<wbr>/companies<wbr>/{symbol}<wbr>/financial-statements</code></p>
+ <p>Монголын компаниудын санхүүгийн тайланг 2011 оноос мөр бүрээр, эх баримттай нь буцаана. Он, улирал заагаагүй бол эх файлтай сүүлийн тайланг авна.</p>
+ <p class="api-access"><span>Open · <code>open:read</code> · сүүлийн тайлан</span> <span><a href="/docs/access/">Pro, Enterprise</a> · <code>financials:read</code></span></p>
+ <h2>Хүсэлт</h2>
+ <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/companies/APU/financial-statements&quot; \
+  -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
+ <h2>Параметр</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Нэр</th><th scope="col">Төрөл</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Нэр"><code>symbol</code><small>path · заавал</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Үнэт цаасны код. Бондын кодыг URL форматаар кодолно.</td></tr>
+<tr><td data-label="Нэр"><code>year</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Тайлангийн он, 1990–2100. <code>quarter</code> заагаагүй бол тухайн оны бүх улирлыг буцаана. <small>Scope · <code>financials:read</code></small></td></tr>
+<tr><td data-label="Нэр"><code>quarter</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Тайлангийн төгсгөлийн улирал, 1–4. Жилийн тайланд 4. <code>year</code> заагаагүй бол бүх оны тухайн улирлыг буцаана. <small>Scope · <code>financials:read</code></small></td></tr>
+<tr><td data-label="Нэр"><code>published_by</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Энэ өдөр болон түүнээс өмнө нийтэлсэн тайлан, <code>YYYY-MM-DD</code>. Огноогүй тайланг <code>filings</code>, <code>financial_statements</code> жагсаалтаас хасна. <small>Scope · <code>financials:read</code></small></td></tr>
+<tr><td data-label="Нэр"><code>observed_by</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">ISO 8601 огноо эсвэл цаг. Тухайн үед мэдэгдэж байсан өгөгдлийг буцаана. Огноог UTC өдрийн төгсгөлөөр тооцно. Заагаагүй бол сүүлийн өгөгдлийг авна. <small>Scope · <code>financials:read</code></small></td></tr></tbody></table></div>
+ <h2 id="response">Хариу</h2>
+ <p class="api-abridged">Товчилсон хариу.</p><div class="api-json"><pre class="doc-code" tabindex="0"><code>{
+  &quot;data&quot;: {
+    &quot;schema_version&quot;: &quot;financial_statements.v1&quot;,
+    &quot;symbol&quot;: &quot;APU&quot;,
+    &quot;value_vintage&quot;: &quot;as_stated&quot;,
+    &quot;filing_index_first_observed_at&quot;: &quot;2026-10-08T11:07:41Z&quot;,
+    &quot;financial_statements&quot;: [
+      {
+        &quot;year&quot;: 2026,
+        &quot;quarter&quot;: 2,
+        &quot;description&quot;: &quot;2026 оны 2 -р улирлын тайлан&quot;,
+        &quot;published_date&quot;: &quot;2026-07-28&quot;,
+        &quot;workbook_url&quot;: &quot;https://issuers.mse.mn/uploads/finance_reports/90_finance_report_xls_6a680eea2ff37.xlsx&quot;,
+        &quot;file&quot;: {
+          &quot;bytes&quot;: 36795,
+          &quot;format&quot;: &quot;xlsx&quot;,
+          &quot;sha256&quot;: &quot;a906056690f502591608fab7200d67acb151ffedbb34baa240cf68dc69ca1cc8&quot;,
+          &quot;source_url&quot;: &quot;https://issuers.mse.mn/uploads/finance_reports/90_finance_report_xls_6a680eea2ff37.xlsx&quot;
+        },
+        &quot;content_first_observed_at&quot;: &quot;2026-10-19T08:48:30Z&quot;,
+        &quot;statements&quot;: [
+          {
+            &quot;sheet&quot;: &quot;BS&quot;,
+            &quot;sheet_name&quot;: &quot;BS&quot;,
+            &quot;statement&quot;: &quot;financial_position&quot;,
+            &quot;title&quot;: &quot;Consolidated statement of financial position&quot;,
+            &quot;heading&quot;: [
+              &quot;APU JSC&quot;, &quot;Consolidated statement of financial position&quot;,
+              &quot;Reporting date:&quot;, &quot;2026.01.01-2026.06.30&quot;, &quot;/tugrik/&quot;
+            ],
+            &quot;scope&quot;: &quot;consolidated&quot;,
+            &quot;unit&quot;: &quot;/tugrik/&quot;,
+            &quot;unit_multiplier&quot;: 1,
+            &quot;columns&quot;: [&quot;Beginning balance&quot;, &quot;Ending balance&quot;],
+            &quot;lines&quot;: [
+              {
+                &quot;row&quot;: 6,
+                &quot;line_no&quot;: &quot;1&quot;,
+                &quot;label&quot;: &quot;ASSETS&quot;,
+                &quot;values&quot;: [null, null],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 7,
+                &quot;line_no&quot;: &quot;1.1&quot;,
+                &quot;label&quot;: &quot;Current assets&quot;,
+                &quot;values&quot;: [null, null],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 8,
+                &quot;line_no&quot;: &quot;1.1.1&quot;,
+                &quot;label&quot;: &quot;Cash and cash equivalents&quot;,
+                &quot;values&quot;: [108972079398.23991, 108003850741.52002],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 9,
+                &quot;line_no&quot;: &quot;1.1.2&quot;,
+                &quot;label&quot;: &quot;Trade receivables&quot;,
+                &quot;values&quot;: [84197039734.99998, 95291080139.59999],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 10,
+                &quot;line_no&quot;: &quot;1.1.3&quot;,
+                &quot;label&quot;: &quot;Tax and social insurance receivables&quot;,
+                &quot;values&quot;: [24162605490.43914, 21871753948.929142],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 11,
+                &quot;line_no&quot;: &quot;1.1.4&quot;,
+                &quot;label&quot;: &quot;Other receivables&quot;,
+                &quot;values&quot;: [21339409570.520004, 8210439204.35],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 12,
+                &quot;line_no&quot;: &quot;1.1.5&quot;,
+                &quot;label&quot;: &quot;Other financial assets&quot;,
+                &quot;values&quot;: [0, null],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 13,
+                &quot;line_no&quot;: &quot;1.1.6&quot;,
+                &quot;label&quot;: &quot;Inventories&quot;,
+                &quot;values&quot;: [174654172074.36002, 172754944620.59018],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 14,
+                &quot;line_no&quot;: &quot;1.1.7&quot;,
+                &quot;label&quot;: &quot;Prepayments&quot;,
+                &quot;values&quot;: [12091500332.919996, 28972088858.16],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 15,
+                &quot;line_no&quot;: &quot;1.1.8&quot;,
+                &quot;label&quot;: &quot;Other current assets&quot;,
+                &quot;values&quot;: [0, null],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 16,
+                &quot;line_no&quot;: &quot;1.1.9&quot;,
+                &quot;label&quot;: &quot;Assets held for sale&quot;,
+                &quot;values&quot;: [216000000, 561000000],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 17,
+                &quot;line_no&quot;: &quot;1.1.20&quot;,
+                &quot;label&quot;: &quot;Total current assets&quot;,
+                &quot;values&quot;: [425632806601.47906, 435665157513.1493],
+                &quot;hidden&quot;: false
+              }
+            ]
+          },
+          {
+            &quot;sheet&quot;: &quot;IS&quot;,
+            &quot;sheet_name&quot;: &quot;IS&quot;,
+            &quot;statement&quot;: &quot;income&quot;,
+            &quot;title&quot;: &quot;Consolidated statement of Profit or loss and other comprehensive income&quot;,
+            &quot;heading&quot;: [
+              &quot;APU JSC&quot;,
+              &quot;Consolidated statement of Profit or loss and other comprehensive income&quot;,
+              &quot;Reporting date:&quot;, &quot;2026.01.01-2026.06.30&quot;, &quot;/tugrik/&quot;
+            ],
+            &quot;scope&quot;: &quot;consolidated&quot;,
+            &quot;unit&quot;: &quot;/tugrik/&quot;,
+            &quot;unit_multiplier&quot;: 1,
+            &quot;columns&quot;: [&quot;Prior year&quot;, &quot;Current year&quot;],
+            &quot;lines&quot;: [
+              {
+                &quot;row&quot;: 7,
+                &quot;line_no&quot;: &quot;1&quot;,
+                &quot;label&quot;: &quot;Revenue&quot;,
+                &quot;values&quot;: [1320663899828.038, 667120808327.9401],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 8,
+                &quot;line_no&quot;: &quot;2&quot;,
+                &quot;label&quot;: &quot;Cost of sales&quot;,
+                &quot;values&quot;: [748938544730.6387, 384553376130.2602],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 9,
+                &quot;line_no&quot;: &quot;3&quot;,
+                &quot;label&quot;: &quot;Gross profit&quot;,
+                &quot;values&quot;: [571725355097.3994, 282567432197.6799],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 10,
+                &quot;line_no&quot;: &quot;4&quot;,
+                &quot;label&quot;: &quot;Rent income&quot;,
+                &quot;values&quot;: [990050313.8000001, 620996101.4200001],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 11,
+                &quot;line_no&quot;: &quot;5&quot;,
+                &quot;label&quot;: &quot;Interest income&quot;,
+                &quot;values&quot;: [9105684690.09, 2414798682.3],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 12,
+                &quot;line_no&quot;: &quot;6&quot;,
+                &quot;label&quot;: &quot;Dividend income&quot;,
+                &quot;values&quot;: [0, 0],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 13,
+                &quot;line_no&quot;: &quot;7&quot;,
+                &quot;label&quot;: &quot;Royalty income&quot;,
+                &quot;values&quot;: [0, 0],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 14,
+                &quot;line_no&quot;: &quot;8&quot;,
+                &quot;label&quot;: &quot;Other income&quot;,
+                &quot;values&quot;: [6631416543.329998, 4923044867.509999],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 15,
+                &quot;line_no&quot;: &quot;9&quot;,
+                &quot;label&quot;: &quot;Sales and marketing expenses&quot;,
+                &quot;values&quot;: [163795738631.37024, 81912906697.45003],
+                &quot;hidden&quot;: false
+              }
+            ]
+          },
+          {
+            &quot;sheet&quot;: &quot;CF&quot;,
+            &quot;sheet_name&quot;: &quot;CF&quot;,
+            &quot;statement&quot;: &quot;cash_flow&quot;,
+            &quot;title&quot;: &quot;Consolidated statement of cash flow&quot;,
+            &quot;heading&quot;: [
+              &quot;APU JSC&quot;, &quot;Consolidated statement of cash flow&quot;,
+              &quot;Reporting date:&quot;, &quot;2026.01.01-2026.06.30&quot;, &quot;/tugrik/&quot;
+            ],
+            &quot;scope&quot;: &quot;consolidated&quot;,
+            &quot;unit&quot;: &quot;/tugrik/&quot;,
+            &quot;unit_multiplier&quot;: 1,
+            &quot;columns&quot;: [&quot;Prior year&quot;, &quot;Current year&quot;],
+            &quot;lines&quot;: [
+              {
+                &quot;row&quot;: 6,
+                &quot;line_no&quot;: &quot;1&quot;,
+                &quot;label&quot;: &quot;Operating cash flow&quot;,
+                &quot;values&quot;: [null, null],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 7,
+                &quot;line_no&quot;: &quot;1.1&quot;,
+                &quot;label&quot;: &quot;Cash inflow&quot;,
+                &quot;values&quot;: [1450929765943.6099, 731219874460.1803],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 8,
+                &quot;line_no&quot;: &quot;1.1.1&quot;,
+                &quot;label&quot;: &quot;Collection from customers&quot;,
+                &quot;values&quot;: [1435792023208.52, 713834608507.1704],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 9,
+                &quot;line_no&quot;: &quot;1.1.2&quot;,
+                &quot;label&quot;: &quot;Royalty received&quot;,
+                &quot;values&quot;: [0, 0],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 10,
+                &quot;line_no&quot;: &quot;1.1.3&quot;,
+                &quot;label&quot;: &quot;Insurance received&quot;,
+                &quot;values&quot;: [232124902, 155844197.9399999],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 11,
+                &quot;line_no&quot;: &quot;1.1.4&quot;,
+                &quot;label&quot;: &quot;Tax returns&quot;,
+                &quot;values&quot;: [112672497.7, 0],
+                &quot;hidden&quot;: false
+              }
+            ]
+          },
+          {
+            &quot;sheet&quot;: &quot;Equity&quot;,
+            &quot;sheet_name&quot;: &quot;Equity&quot;,
+            &quot;statement&quot;: &quot;changes_in_equity&quot;,
+            &quot;title&quot;: &quot;Consolidated statement of Changes in Equity&quot;,
+            &quot;heading&quot;: [
+              &quot;APU JSC&quot;, &quot;Consolidated statement of Changes in Equity&quot;,
+              &quot;Reporting date:&quot;, &quot;2026.01.01-2026.06.30&quot;, &quot;/tugrik/&quot;
+            ],
+            &quot;scope&quot;: &quot;consolidated&quot;,
+            &quot;unit&quot;: &quot;/tugrik/&quot;,
+            &quot;unit_multiplier&quot;: 1,
+            &quot;columns&quot;: [
+              &quot;Share capital&quot;, &quot;Treasury stock&quot;, &quot;Share premium&quot;,
+              &quot;Revaluation reserve&quot;, &quot;Foreign currency translation reserve&quot;,
+              &quot;Other reserves&quot;, &quot;Retained earnings&quot;, &quot;Total&quot;,
+              &quot;Non-controlling interest&quot;, &quot;Total equity&quot;
+            ],
+            &quot;lines&quot;: [
+              {
+                &quot;row&quot;: 7,
+                &quot;line_no&quot;: &quot;1&quot;,
+                &quot;label&quot;: &quot;Balance at 31 December 2024&quot;,
+                &quot;values&quot;: [
+                  106418200, 0, 226646951295.79, 156572931000, -457461000, 0,
+                  392482641000, 775351480495.79, 19648112000, 794999592495.79
+                ],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 8,
+                &quot;line_no&quot;: &quot;2&quot;,
+                &quot;label&quot;: &quot;Adjustments of error corrections and policy changes&quot;,
+                &quot;values&quot;: [
+                  null, null, null, null, null, null, -3320736233.81,
+                  -3320736233.81, -19648112000, -22968848233.81
+                ],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 9,
+                &quot;line_no&quot;: &quot;3&quot;,
+                &quot;label&quot;: &quot;Adjusted balance&quot;,
+                &quot;values&quot;: [
+                  106418200, 0, 226646951295.79, 156572931000, -457461000, 0,
+                  389161904766.19, 772030744261.98, 0, 772030744261.98
+                ],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 10,
+                &quot;line_no&quot;: &quot;4&quot;,
+                &quot;label&quot;: &quot;Profit for the year&quot;,
+                &quot;values&quot;: [
+                  null, null, null, null, null, null, 207857407906.43732,
+                  207857407906.43732, 0, 207857407906.43732
+                ],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 11,
+                &quot;line_no&quot;: &quot;5&quot;,
+                &quot;label&quot;: &quot;Other comprehensive loss&quot;,
+                &quot;values&quot;: [
+                  null, null, null, null, 1203320829, 0, -455849121.625747,
+                  747471707.374253, null, 747471707.374253
+                ],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 12,
+                &quot;line_no&quot;: &quot;6&quot;,
+                &quot;label&quot;: &quot;Other changes in equity&quot;,
+                &quot;values&quot;: [null, null, null, null, null, null, null, 0, 0, 0],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 13,
+                &quot;line_no&quot;: &quot;7&quot;,
+                &quot;label&quot;: &quot;Dividends declared&quot;,
+                &quot;values&quot;: [
+                  null, null, null, null, null, null, -138343601890,
+                  -138343601890, null, -138343601890
+                ],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 14,
+                &quot;line_no&quot;: &quot;8&quot;,
+                &quot;label&quot;: &quot;Transfers to retained earnings&quot;,
+                &quot;values&quot;: [
+                  null, null, null, -1463179563, null, null, 1463179563, 0,
+                  null, 0
+                ],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 15,
+                &quot;line_no&quot;: &quot;9&quot;,
+                &quot;label&quot;: &quot;Balance at 31 December 2025&quot;,
+                &quot;values&quot;: [
+                  106418200, 0, 226646951295.79, 155109751437, 745859829, 0,
+                  459683041224.0016, 842292021985.7915, 0, 842292021985.7915
+                ],
+                &quot;hidden&quot;: false
+              }
+            ]
+          }
+        ],
+        &quot;other_sheets&quot;: []
+      }
+    ],
+    &quot;sources&quot;: [&quot;mse.companyFinanceAllData&quot;],
+    &quot;captured_at&quot;: &quot;2026-12-30T08:47:06Z&quot;
+  },
+  &quot;api_version&quot;: &quot;7.3.0&quot;,
+  &quot;generated_at&quot;: &quot;2026-12-30T14:09:41Z&quot;,
+  &quot;request_id&quot;: &quot;f00a2081-2d02-482d-a8d0-316ddbc7a860&quot;,
+  &quot;endpoint&quot;: &quot;/v1/companies/{symbol}/financial-statements&quot;,
+  &quot;params&quot;: {
+    &quot;symbol&quot;: &quot;APU&quot;,
+    &quot;year&quot;: null,
+    &quot;quarter&quot;: null,
+    &quot;published_by&quot;: null,
+    &quot;observed_by&quot;: null
+  },
+  &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
+}</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Талбар</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Талбар"><code>data.<wbr>financial_statements[].<wbr>year</code><small>integer</small></td> <td data-label="Утга">Тайлангийн он.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>financial_statements[].<wbr>quarter</code><small>integer</small></td> <td data-label="Утга">Тайлангийн төгсгөлийн улирал, 1–4.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>financial_statements[].<wbr>published_date</code><small>string | null</small></td> <td data-label="Утга">Нийтлэгдсэн огноо.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>financial_statements[].<wbr>content_first_observed_at</code><small>string</small></td> <td data-label="Утга">Эх файлыг анх авсан цаг, UTC.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>financial_statements[].<wbr>file.<wbr>source_url</code><small>string</small></td> <td data-label="Утга">Эх файлын холбоос.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>financial_statements[].<wbr>file.<wbr>sha256</code><small>string</small></td> <td data-label="Утга">Эх файлын SHA-256 хэш.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>financial_statements[].<wbr>statements[].<wbr>statement</code><small>string</small></td> <td data-label="Утга">Санхүүгийн байдал, орлогын дэлгэрэнгүй, өмчийн өөрчлөлт, мөнгөн гүйлгээний тайлангийн төрөл.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>financial_statements[].<wbr>statements[].<wbr>columns</code><small>array</small></td> <td data-label="Утга">Дүнгийн баганын гарчиг, <code>values</code> дарааллаар.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>financial_statements[].<wbr>statements[].<wbr>lines[].<wbr>line_no</code><small>string | null</small></td> <td data-label="Утга">Тайлангийн маягтын мөрийн дугаар.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>financial_statements[].<wbr>statements[].<wbr>lines[].<wbr>label</code><small>string | null</small></td> <td data-label="Утга">Мөрийн нэр.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>financial_statements[].<wbr>statements[].<wbr>lines[].<wbr>values</code><small>array</small></td> <td data-label="Утга">Тайланд заасан нэгжээр, <code>columns</code> дарааллаар өгсөн дүн.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>financial_statements[].<wbr>statements[].<wbr>unit</code><small>string | null</small></td> <td data-label="Утга">Тайланд заасан нэгж.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>financial_statements[].<wbr>statements[].<wbr>unit_multiplier</code><small>integer | null</small></td> <td data-label="Утга">Дүнг төгрөгт шилжүүлэх үржүүлэгч. Багана бүр өөр нэгжтэй, гадаад валютын эсвэл нэгжгүй бол <code>null</code>.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>financial_statements[].<wbr>statements[].<wbr>column_metadata[].<wbr>unit</code><small>string | null</small></td> <td data-label="Утга">Баганын гарчигт заасан нэгж.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>financial_statements[].<wbr>statements[].<wbr>column_metadata[].<wbr>unit_multiplier</code><small>integer | null</small></td> <td data-label="Утга"><code>unit_scope</code> нь <code>column</code> бол тухайн баганын үржүүлэгчийг хэрэглэнэ.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>filings</code><small>array</small></td> <td data-label="Утга">Давтан нийтэлсэн тайлан бүр багтана. Зөвхөн <code>published_by</code> шүүнэ.</td></tr></tbody></table></div>
+ <h2>Алдаа</h2>
+ <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">HTTP</th><th scope="col">Алдаа</th></tr></thead><tbody><tr><td data-label="HTTP">401</td> <td data-label="Алдаа"><a href="/docs/errors/#api_key_required"><code>api_key_required</code></a>, <a href="/docs/errors/#credential_invalid"><code>credential_invalid</code></a></td></tr>
+<tr><td data-label="HTTP">403</td> <td data-label="Алдаа"><a href="/docs/errors/#scope_missing"><code>scope_missing</code></a>, <a href="/docs/errors/#outside_open_access"><code>outside_open_access</code></a></td></tr>
+<tr><td data-label="HTTP">422</td> <td data-label="Алдаа"><a href="/docs/errors/#invalid_parameter"><code>invalid_parameter</code></a>, <a href="/docs/errors/#unknown_parameter"><code>unknown_parameter</code></a>, <a href="/docs/errors/#invalid_cursor"><code>invalid_cursor</code></a></td></tr>
+<tr><td data-label="HTTP">429</td> <td data-label="Алдаа"><a href="/docs/errors/#rate_limit_exceeded"><code>rate_limit_exceeded</code></a></td></tr>
+<tr><td data-label="HTTP">500</td> <td data-label="Алдаа"><a href="/docs/errors/#internal_server_error"><code>internal_server_error</code></a>, <a href="/docs/errors/#stored_data_invalid"><code>stored_data_invalid</code></a></td></tr>
+<tr><td data-label="HTTP">503</td> <td data-label="Алдаа"><a href="/docs/errors/#key_check_unavailable"><code>key_check_unavailable</code></a></td></tr></tbody></table></div>
+ <h2>Холбоос</h2>
+ <ul><li><a href="/data/statements/">Компанийн мэдүүлсэн санхүүгийн тайлан</a></li>
+<li><a href="/docs/guides/financial-statements/">Өгөгдөл авах заавар</a></li>
+<li><a href="/docs/api/financial-summary/">Улирлын санхүүгийн хураангуйн API</a></li>
+<li><a href="/docs/concepts/point-in-time/">Тухайн үеийн өгөгдөл</a></li>
+<li><a href="/docs/guides/dataset-files/">Parquet · CSV</a></li>
+<li><a href="/docs/guides/mcp/">MCP</a></li></ul></div></article>
+</div></main>
+  <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
+ <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

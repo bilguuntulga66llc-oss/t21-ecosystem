@@ -16,13 +16,13 @@
 </tbody></table></div>
 <h2>Check the transparency log</h2>
 <ol class="doc-links">
-<li><code>GET /v1/transparency-log/head</code> returns the log’s <code>tree_size</code> and <code>root_hash</code>. Keep both for the next check.</li>
-<li><code>GET /v1/transparency-log/proofs/consistency</code> returns proof that the new log contains the old one unchanged. Parameters: <code>first</code> is the <code>tree_size</code> of the old log, and <code>second</code> is that of the new one.</li>
-<li><code>GET /v1/transparency-log/proofs/inclusion</code> returns proof that the data is in the log. Parameters: the <code>index</code> of the data and the <code>tree_size</code> of the log.</li>
+<li><a href="/en/docs/api/log-head/"><code>GET /v1/transparency-log/head</code></a> returns the log’s <code>tree_size</code> and <code>root_hash</code>. Keep both for the next check.</li>
+<li><a href="/en/docs/api/consistency-proof/"><code>GET /v1/transparency-log/proofs/consistency</code></a> returns proof that the new log contains the old one unchanged. Parameters: <code>first</code> is the <code>tree_size</code> of the old log, and <code>second</code> is that of the new one.</li>
+<li><a href="/en/docs/api/inclusion-proof/"><code>GET /v1/transparency-log/proofs/inclusion</code></a> returns proof that the data is in the log. Parameters: the <code>index</code> of the data and the <code>tree_size</code> of the log.</li>
 </ol>
 <p>The proofs follow RFC 9162. These endpoints need no API key.</p>
 <h2>Statement reconciliation</h2>
-<p><code>GET /v1/companies/{symbol}/statement-reconciliation</code> returns both values and the difference for each figure that appears in both the financial statement and the quarterly summary.</p>
+<p><a href="/en/docs/api/statement-reconciliation/"><code>GET /v1/companies/{symbol}/statement-reconciliation</code></a> returns both values and the difference for each figure that appears in both the financial statement and the quarterly summary.</p>
 <p><code>GET /v1/statement-reconciliation</code> returns the number of matching and differing figures, and the differences, for each company with a statement and a quarterly summary for the same period.</p>
 <p>Both requests require the <code>analytics:read</code> scope.</p></article>
 </div></main>

@@ -16,10 +16,10 @@
 <tr><td data-label="Талбар"><code>latest_attempt</code></td><td data-label="Утга">Эх сурвалжид илгээсэн сүүлийн хүсэлтийн цаг, төлөв</td></tr>
 </tbody></table></div>
 <h2>Санхүүгийн тайлан</h2>
-<p><code>GET /v1/companies/{symbol}/financial-statements</code> тайлан бүрийн <code>file</code> талбарт <code>source_url</code>, <code>sha256</code>, <code>format</code> утгыг буцаана.</p>
+<p><a href="/docs/api/financial-statements/"><code>GET /v1/companies/{symbol}/financial-statements</code></a> тайлан бүрийн <code>file</code> талбарт <code>source_url</code>, <code>sha256</code>, <code>format</code> утгыг буцаана.</p>
 <p><code>raster_backed</code>: сканнердсан, текст давхаргатай PDF бол <code>true</code>.</p>
 <h2>Тооцоолсон үзүүлэлт</h2>
-<p>Санхүүгийн харьцааны хариунд <code>sources</code> эх сурвалжийг, <code>formulas</code> үзүүлэлт бүрийн томьёог буцаана. Үнэлгээг дахин тооцоолоход шаардлагатай бүх өгөгдлийг <code>GET /v1/securities/{symbol}/valuation-history/inputs</code> хүсэлтээр авна.</p>
+<p>Санхүүгийн харьцааны хариунд <code>sources</code> эх сурвалжийг, <code>formulas</code> үзүүлэлт бүрийн томьёог буцаана. Үнэлгээг дахин тооцоолоход шаардлагатай бүх өгөгдлийг <a href="/docs/api/valuation-inputs/"><code>GET /v1/securities/{symbol}/valuation-history/inputs</code></a> хүсэлтээр авна.</p>
 <h2>Эх сурвалжийн жагсаалт</h2>
 <p>Албан ёсны эх сурвалж: Бирж, үнэт цаас гаргагчид, Үндэсний статистикийн хороо</p>
 <p><code>GET /v1/sources</code></p></article>

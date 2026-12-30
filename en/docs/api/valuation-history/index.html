@@ -1,0 +1,269 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Daily valuation history API · T21</title><meta name="description" content="Daily market capitalization, P/E, P/B, and EPS for Mongolian stocks. Only statements published before the trading day enter the ratios."><meta property="og:type" content="website"><meta property="og:site_name" content="T21"><meta property="og:locale" content="en_US"><meta property="og:title" content="Daily valuation history API"><meta property="og:description" content="Daily market capitalization, P/E, P/B, and EPS for Mongolian stocks. Only statements published before the trading day enter the ratios."><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#244bd8"><meta name="color-scheme" content="light"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23244bd8' d='M0 0h32v32H0z'/%3E%3Cpath fill='white' d='M6 7h20v5h-7v14h-6V12H6z'/%3E%3C/svg%3E"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/assets/shell.css"><link rel="stylesheet" href="/assets/pages.css"><script type="module" src="/app.js"></script><link rel="canonical" href="https://t21.one/en/docs/api/valuation-history/"><meta property="og:url" content="https://t21.one/en/docs/api/valuation-history/"><link rel="alternate" hreflang="mn" href="https://t21.one/docs/api/valuation-history/"><link rel="alternate" hreflang="en" href="https://t21.one/en/docs/api/valuation-history/"><link rel="alternate" hreflang="x-default" href="https://t21.one/docs/api/valuation-history/"><meta property="og:image" content="https://t21.one/og-en.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="T21, Mongolian financial data platform"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://t21.one/#organization","name":"T21","url":"https://t21.one/"},{"@type":"TechArticle","@id":"https://t21.one/en/docs/api/valuation-history/#article","headline":"Daily valuation history API","about":[{"@id":"https://t21.one/en/data/valuation-history/#dataset"}],"description":"Daily market capitalization, P/E, P/B, and EPS for Mongolian stocks. Only statements published before the trading day enter the ratios.","url":"https://t21.one/en/docs/api/valuation-history/","inLanguage":"en","publisher":{"@id":"https://t21.one/#organization"}},{"@type":"BreadcrumbList","@id":"https://t21.one/en/docs/api/valuation-history/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Documentation","item":"https://t21.one/en/docs/"},{"@type":"ListItem","position":2,"name":"API endpoints and scopes","item":"https://t21.one/en/docs/data-catalog/"},{"@type":"ListItem","position":3,"name":"Daily valuation history API","item":"https://t21.one/en/docs/api/valuation-history/"}]}]}</script></head><body class="inner page-page">
+  <a class="skip" href="#main">Skip to content</a>
+ <header class="top"><div class="wrap mast"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a>
+ <div class="tools"><a class="language" href="/docs/api/valuation-history/" hreflang="mn" lang="mn">Монгол</a>
+ <a class="login" href="https://platform.t21.one/">Sign in<svg class="i i-up" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+ <button type="button" class="menu" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><svg class="i i-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg><svg class="i i-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><nav id="site-nav" aria-label="Main navigation"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/" aria-current="page">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a></nav></div></header>
+  <main id="main" tabindex="-1" class="wrap"><div class="docs-layout">
+  <form class="docs-search" role="search" data-docs-search data-index="en" hidden><label class="sr-only" for="docs-q">Search the documentation</label><input id="docs-q" name="q" type="search" placeholder="Search" maxlength="80" autocomplete="off"><p class="sr-only" data-search-status role="status" aria-live="polite"></p><ul class="docs-results" data-results hidden></ul></form>
+  <nav class="docs-nav" aria-label="Documentation"><a class="docs-nav-home" href="/en/docs/">Documentation</a><ul><li class="docs-nav-single"><a href="/en/docs/get-started/">Get started</a></li><li><span class="docs-nav-group">Guides</span><ul><li><a href="/en/docs/guides/price-history/">Get price history</a></li><li><a href="/en/docs/guides/financial-statements/">Get financial statements</a></li><li><a href="/en/docs/guides/valuation-history/">Get valuation history</a></li><li><a href="/en/docs/guides/ownership/">Get ownership data</a></li><li><a href="/en/docs/guides/official-statistics/">Get official statistics</a></li><li><a href="/en/docs/guides/dataset-files/">Download dataset files</a></li><li><a href="/en/docs/guides/mcp/">Connect over MCP</a></li></ul></li><li><span class="docs-nav-group">Concepts</span><ul><li><a href="/en/docs/concepts/architecture/">Architecture</a></li><li><a href="/en/docs/concepts/point-in-time/">Point-in-time</a></li><li><a href="/en/docs/concepts/provenance/">Data provenance</a></li><li><a href="/en/docs/concepts/data-quality/">Data quality</a></li><li><a href="/en/docs/concepts/data-integrity/">Data integrity</a></li><li><a href="/en/docs/concepts/data-contracts/">Data contracts</a></li></ul></li><li class="docs-nav-single"><a href="/en/docs/access/">Access</a></li><li class="docs-nav-single"><a href="/en/docs/data-catalog/">API endpoints and scopes</a></li><li><span class="docs-nav-group">Reference</span><ul><li><a href="https://api.t21.one/docs">API reference <span aria-hidden="true">↗</span></a></li><li><a href="/en/docs/errors/">Error codes</a></li><li><a href="/en/docs/changelog/">Changelog</a></li></ul></li></ul></nav>
+  <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Breadcrumb"><a href="/en/docs/">Documentation</a> <span aria-hidden="true">/</span> <a href="/en/docs/data-catalog/">API endpoints and scopes</a> <span aria-hidden="true">/</span> <span aria-current="page">Daily valuation history API</span></nav><div class="docs-title"><h1>Daily valuation history API</h1></div>
+  <div class="api-operation">
+ <p class="api-method"><code>GET <wbr>/v1<wbr>/securities<wbr>/{symbol}<wbr>/valuation-history</code></p>
+ <p>Daily market capitalization, P/E, P/B, and EPS for Mongolian stocks. Only statements published before the trading day enter the ratios.</p>
+ <p class="api-access"><a href="/en/docs/access/">Pro and Enterprise</a> · <code>analytics:read</code></p>
+ <h2>Request</h2>
+ <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/securities/APU/valuation-history?date_from=2026-11-16&amp;date_to=2026-11-20&quot; \
+  -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
+ <h2>Parameters</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Name"><code>symbol</code><small>path · required</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Trading symbol. URL-encode bond symbols.</td></tr>
+<tr><td data-label="Name"><code>date_from</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">First trading day, <code>YYYY-MM-DD</code>.</td></tr>
+<tr><td data-label="Name"><code>date_to</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Last trading day, <code>YYYY-MM-DD</code>.</td></tr>
+<tr><td data-label="Name"><code>observed_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">ISO 8601 date or timestamp. Returns data known by that instant or the end of that UTC day. Omit for the latest data.</td></tr>
+<tr><td data-label="Name"><code>limit</code><small>query · optional</small></td> <td data-label="Type">integer · 1–1000</td> <td data-label="Meaning">Maximum rows per page. Default <code>100</code>.</td></tr>
+<tr><td data-label="Name"><code>cursor</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Pass <code>data.next_cursor</code> unchanged. Only <code>limit</code> can vary between pages. Up to 2048 characters.</td></tr></tbody></table></div>
+ <h2 id="response">Response</h2>
+ <p class="api-abridged">Abridged.</p><div class="api-json"><pre class="doc-code" tabindex="0"><code>{
+  &quot;data&quot;: {
+    &quot;schema_version&quot;: &quot;valuation_history.v1&quot;,
+    &quot;symbol&quot;: &quot;APU&quot;,
+    &quot;status&quot;: &quot;valued&quot;,
+    &quot;selection&quot;: {
+      &quot;observed_by&quot;: null,
+      &quot;date_from&quot;: &quot;2026-11-16&quot;,
+      &quot;date_to&quot;: &quot;2026-11-20&quot;
+    },
+    &quot;value_vintage&quot;: &quot;as_stated&quot;,
+    &quot;valuations&quot;: [
+      {
+        &quot;date&quot;: &quot;2026-11-20&quot;,
+        &quot;close&quot;: 1072,
+        &quot;close_from&quot;: &quot;end_of_session_record&quot;,
+        &quot;shares&quot;: 1064181553,
+        &quot;shares_source&quot;: &quot;session_record&quot;,
+        &quot;shares_as_of&quot;: &quot;2026-11-20&quot;,
+        &quot;market_cap&quot;: 1140802624816,
+        &quot;earnings_key&quot;: &quot;2026-2@2026-07-28&quot;,
+        &quot;balance_key&quot;: &quot;2026-2@2026-07-28&quot;,
+        &quot;measures&quot;: {
+          &quot;pe&quot;: 5.213687723329781,
+          &quot;earnings_yield&quot;: 0.19180281847823033,
+          &quot;eps&quot;: 205.61262140866293,
+          &quot;pb&quot;: 1.2989029181123481,
+          &quot;book_value_per_share&quot;: 825.3118728518228
+        },
+        &quot;nulls&quot;: {}
+      },
+      {
+        &quot;date&quot;: &quot;2026-11-19&quot;,
+        &quot;close&quot;: 1058,
+        &quot;close_from&quot;: &quot;session_record&quot;,
+        &quot;shares&quot;: 1064181553,
+        &quot;shares_source&quot;: &quot;session_record&quot;,
+        &quot;shares_as_of&quot;: &quot;2026-11-19&quot;,
+        &quot;market_cap&quot;: 1125904083074,
+        &quot;earnings_key&quot;: &quot;2026-2@2026-07-28&quot;,
+        &quot;balance_key&quot;: &quot;2026-2@2026-07-28&quot;,
+        &quot;measures&quot;: {
+          &quot;pe&quot;: 5.1455985179877874,
+          &quot;earnings_yield&quot;: 0.19434085199306514,
+          &quot;eps&quot;: 205.61262140866293,
+          &quot;pb&quot;: 1.2819396337340152,
+          &quot;book_value_per_share&quot;: 825.3118728518228
+        },
+        &quot;nulls&quot;: {}
+      },
+      {
+        &quot;date&quot;: &quot;2026-11-18&quot;,
+        &quot;close&quot;: 1062,
+        &quot;close_from&quot;: &quot;session_record&quot;,
+        &quot;shares&quot;: 1064181553,
+        &quot;shares_source&quot;: &quot;session_record&quot;,
+        &quot;shares_as_of&quot;: &quot;2026-11-18&quot;,
+        &quot;market_cap&quot;: 1130160809286,
+        &quot;earnings_key&quot;: &quot;2026-2@2026-07-28&quot;,
+        &quot;balance_key&quot;: &quot;2026-2@2026-07-28&quot;,
+        &quot;measures&quot;: {
+          &quot;pe&quot;: 5.165052576656929,
+          &quot;earnings_yield&quot;: 0.19360887138292177,
+          &quot;eps&quot;: 205.61262140866293,
+          &quot;pb&quot;: 1.286786286413539,
+          &quot;book_value_per_share&quot;: 825.3118728518228
+        },
+        &quot;nulls&quot;: {}
+      },
+      {
+        &quot;date&quot;: &quot;2026-11-17&quot;,
+        &quot;close&quot;: 1077,
+        &quot;close_from&quot;: &quot;session_record&quot;,
+        &quot;shares&quot;: 1064181553,
+        &quot;shares_source&quot;: &quot;session_record&quot;,
+        &quot;shares_as_of&quot;: &quot;2026-11-17&quot;,
+        &quot;market_cap&quot;: 1146123532581,
+        &quot;earnings_key&quot;: &quot;2026-2@2026-07-28&quot;,
+        &quot;balance_key&quot;: &quot;2026-2@2026-07-28&quot;,
+        &quot;measures&quot;: {
+          &quot;pe&quot;: 5.238005296666207,
+          &quot;earnings_yield&quot;: 0.190912368995973,
+          &quot;eps&quot;: 205.61262140866293,
+          &quot;pb&quot;: 1.304961233961753,
+          &quot;book_value_per_share&quot;: 825.3118728518228
+        },
+        &quot;nulls&quot;: {}
+      },
+      {
+        &quot;date&quot;: &quot;2026-11-16&quot;,
+        &quot;close&quot;: 1094,
+        &quot;close_from&quot;: &quot;session_record&quot;,
+        &quot;shares&quot;: 1064181553,
+        &quot;shares_source&quot;: &quot;session_record&quot;,
+        &quot;shares_as_of&quot;: &quot;2026-11-16&quot;,
+        &quot;market_cap&quot;: 1164214618982,
+        &quot;earnings_key&quot;: &quot;2026-2@2026-07-28&quot;,
+        &quot;balance_key&quot;: &quot;2026-2@2026-07-28&quot;,
+        &quot;measures&quot;: {
+          &quot;pe&quot;: 5.320685046010056,
+          &quot;earnings_yield&quot;: 0.18794572340828422,
+          &quot;eps&quot;: 205.61262140866293,
+          &quot;pb&quot;: 1.3255595078497284,
+          &quot;book_value_per_share&quot;: 825.3118728518228
+        },
+        &quot;nulls&quot;: {}
+      }
+    ],
+    &quot;earnings&quot;: {
+      &quot;2026-2@2026-07-28&quot;: {
+        &quot;basis&quot;: &quot;trailing_twelve_months&quot;,
+        &quot;net_profit&quot;: 218809158767.07196,
+        &quot;period_from&quot;: &quot;2025-07-01&quot;,
+        &quot;period_to&quot;: &quot;2026-06-30&quot;,
+        &quot;filings&quot;: [
+          {
+            &quot;year&quot;: 2025,
+            &quot;quarter&quot;: 4,
+            &quot;published_date&quot;: &quot;2026-02-28&quot;,
+            &quot;recorded_at&quot;: &quot;2026-12-27T11:28:21Z&quot;,
+            &quot;source&quot;: {
+              &quot;file_sha256&quot;: &quot;085ebb17773d3a255203a2e8be87c9c5beac3aedd8fe0ad5f7a952b333abf0be&quot;,
+              &quot;file_format&quot;: &quot;xlsx&quot;,
+              &quot;content_sha256&quot;: &quot;ddbd7541903e02b415e6abfc203b38ccb99eb510423e242097b98eb26152ef42&quot;,
+              &quot;items_sha256&quot;: &quot;c647238dd680e9c45df40940f82fddf2c7d47d72dbffa194ec2a092f4e3d23d0&quot;
+            }
+          },
+          {
+            &quot;year&quot;: 2026,
+            &quot;quarter&quot;: 2,
+            &quot;published_date&quot;: &quot;2026-07-28&quot;,
+            &quot;recorded_at&quot;: &quot;2026-12-27T11:28:21Z&quot;,
+            &quot;source&quot;: {
+              &quot;file_sha256&quot;: &quot;a906056690f502591608fab7200d67acb151ffedbb34baa240cf68dc69ca1cc8&quot;,
+              &quot;file_format&quot;: &quot;xlsx&quot;,
+              &quot;content_sha256&quot;: &quot;4afbd6b6cb17ee568d655204840a350425fe8e1e29b1383d7721f4959de2150b&quot;,
+              &quot;items_sha256&quot;: &quot;1f6824e8d3034755bc4390ddba80b8a3d998c162b99b2ff9587f85f57ccf69e9&quot;
+            }
+          },
+          {
+            &quot;year&quot;: 2025,
+            &quot;quarter&quot;: 2,
+            &quot;published_date&quot;: &quot;2025-07-21&quot;,
+            &quot;recorded_at&quot;: &quot;2026-12-27T11:28:20Z&quot;,
+            &quot;source&quot;: {
+              &quot;file_sha256&quot;: &quot;ee74c0c5b51217106bf693319d8cfcde6358643b9288a6504098d87dae9e1d8a&quot;,
+              &quot;file_format&quot;: &quot;xls&quot;,
+              &quot;content_sha256&quot;: &quot;f7baaab69254a77af1a8c436a8b4aa3a2c3b00759b9b7ecd0280a7831b893ef6&quot;,
+              &quot;items_sha256&quot;: &quot;98bf30ba2a2edd388bb8bb453e1dd9b28e293e92f58349fa3bbd08d38bbec824&quot;
+            }
+          }
+        ],
+        &quot;available_from&quot;: &quot;2026-07-28&quot;,
+        &quot;recorded_at&quot;: &quot;2026-12-27T11:28:21Z&quot;
+      }
+    },
+    &quot;balances&quot;: {
+      &quot;2026-2@2026-07-28&quot;: {
+        &quot;as_of&quot;: &quot;2026-06-30&quot;,
+        &quot;equity&quot;: 878281670560.7914,
+        &quot;total_assets&quot;: 1177996111864.6938,
+        &quot;filing&quot;: {
+          &quot;year&quot;: 2026,
+          &quot;quarter&quot;: 2,
+          &quot;published_date&quot;: &quot;2026-07-28&quot;,
+          &quot;recorded_at&quot;: &quot;2026-12-27T11:28:21Z&quot;,
+          &quot;source&quot;: {
+            &quot;file_sha256&quot;: &quot;a906056690f502591608fab7200d67acb151ffedbb34baa240cf68dc69ca1cc8&quot;,
+            &quot;file_format&quot;: &quot;xlsx&quot;,
+            &quot;content_sha256&quot;: &quot;4afbd6b6cb17ee568d655204840a350425fe8e1e29b1383d7721f4959de2150b&quot;,
+            &quot;items_sha256&quot;: &quot;1f6824e8d3034755bc4390ddba80b8a3d998c162b99b2ff9587f85f57ccf69e9&quot;
+          }
+        },
+        &quot;available_from&quot;: &quot;2026-07-28&quot;
+      }
+    },
+    &quot;latest&quot;: {
+      &quot;date&quot;: &quot;2026-11-20&quot;,
+      &quot;close&quot;: 1072,
+      &quot;close_from&quot;: &quot;end_of_session_record&quot;,
+      &quot;shares&quot;: 1064181553,
+      &quot;shares_source&quot;: &quot;session_record&quot;,
+      &quot;shares_as_of&quot;: &quot;2026-11-20&quot;,
+      &quot;market_cap&quot;: 1140802624816,
+      &quot;earnings_key&quot;: &quot;2026-2@2026-07-28&quot;,
+      &quot;balance_key&quot;: &quot;2026-2@2026-07-28&quot;,
+      &quot;measures&quot;: {
+        &quot;pe&quot;: 5.213687723329781,
+        &quot;earnings_yield&quot;: 0.19180281847823033,
+        &quot;eps&quot;: 205.61262140866293,
+        &quot;pb&quot;: 1.2989029181123481,
+        &quot;book_value_per_share&quot;: 825.3118728518228
+      },
+      &quot;nulls&quot;: {}
+    },
+    &quot;sources&quot;: [
+      &quot;mse.companyFinanceAllData&quot;, &quot;open.mse.mn.tradeinfo&quot;,
+      &quot;mse.companyTradeData&quot;, &quot;mse.companyFinanceData&quot;
+    ],
+    &quot;has_more&quot;: false,
+    &quot;next_cursor&quot;: null
+  },
+  &quot;api_version&quot;: &quot;7.3.0&quot;,
+  &quot;generated_at&quot;: &quot;2026-12-30T14:09:43Z&quot;,
+  &quot;request_id&quot;: &quot;68c11e99-ec86-4abc-a8a0-6c5e4f562475&quot;,
+  &quot;endpoint&quot;: &quot;/v1/securities/{symbol}/valuation-history&quot;,
+  &quot;params&quot;: {
+    &quot;symbol&quot;: &quot;APU&quot;,
+    &quot;date_from&quot;: &quot;2026-11-16&quot;,
+    &quot;date_to&quot;: &quot;2026-11-20&quot;,
+    &quot;observed_by&quot;: null,
+    &quot;limit&quot;: 100,
+    &quot;cursor&quot;: null
+  },
+  &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
+}</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Field"><code>data.<wbr>valuations[].<wbr>date</code><small>string</small></td> <td data-label="Meaning">Trading date.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>valuations[].<wbr>close</code><small>number | null</small></td> <td data-label="Meaning">Closing price.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>valuations[].<wbr>shares</code><small>number | null</small></td> <td data-label="Meaning">Shares outstanding.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>valuations[].<wbr>shares_as_of</code><small>string | null</small></td> <td data-label="Meaning">Date of the share count.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>valuations[].<wbr>market_cap</code><small>number | null</small></td> <td data-label="Meaning">Closing price multiplied by shares outstanding.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>valuations[].<wbr>measures</code><small>object</small></td> <td data-label="Meaning"><code>pe</code>, <code>pb</code>, and <code>earnings_yield</code> are ratios. <code>eps</code> and <code>book_value_per_share</code> are in tugrik.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>valuations[].<wbr>nulls</code><small>object</small></td> <td data-label="Meaning">Reason for each null input or measure, by field name.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>valuations[].<wbr>earnings_key</code><small>string | null</small></td> <td data-label="Meaning">Key in <code>earnings</code>, or <code>null</code> if no annual or trailing earnings were published before that day.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>valuations[].<wbr>balance_key</code><small>string | null</small></td> <td data-label="Meaning">Balance sheet key in <code>balances</code>.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>earnings.<wbr>*.<wbr>net_profit</code><small>number</small></td> <td data-label="Meaning">Net profit for the period in tugrik. A loss is negative.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>earnings.<wbr>*.<wbr>available_from</code><small>string</small></td> <td data-label="Meaning">Publication date of the last statement used.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>balances.<wbr>*.<wbr>equity</code><small>number | null</small></td> <td data-label="Meaning">Total equity in tugrik.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>next_cursor</code><small>string | null</small></td> <td data-label="Meaning">Cursor for the next page. Null on the last page.</td></tr></tbody></table></div>
+ <h2>Errors</h2>
+ <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">HTTP</th><th scope="col">Error</th></tr></thead><tbody><tr><td data-label="HTTP">401</td> <td data-label="Error"><a href="/en/docs/errors/#api_key_required"><code>api_key_required</code></a>, <a href="/en/docs/errors/#credential_invalid"><code>credential_invalid</code></a></td></tr>
+<tr><td data-label="HTTP">403</td> <td data-label="Error"><a href="/en/docs/errors/#scope_missing"><code>scope_missing</code></a>, <a href="/en/docs/errors/#outside_open_access"><code>outside_open_access</code></a></td></tr>
+<tr><td data-label="HTTP">422</td> <td data-label="Error"><a href="/en/docs/errors/#invalid_parameter"><code>invalid_parameter</code></a>, <a href="/en/docs/errors/#unknown_parameter"><code>unknown_parameter</code></a>, <a href="/en/docs/errors/#invalid_cursor"><code>invalid_cursor</code></a></td></tr>
+<tr><td data-label="HTTP">429</td> <td data-label="Error"><a href="/en/docs/errors/#rate_limit_exceeded"><code>rate_limit_exceeded</code></a></td></tr>
+<tr><td data-label="HTTP">500</td> <td data-label="Error"><a href="/en/docs/errors/#internal_server_error"><code>internal_server_error</code></a>, <a href="/en/docs/errors/#stored_data_invalid"><code>stored_data_invalid</code></a></td></tr>
+<tr><td data-label="HTTP">503</td> <td data-label="Error"><a href="/en/docs/errors/#key_check_unavailable"><code>key_check_unavailable</code></a></td></tr></tbody></table></div>
+ <h2>Related resources</h2>
+ <ul><li><a href="/en/data/valuation-history/">Valuation history</a></li>
+<li><a href="/en/docs/guides/valuation-history/">Request guide</a></li>
+<li><a href="/en/docs/api/valuation-inputs/">Valuation inputs API</a></li>
+<li><a href="/en/docs/concepts/point-in-time/">Point-in-time data</a></li>
+<li><a href="/en/docs/guides/dataset-files/">Parquet · CSV</a></li>
+<li><a href="/en/docs/guides/mcp/">MCP</a></li></ul></div></article>
+</div></main>
+  <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
+ <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

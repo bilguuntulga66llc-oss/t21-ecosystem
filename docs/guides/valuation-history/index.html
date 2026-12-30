@@ -14,6 +14,7 @@
 <h2>HTTP</h2>
 <pre class="doc-code" tabindex="0"><code>curl "https://api.t21.one/v1/securities/APU/valuation-history?limit=5" \
   -H "Authorization: Bearer $T21_API_KEY"</code></pre>
+<p><a href="/docs/api/valuation-history/">Өдрийн үнэлгээний API</a></p>
 <h2>Python client</h2>
 <pre class="doc-code" tabindex="0"><code>from t21 import T21
 
@@ -38,7 +39,7 @@ for row in t21.valuation_history("APU", limit=5).rows:
 <li><code>nulls</code>: утга нь хоосон талбар бүрийн шалтгаан.</li>
 </ul>
 <h2>Тооцооллын эх өгөгдөл</h2>
-<p><code>GET /v1/securities/{symbol}/valuation-history/inputs</code> үнэлгээг дахин тооцоолоход хэрэглэх эх өгөгдлийг буцаана. Параметр: <code>date_from</code>, <code>date_to</code>, <code>observed_by</code>.</p>
+<p><a href="/docs/api/valuation-inputs/"><code>GET /v1/securities/{symbol}/valuation-history/inputs</code></a> үнэлгээг дахин тооцоолоход хэрэглэх эх өгөгдлийг буцаана. Параметр: <code>date_from</code>, <code>date_to</code>, <code>observed_by</code>.</p>
 <ul>
 <li><code>data.bundle_id</code>: ашигласан параметр, эх өгөгдөл, үр дүнгийн багцын ID.</li>
 </ul>

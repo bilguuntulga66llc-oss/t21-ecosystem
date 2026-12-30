@@ -10,9 +10,9 @@
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Байршил"><a href="/docs/">Баримт бичиг</a> <span aria-hidden="true">/</span> Ойлголт <span aria-hidden="true">/</span> <span aria-current="page">Тухайн үеийн өгөгдөл</span></nav><div class="docs-title"><h1>Тухайн үеийн өгөгдөл</h1></div>
   <h2>Хугацааны параметр</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Параметр</th><th scope="col">Утга</th><th scope="col">Endpoint</th></tr></thead><tbody>
-<tr><td data-label="Параметр"><code>date_from</code>, <code>date_to</code></td><td data-label="Утга">Эхний ба сүүлийн арилжааны өдөр</td><td data-label="Endpoint"><code>GET /v1/securities/{symbol}/prices</code></td></tr>
-<tr><td data-label="Параметр"><code>published_by</code></td><td data-label="Утга">Заасан өдөр болон түүнээс өмнө нийтлэгдсэн тайлан</td><td data-label="Endpoint"><code>GET /v1/companies/{symbol}/financial-statements</code></td></tr>
-<tr><td data-label="Параметр"><code>observed_by</code></td><td data-label="Утга">Тухайн үед мэдэгдэж байсан өгөгдлийг буцаана. Хожим хийсэн засвар багтахгүй. Зөвхөн огноо бичвэл тухайн өдрийн төгсгөлөөр (UTC) тооцно.</td><td data-label="Endpoint"><code>GET /v1/companies/{symbol}/shareholders</code></td></tr>
+<tr><td data-label="Параметр"><code>date_from</code>, <code>date_to</code></td><td data-label="Утга">Эхний ба сүүлийн арилжааны өдөр</td><td data-label="Endpoint"><a href="/docs/api/prices/"><code>GET /v1/securities/{symbol}/prices</code></a></td></tr>
+<tr><td data-label="Параметр"><code>published_by</code></td><td data-label="Утга">Заасан өдөр болон түүнээс өмнө нийтлэгдсэн тайлан</td><td data-label="Endpoint"><a href="/docs/api/financial-statements/"><code>GET /v1/companies/{symbol}/financial-statements</code></a></td></tr>
+<tr><td data-label="Параметр"><code>observed_by</code></td><td data-label="Утга">Тухайн үед мэдэгдэж байсан өгөгдлийг буцаана. Хожим хийсэн засвар багтахгүй. Зөвхөн огноо бичвэл тухайн өдрийн төгсгөлөөр (UTC) тооцно.</td><td data-label="Endpoint"><a href="/docs/api/shareholders/"><code>GET /v1/companies/{symbol}/shareholders</code></a></td></tr>
 </tbody></table></div>
 <h2>Хариун дахь хугацааны талбар</h2>
 <ul>
@@ -20,7 +20,7 @@
 </ul>
 <p>Бүх цагийг <span class="whole">UTC-ээр</span> буцаана.</p>
 <h2>Үнэлгээний түүх</h2>
-<p><code>GET /v1/securities/{symbol}/valuation-history</code> арилжааны өдөр бүрийн үзүүлэлтийг тухайн өдрөөс өмнө нийтлэгдсэн тайлангаар тооцно. <a href="/docs/guides/valuation-history/">Үнэлгээний түүх авах</a>.</p>
+<p><a href="/docs/api/valuation-history/"><code>GET /v1/securities/{symbol}/valuation-history</code></a> арилжааны өдөр бүрийн үзүүлэлтийг тухайн өдрөөс өмнө нийтлэгдсэн тайлангаар тооцно. <a href="/docs/guides/valuation-history/">Үнэлгээний түүх авах</a>.</p>
 <h2>Засварын түүх</h2>
 <p>Анхны болон зассан утга, эх сурвалжаас хасагдсан мэдэгдлийг хадгална.</p></article>
 </div></main>

@@ -1227,3 +1227,55 @@
     padding-inline-start: 16px;
   }
 }
+
+.inner .api-operation .api-access span {
+  display: block;
+}
+.inner .api-operation .api-method code {
+  display: block;
+  color: var(--blue);
+  background: none;
+  padding: 0;
+  font-size: 0.9375rem;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.inner .api-operation .api-access {
+  line-height: 1.9;
+  padding-block: 14px;
+  border-block: 1px solid #d2dae6;
+}
+.inner .api-operation small {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font: 400 13px/1.5 var(--mono);
+}
+.inner .api-operation .doc-table code {
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.inner .api-operation .api-json pre {
+  max-height: 40rem;
+}
+.inner .api-operation .api-abridged {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+@media (min-width: 701px) {
+  .inner .api-operation .doc-table {
+    table-layout: fixed;
+  }
+  .inner .api-operation th:first-child {
+    width: 40%;
+  }
+  .inner .api-operation th:first-child:has(+ th + th) {
+    width: 28%;
+  }
+  .inner .api-operation th:nth-child(2):not(:last-child) {
+    width: 20%;
+  }
+  .inner .api-operation .table-scroll:last-of-type th:first-child {
+    width: 16%;
+  }
+}

@@ -1,0 +1,163 @@
+<!doctype html><html lang="mn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Хувь эзэмшлийн өөрчлөлтийн API · T21</title><meta name="description" content="Монголын компаниудын одоогийн хувьцаа эзэмшигчид, эзэмшлийн түүх, нийтэлсэн өөрчлөлтийг тусад нь буцаана."><meta property="og:type" content="website"><meta property="og:site_name" content="T21"><meta property="og:locale" content="mn_MN"><meta property="og:title" content="Хувь эзэмшлийн өөрчлөлтийн API"><meta property="og:description" content="Монголын компаниудын одоогийн хувьцаа эзэмшигчид, эзэмшлийн түүх, нийтэлсэн өөрчлөлтийг тусад нь буцаана."><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#244bd8"><meta name="color-scheme" content="light"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23244bd8' d='M0 0h32v32H0z'/%3E%3Cpath fill='white' d='M6 7h20v5h-7v14h-6V12H6z'/%3E%3C/svg%3E"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/assets/shell.css"><link rel="stylesheet" href="/assets/pages.css"><script type="module" src="/app.js"></script><link rel="canonical" href="https://t21.one/docs/api/shareholder-changes/"><meta property="og:url" content="https://t21.one/docs/api/shareholder-changes/"><link rel="alternate" hreflang="mn" href="https://t21.one/docs/api/shareholder-changes/"><link rel="alternate" hreflang="en" href="https://t21.one/en/docs/api/shareholder-changes/"><link rel="alternate" hreflang="x-default" href="https://t21.one/docs/api/shareholder-changes/"><meta property="og:image" content="https://t21.one/og-mn.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="T21, Монголын санхүүгийн өгөгдлийн платформ"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://t21.one/#organization","name":"T21","url":"https://t21.one/"},{"@type":"TechArticle","@id":"https://t21.one/docs/api/shareholder-changes/#article","headline":"Хувь эзэмшлийн өөрчлөлтийн API","about":[{"@id":"https://t21.one/data/major-shareholders/#dataset"}],"description":"Монголын компаниудын одоогийн хувьцаа эзэмшигчид, эзэмшлийн түүх, нийтэлсэн өөрчлөлтийг тусад нь буцаана.","url":"https://t21.one/docs/api/shareholder-changes/","inLanguage":"mn","publisher":{"@id":"https://t21.one/#organization"}},{"@type":"BreadcrumbList","@id":"https://t21.one/docs/api/shareholder-changes/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Баримт бичиг","item":"https://t21.one/docs/"},{"@type":"ListItem","position":2,"name":"API endpoint ба scope","item":"https://t21.one/docs/data-catalog/"},{"@type":"ListItem","position":3,"name":"Хувь эзэмшлийн өөрчлөлтийн API","item":"https://t21.one/docs/api/shareholder-changes/"}]}]}</script></head><body class="inner page-page">
+  <a class="skip" href="#main">Агуулга руу шилжих</a>
+ <header class="top"><div class="wrap mast"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a>
+ <div class="tools"><a class="language" href="/en/docs/api/shareholder-changes/" hreflang="en" lang="en">English</a>
+ <a class="login" href="https://platform.t21.one/">Нэвтрэх<svg class="i i-up" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+ <button type="button" class="menu" aria-label="Цэс" aria-expanded="false" aria-controls="site-nav"><svg class="i i-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg><svg class="i i-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><nav id="site-nav" aria-label="Үндсэн цэс"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/" aria-current="page">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a></nav></div></header>
+  <main id="main" tabindex="-1" class="wrap"><div class="docs-layout">
+  <form class="docs-search" role="search" data-docs-search hidden><label class="sr-only" for="docs-q">Баримт бичгээс хайх</label><input id="docs-q" name="q" type="search" placeholder="Хайх" maxlength="80" autocomplete="off"><p class="sr-only" data-search-status role="status" aria-live="polite"></p><ul class="docs-results" data-results hidden></ul></form>
+  <nav class="docs-nav" aria-label="Баримт бичгийн цэс"><a class="docs-nav-home" href="/docs/">Баримт бичиг</a><ul><li class="docs-nav-single"><a href="/docs/get-started/">Эхлэх</a></li><li><span class="docs-nav-group">Заавар</span><ul><li><a href="/docs/guides/price-history/">Ханшийн түүх авах</a></li><li><a href="/docs/guides/financial-statements/">Санхүүгийн тайлан авах</a></li><li><a href="/docs/guides/valuation-history/">Үнэлгээний түүх авах</a></li><li><a href="/docs/guides/ownership/">Хувь эзэмшлийн мэдээлэл авах</a></li><li><a href="/docs/guides/official-statistics/">Албан ёсны статистик авах</a></li><li><a href="/docs/guides/dataset-files/">Өгөгдлийг файлаар татах</a></li><li><a href="/docs/guides/mcp/"><span class="whole">MCP-ээр</span> холбох</a></li></ul></li><li><span class="docs-nav-group">Ойлголт</span><ul><li><a href="/docs/concepts/architecture/">Системийн бүтэц</a></li><li><a href="/docs/concepts/point-in-time/">Тухайн үеийн өгөгдөл</a></li><li><a href="/docs/concepts/provenance/">Өгөгдлийн гарал үүсэл</a></li><li><a href="/docs/concepts/data-quality/">Өгөгдлийн чанар</a></li><li><a href="/docs/concepts/data-integrity/">Өгөгдлийн бүрэн бүтэн байдал</a></li><li><a href="/docs/concepts/data-contracts/">Хариуны бүтэц ба хувилбар</a></li></ul></li><li class="docs-nav-single"><a href="/docs/access/">Хандалт</a></li><li class="docs-nav-single"><a href="/docs/data-catalog/">API endpoint ба scope</a></li><li><span class="docs-nav-group">Лавлах</span><ul><li><a href="https://api.t21.one/docs">API лавлах <span aria-hidden="true">↗</span></a></li><li><a href="/docs/errors/">Алдааны код</a></li><li><a href="/docs/changelog/">Өөрчлөлтийн түүх</a></li></ul></li></ul></nav>
+  <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Байршил"><a href="/docs/">Баримт бичиг</a> <span aria-hidden="true">/</span> <a href="/docs/data-catalog/">API endpoint ба scope</a> <span aria-hidden="true">/</span> <span aria-current="page">Хувь эзэмшлийн өөрчлөлтийн API</span></nav><div class="docs-title"><h1>Хувь эзэмшлийн өөрчлөлтийн API</h1></div>
+  <div class="api-operation">
+ <p class="api-method"><code>GET <wbr>/v1<wbr>/companies<wbr>/{symbol}<wbr>/shareholders<wbr>/changes</code></p>
+ <p>Монголын компаниудын одоогийн хувьцаа эзэмшигчид, эзэмшлийн түүх, нийтэлсэн өөрчлөлтийг тусад нь буцаана.</p>
+ <p class="api-access"><a href="/docs/access/">Pro, Enterprise</a> · <code>ownership:read</code></p>
+ <h2>Хүсэлт</h2>
+ <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/companies/APU/shareholders/changes&quot; \
+  -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
+ <h2>Параметр</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Нэр</th><th scope="col">Төрөл</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Нэр"><code>symbol</code><small>path · заавал</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Үнэт цаасны код. Бондын кодыг URL форматаар кодолно.</td></tr>
+<tr><td data-label="Нэр"><code>include_history</code><small>query · сонголттой</small></td> <td data-label="Төрөл">boolean</td> <td data-label="Утга">Огноотой түүхийг оруулах эсэх. Анхдагч утга <code>true</code>.</td></tr>
+<tr><td data-label="Нэр"><code>include_movement</code><small>query · сонголттой</small></td> <td data-label="Төрөл">boolean</td> <td data-label="Утга">Өөрчлөлтийн жагсаалтыг оруулах эсэх. Анхдагч утга <code>true</code>.</td></tr>
+<tr><td data-label="Нэр"><code>include_additional</code><small>query · сонголттой</small></td> <td data-label="Төрөл">boolean</td> <td data-label="Утга">Нэмэлт жагсаалтыг оруулах эсэх. Анхдагч утга <code>true</code>.</td></tr>
+<tr><td data-label="Нэр"><code>observed_by</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">ISO 8601 огноо эсвэл цаг. Тухайн үед мэдэгдэж байсан өгөгдлийг буцаана. Огноог UTC өдрийн төгсгөлөөр тооцно. Заагаагүй бол сүүлийн өгөгдлийг авна.</td></tr></tbody></table></div>
+ <h2 id="response">Хариу</h2>
+ <p class="api-abridged">Товчилсон хариу.</p><div class="api-json"><pre class="doc-code" tabindex="0"><code>{
+  &quot;data&quot;: {
+    &quot;schema_version&quot;: &quot;ownership_movement.v1&quot;,
+    &quot;symbol&quot;: &quot;APU&quot;,
+    &quot;captured_at&quot;: &quot;2026-12-30T05:32:07Z&quot;,
+    &quot;current_holders&quot;: [
+      {
+        &quot;symbol&quot;: &quot;APU&quot;,
+        &quot;source_id&quot;: &quot;mse.companyBagtsData&quot;,
+        &quot;observation_type&quot;: &quot;current_holder&quot;,
+        &quot;row_index&quot;: 0,
+        &quot;holder_name&quot;: &quot;Шунхлай Холдинг ХХК&quot;,
+        &quot;shares&quot;: null,
+        &quot;percent&quot;: 56.63
+      }
+    ],
+    &quot;history_observations&quot;: [
+      {
+        &quot;symbol&quot;: &quot;APU&quot;,
+        &quot;source_id&quot;: &quot;mse.companyBagtsHistoryData&quot;,
+        &quot;observation_type&quot;: &quot;history&quot;,
+        &quot;row_index&quot;: 0,
+        &quot;holder_name&quot;: &quot;STEPPE BEVERAGE KFT&quot;,
+        &quot;shares&quot;: null,
+        &quot;percent&quot;: 13.42,
+        &quot;stated_date&quot;: &quot;2021-10-18&quot;,
+        &quot;stated_date_kind&quot;: &quot;updated&quot;,
+        &quot;stated_date_field&quot;: &quot;up_date&quot;
+      },
+      {
+        &quot;symbol&quot;: &quot;APU&quot;,
+        &quot;source_id&quot;: &quot;mse.companyBagtsHistoryData&quot;,
+        &quot;observation_type&quot;: &quot;history&quot;,
+        &quot;row_index&quot;: 1,
+        &quot;holder_name&quot;: &quot;STEPPE BEVERAGE KFT&quot;,
+        &quot;shares&quot;: null,
+        &quot;percent&quot;: 13.44,
+        &quot;stated_date&quot;: &quot;2020-01-06&quot;,
+        &quot;stated_date_kind&quot;: &quot;updated&quot;,
+        &quot;stated_date_field&quot;: &quot;up_date&quot;
+      },
+      {
+        &quot;symbol&quot;: &quot;APU&quot;,
+        &quot;source_id&quot;: &quot;mse.companyBagtsHistoryData&quot;,
+        &quot;observation_type&quot;: &quot;history&quot;,
+        &quot;row_index&quot;: 2,
+        &quot;holder_name&quot;: &quot;Шунхлай Групп ХХК&quot;,
+        &quot;shares&quot;: null,
+        &quot;percent&quot;: 50.84,
+        &quot;stated_date&quot;: &quot;2019-08-01&quot;,
+        &quot;stated_date_kind&quot;: &quot;updated&quot;,
+        &quot;stated_date_field&quot;: &quot;up_date&quot;
+      },
+      {
+        &quot;symbol&quot;: &quot;APU&quot;,
+        &quot;source_id&quot;: &quot;mse.companyBagtsHistoryData&quot;,
+        &quot;observation_type&quot;: &quot;history&quot;,
+        &quot;row_index&quot;: 3,
+        &quot;holder_name&quot;: &quot;STEPPE BEVERAGE KFT&quot;,
+        &quot;shares&quot;: null,
+        &quot;percent&quot;: 13.42,
+        &quot;stated_date&quot;: &quot;2019-01-08&quot;,
+        &quot;stated_date_kind&quot;: &quot;updated&quot;,
+        &quot;stated_date_field&quot;: &quot;up_date&quot;
+      }
+    ],
+    &quot;snapshots&quot;: [
+      {
+        &quot;schema_version&quot;: &quot;ownership_snapshot.v1&quot;,
+        &quot;symbol&quot;: &quot;APU&quot;,
+        &quot;snapshot_at&quot;: &quot;2020-01-06&quot;,
+        &quot;snapshot_at_kinds&quot;: [&quot;updated&quot;],
+        &quot;snapshot_at_kind_mixed&quot;: false,
+        &quot;source_path&quot;: &quot;mse.companyBagtsHistoryData&quot;,
+        &quot;holders&quot;: [
+          {
+            &quot;name&quot;: &quot;STEPPE BEVERAGE KFT&quot;,
+            &quot;shares&quot;: null,
+            &quot;percent&quot;: 13.44,
+            &quot;source_id&quot;: &quot;mse.companyBagtsHistoryData&quot;
+          }
+        ]
+      },
+      {
+        &quot;schema_version&quot;: &quot;ownership_snapshot.v1&quot;,
+        &quot;symbol&quot;: &quot;APU&quot;,
+        &quot;snapshot_at&quot;: &quot;2021-10-18&quot;,
+        &quot;snapshot_at_kinds&quot;: [&quot;updated&quot;],
+        &quot;snapshot_at_kind_mixed&quot;: false,
+        &quot;source_path&quot;: &quot;mse.companyBagtsHistoryData&quot;,
+        &quot;holders&quot;: [
+          {
+            &quot;name&quot;: &quot;STEPPE BEVERAGE KFT&quot;,
+            &quot;shares&quot;: null,
+            &quot;percent&quot;: 13.42,
+            &quot;source_id&quot;: &quot;mse.companyBagtsHistoryData&quot;
+          }
+        ]
+      }
+    ],
+    &quot;observed_by&quot;: null
+  },
+  &quot;api_version&quot;: &quot;7.3.0&quot;,
+  &quot;generated_at&quot;: &quot;2026-12-30T14:09:47Z&quot;,
+  &quot;request_id&quot;: &quot;2700b7a3-ae74-4428-8588-2b1c33a8f905&quot;,
+  &quot;endpoint&quot;: &quot;/v1/companies/{symbol}/shareholders/changes&quot;,
+  &quot;params&quot;: {
+    &quot;symbol&quot;: &quot;APU&quot;,
+    &quot;include_history&quot;: true,
+    &quot;include_movement&quot;: true,
+    &quot;include_additional&quot;: true,
+    &quot;observed_by&quot;: null
+  },
+  &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
+}</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Талбар</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Талбар"><code>data.<wbr>current_holders</code><small>array</small></td> <td data-label="Утга">Хамгийн сүүлийн жагсаалт.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>history_observations</code><small>array</small></td> <td data-label="Утга">Огноотой эзэмшлийн түүх.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>history_observations[].<wbr>percent</code><small>number | null</small></td> <td data-label="Утга">Эзэмшлийн хувь.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>history_observations[].<wbr>shares</code><small>number | null</small></td> <td data-label="Утга">Хувьцааны тоо.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>movement_observations</code><small>array</small></td> <td data-label="Утга">Нийтэлсэн өөрчлөлтүүд.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>additional_observations</code><small>array</small></td> <td data-label="Утга">Нэмэлт жагсаалтын эзэмшигчид.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>snapshots</code><small>array</small></td> <td data-label="Утга">Огноогоор бүлэглэсэн эзэмшил. Зөвхөн одоогийн жагсаалт бүрэн.</td></tr></tbody></table></div>
+ <h2>Алдаа</h2>
+ <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">HTTP</th><th scope="col">Алдаа</th></tr></thead><tbody><tr><td data-label="HTTP">401</td> <td data-label="Алдаа"><a href="/docs/errors/#api_key_required"><code>api_key_required</code></a>, <a href="/docs/errors/#credential_invalid"><code>credential_invalid</code></a></td></tr>
+<tr><td data-label="HTTP">403</td> <td data-label="Алдаа"><a href="/docs/errors/#scope_missing"><code>scope_missing</code></a>, <a href="/docs/errors/#outside_open_access"><code>outside_open_access</code></a></td></tr>
+<tr><td data-label="HTTP">404</td> <td data-label="Алдаа"><a href="/docs/errors/#company_data_not_found"><code>company_data_not_found</code></a></td></tr>
+<tr><td data-label="HTTP">422</td> <td data-label="Алдаа"><a href="/docs/errors/#invalid_parameter"><code>invalid_parameter</code></a>, <a href="/docs/errors/#unknown_parameter"><code>unknown_parameter</code></a>, <a href="/docs/errors/#invalid_cursor"><code>invalid_cursor</code></a></td></tr>
+<tr><td data-label="HTTP">429</td> <td data-label="Алдаа"><a href="/docs/errors/#rate_limit_exceeded"><code>rate_limit_exceeded</code></a></td></tr>
+<tr><td data-label="HTTP">500</td> <td data-label="Алдаа"><a href="/docs/errors/#internal_server_error"><code>internal_server_error</code></a>, <a href="/docs/errors/#stored_data_invalid"><code>stored_data_invalid</code></a></td></tr>
+<tr><td data-label="HTTP">503</td> <td data-label="Алдаа"><a href="/docs/errors/#key_check_unavailable"><code>key_check_unavailable</code></a></td></tr></tbody></table></div>
+ <h2>Холбоос</h2>
+ <ul><li><a href="/data/major-shareholders/">Томоохон хувьцаа эзэмшигчид</a></li>
+<li><a href="/docs/guides/ownership/">Өгөгдөл авах заавар</a></li>
+<li><a href="/docs/api/shareholders/">Томоохон хувьцаа эзэмшигчдийн API</a></li>
+<li><a href="/docs/api/shareholder-history/">Хувь эзэмшлийн түүхийн API</a></li>
+<li><a href="/docs/concepts/point-in-time/">Тухайн үеийн өгөгдөл</a></li>
+<li><a href="/docs/guides/dataset-files/">Parquet · CSV</a></li>
+<li><a href="/docs/guides/mcp/">MCP</a></li></ul></div></article>
+</div></main>
+  <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
+ <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>
