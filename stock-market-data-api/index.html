@@ -18,7 +18,7 @@
 </section>
 <section class="stock-series" aria-labelledby="stock-data">
   <div><h2 id="stock-data">Өгөгдөл</h2><a class="text-link" href="/docs/data-catalog/">API endpoint ба scope <span aria-hidden="true">→</span></a></div>
-  <ul><li><a href="/data/prices/"><strong>Өдрийн ханш</strong> <span>Нээлт, дээд, доод, хаалтын ханш, арилжааны хэмжээ, үнийн дүн.</span> <code>GET /v1/securities/{symbol}/prices</code> <span aria-hidden="true">→</span></a></li> <li><a href="/data/statements/"><strong>Санхүүгийн тайлан</strong> <span>Санхүүгийн байдлын тайлан, орлогын дэлгэрэнгүй тайлан, өмчийн өөрчлөлтийн тайлан, мөнгөн гүйлгээний тайлан, мөр бүрээр.</span> <code>GET /v1/companies/{symbol}/financial-statements</code> <span aria-hidden="true">→</span></a></li> <li><a href="/data/dividends/"><strong>Ногдол ашиг</strong> <span>Нэгж хувьцаанд ногдох болон нийт дүн, шийдвэрийн, бүртгэлийн, олгох өдөр.</span> <code>GET /v1/dividend-register</code> <span aria-hidden="true">→</span></a></li> <li><a href="/data/major-shareholders/"><strong>Томоохон хувьцаа эзэмшигчид</strong> <span>Эзэмшлийн хувь, жагсаалтын огноо.</span> <code>GET /v1/companies/{symbol}/shareholders</code> <span aria-hidden="true">→</span></a></li></ul>
+  <ul><li><a href="/data/prices/"><strong>Өдрийн ханш</strong> <span>Нээлт, дээд, доод, хаалтын ханш, арилжсан ширхэг, үнийн дүн.</span> <code>GET /v1/securities/{symbol}/prices</code> <span aria-hidden="true">→</span></a></li> <li><a href="/data/statements/"><strong>Санхүүгийн тайлан</strong> <span>Санхүүгийн байдлын тайлан, орлогын дэлгэрэнгүй тайлан, өмчийн өөрчлөлтийн тайлан, мөнгөн гүйлгээний тайлангийн мөр бүрийн дүн.</span> <code>GET /v1/companies/{symbol}/financial-statements</code> <span aria-hidden="true">→</span></a></li> <li><a href="/data/dividends/"><strong>Ногдол ашиг</strong> <span>Нэгж хувьцаанд ногдох болон нийт дүн, шийдвэрийн, бүртгэлийн, олгох огноо.</span> <code>GET /v1/dividend-register</code> <span aria-hidden="true">→</span></a></li> <li><a href="/data/major-shareholders/"><strong>Томоохон хувьцаа эзэмшигчид</strong> <span>Эзэмшлийн хувь, жагсаалтын огноо.</span> <code>GET /v1/companies/{symbol}/shareholders</code> <span aria-hidden="true">→</span></a></li></ul>
 </section>
 <section class="stock-guides">
   <section class="stock-guide-content" aria-labelledby="stock-research"><h2 id="stock-research">Судалгаа</h2>
@@ -26,9 +26,10 @@
   <a href="/data/statement-reconciliation/">Санхүүгийн тайлангийн тулгалт <span aria-hidden="true">→</span></a>
   <a href="/docs/concepts/data-integrity/">Өгөгдлийн бүрэн бүтэн байдлын нотолгоо <span aria-hidden="true">→</span></a>
   <a href="/docs/guides/valuation-history/" aria-describedby="valuation-rule">Үнэлгээний тооцооллын эх өгөгдөл <span aria-hidden="true">→</span></a>
-  <p id="valuation-rule">Өдрийн үнэлгээнд зөвхөн тухайн арилжааны өдрөөс өмнө нийтлэгдсэн тайланг ашиглана.</p>
+  <p id="valuation-rule">Өдрийн үнэлгээг тухайн өдрөөс өмнө нийтлэгдсэн санхүүгийн тайлангаар тооцно.</p>
   </section>
   <section class="stock-guide-content" aria-labelledby="stock-access"><h2 id="stock-access">Өгөгдөлтэй ажиллах</h2>
+  <a href="/docs/data-catalog/#coverage">Хамрах хүрээ <span aria-hidden="true">→</span></a>
   <a href="https://api.t21.one/docs">REST API <span aria-hidden="true">↗</span></a>
   <a href="/docs/guides/dataset-files/">Parquet · CSV <span aria-hidden="true">→</span></a>
   <a href="/docs/get-started/">Python <span aria-hidden="true">→</span></a>

@@ -610,11 +610,11 @@
   letter-spacing: -0.04em;
   color: var(--ink);
 }
-.reach a:is(:hover, :focus-visible) {
+.reach a:is(:hover, :focus-visible, :active) {
   color: var(--blue);
   text-decoration: none;
 }
-.reach a:is(:hover, :focus-visible) > span {
+.reach a:is(:hover, :focus-visible, :active) > span {
   text-decoration: underline;
   text-underline-offset: 0.22em;
 }

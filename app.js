@@ -87,7 +87,7 @@ async function enhanceDocsSearch(form) {
 }
 
 const COPY_LABELS = {
-  mn: { name: 'Код хуулах', copy: 'Хуулах', done: 'Хуулсан', failed: 'Текстийг сонгоод хуулна уу' },
+  mn: { name: 'Код хуулах', copy: 'Хуулах', done: 'Хуулсан', failed: 'Текстийг сонгож хуулна уу' },
   en: { name: 'Copy code', copy: 'Copy', done: 'Copied', failed: 'Select the text and copy it' },
 };
 function enhanceCode(pre, labels) {

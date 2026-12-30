@@ -371,7 +371,6 @@
   height: 0.95em;
   vertical-align: -0.12em;
 }
-.docs-article .date-format,
 .manual .api-links a {
   white-space: nowrap;
 }
@@ -658,7 +657,10 @@
   padding-block: 16px;
 }
 .inner .contact-form {
-  padding-bottom: 60px;
+  padding-bottom: 20px;
+}
+.inner .contact-form + .text-link {
+  margin-bottom: 60px;
 }
 .inner .contact-form button {
   min-height: 50px;
@@ -1132,6 +1134,9 @@
   padding-block: 15px;
   font-weight: 500;
   font-size: clamp(16px, 1.25vw, 19px);
+}
+.stock-guide-content a[href^='https:'] > [aria-hidden] {
+  place-self: center;
 }
 @media (max-width: 1100px) {
   .stock-series a:not(.text-link) {
