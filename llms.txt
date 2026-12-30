@@ -6,8 +6,8 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 
 ## Mongolian market data
 
-- [Монголын хувьцааны өгөгдлийн API](https://t21.one/stock-market-data-api/). Өдрийн ханш 1999 оноос, компанийн санхүүгийн тайлан 2011 оноос, ногдол ашиг 2013 оноос.
-- [API for Mongolian stock data](https://t21.one/en/stock-market-data-api/). Requests for daily prices, financial statements, dividends, and major shareholders by symbol.
+- [Монголын хувьцааны өгөгдлийн API](https://t21.one/stock-market-data-api/). Монголын хөрөнгийн биржид бүртгэлтэй хувьцааны өдрийн ханш 1999 оноос, компанийн санхүүгийн тайлан 2011 оноос, ногдол ашиг 2013 оноос.
+- [API for Mongolian stock data](https://t21.one/en/stock-market-data-api/). Mongolian Stock Exchange (MSE) daily prices from 1999, company financial statements from 2011, and dividends from 2013.
 - [Өгөгдлийн каталог](https://t21.one/data/). Монголын санхүүгийн өгөгдөл. Өдрийн ханш 1999 оноос, компанийн санхүүгийн тайлан 2011 оноос, ногдол ашиг 2013 оноос. Хувь эзэмшил, макро эдийн засаг, тооцоолол.
 - [Data catalog](https://t21.one/en/data/). Mongolian financial data. Daily prices from 1999, company financial statements from 2011, and dividends from 2013. Ownership, macroeconomic data, and analytics. Sources include exchanges, securities issuers, and Mongolia’s National Statistics Office.
 - [Хамрах хүрээ](https://t21.one/docs/data-catalog/#coverage) · [Data coverage](https://t21.one/en/docs/data-catalog/#coverage): Start years, updates, and public file lists with row counts.

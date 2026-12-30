@@ -141,7 +141,12 @@ if (navigator.clipboard) {
 const stockPicker = document.querySelector('.stock-picker select');
 if (stockPicker) {
   const request = document.querySelector('#stock-sample span');
-  const showRequest = () => { request.textContent = stockPicker.value; };
+  const response = document.querySelector('#stock-response');
+  const priceRequest = request.textContent;
+  const showRequest = () => {
+    request.textContent = stockPicker.value;
+    if (response) response.hidden = stockPicker.value !== priceRequest;
+  };
   document.querySelector('.stock-picker span').hidden = true;
   stockPicker.hidden = false;
   stockPicker.addEventListener('change', showRequest);
