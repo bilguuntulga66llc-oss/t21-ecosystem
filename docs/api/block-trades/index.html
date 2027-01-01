@@ -1,0 +1,127 @@
+<!doctype html><html lang="mn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Багцын арилжааны API · T21</title><meta name="description" content="Монголын үнэт цаасны багцын арилжааны ханш, арилжсан ширхэг, үнийн дүн, жигнэсэн дундаж үнийг өдрөөр, сүүлийн өдрөөс эхлэн буцаана."><meta property="og:type" content="website"><meta property="og:site_name" content="T21"><meta property="og:locale" content="mn_MN"><meta property="og:title" content="Багцын арилжааны API"><meta property="og:description" content="Монголын үнэт цаасны багцын арилжааны ханш, арилжсан ширхэг, үнийн дүн, жигнэсэн дундаж үнийг өдрөөр, сүүлийн өдрөөс эхлэн буцаана."><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#244bd8"><meta name="color-scheme" content="light"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23244bd8' d='M0 0h32v32H0z'/%3E%3Cpath fill='white' d='M6 7h20v5h-7v14h-6V12H6z'/%3E%3C/svg%3E"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/assets/shell.css"><link rel="stylesheet" href="/assets/pages.css"><script type="module" src="/app.js"></script><link rel="canonical" href="https://t21.one/docs/api/block-trades/"><meta property="og:url" content="https://t21.one/docs/api/block-trades/"><link rel="alternate" hreflang="mn" href="https://t21.one/docs/api/block-trades/"><link rel="alternate" hreflang="en" href="https://t21.one/en/docs/api/block-trades/"><link rel="alternate" hreflang="x-default" href="https://t21.one/docs/api/block-trades/"><meta property="og:image" content="https://t21.one/og-mn.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="T21, Монголын санхүүгийн өгөгдлийн платформ"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://t21.one/#organization","name":"T21","url":"https://t21.one/"},{"@type":"TechArticle","@id":"https://t21.one/docs/api/block-trades/#article","headline":"Багцын арилжааны API","about":[{"@id":"https://t21.one/data/trades/#dataset"}],"description":"Монголын үнэт цаасны багцын арилжааны ханш, арилжсан ширхэг, үнийн дүн, жигнэсэн дундаж үнийг өдрөөр, сүүлийн өдрөөс эхлэн буцаана.","url":"https://t21.one/docs/api/block-trades/","inLanguage":"mn","publisher":{"@id":"https://t21.one/#organization"}},{"@type":"BreadcrumbList","@id":"https://t21.one/docs/api/block-trades/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Баримт бичиг","item":"https://t21.one/docs/"},{"@type":"ListItem","position":2,"name":"API endpoint ба scope","item":"https://t21.one/docs/data-catalog/"},{"@type":"ListItem","position":3,"name":"Багцын арилжааны API","item":"https://t21.one/docs/api/block-trades/"}]}]}</script></head><body class="inner page-page">
+  <a class="skip" href="#main">Агуулга руу шилжих</a>
+ <header class="top"><div class="wrap mast"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a>
+ <div class="tools"><a class="language" href="/en/docs/api/block-trades/" hreflang="en" lang="en">English</a>
+ <a class="login" href="https://platform.t21.one/">Нэвтрэх<svg class="i i-up" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+ <button type="button" class="menu" aria-label="Цэс" aria-expanded="false" aria-controls="site-nav"><svg class="i i-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg><svg class="i i-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><nav id="site-nav" aria-label="Үндсэн цэс"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/" aria-current="page">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a></nav></div></header>
+  <main id="main" tabindex="-1" class="wrap"><div class="docs-layout">
+  <form class="docs-search" role="search" data-docs-search hidden><label class="sr-only" for="docs-q">Баримт бичгээс хайх</label><input id="docs-q" name="q" type="search" placeholder="Хайх" maxlength="80" autocomplete="off"><p class="sr-only" data-search-status role="status" aria-live="polite"></p><ul class="docs-results" data-results hidden></ul></form>
+  <nav class="docs-nav" aria-label="Баримт бичгийн цэс"><a class="docs-nav-home" href="/docs/">Баримт бичиг</a><ul><li class="docs-nav-single"><a href="/docs/get-started/">Эхлэх</a></li><li><span class="docs-nav-group">Заавар</span><ul><li><a href="/docs/guides/price-history/">Ханшийн түүх авах</a></li><li><a href="/docs/guides/financial-statements/">Санхүүгийн тайлан авах</a></li><li><a href="/docs/guides/valuation-history/">Үнэлгээний түүх авах</a></li><li><a href="/docs/guides/ownership/">Хувь эзэмшлийн мэдээлэл авах</a></li><li><a href="/docs/guides/official-statistics/">Албан ёсны статистик авах</a></li><li><a href="/docs/guides/dataset-files/">Өгөгдлийг файлаар татах</a></li><li><a href="/docs/guides/mcp/"><span class="whole">MCP-ээр</span> холбох</a></li></ul></li><li><span class="docs-nav-group">Ойлголт</span><ul><li><a href="/docs/concepts/architecture/">Системийн бүтэц</a></li><li><a href="/docs/concepts/point-in-time/">Тухайн үеийн өгөгдөл</a></li><li><a href="/docs/concepts/provenance/">Өгөгдлийн гарал үүсэл</a></li><li><a href="/docs/concepts/data-quality/">Өгөгдлийн чанар</a></li><li><a href="/docs/concepts/data-integrity/">Өгөгдлийн бүрэн бүтэн байдал</a></li><li><a href="/docs/concepts/data-contracts/">Хариуны бүтэц ба хувилбар</a></li></ul></li><li class="docs-nav-single"><a href="/docs/access/">Хандалт</a></li><li class="docs-nav-single"><a href="/docs/data-catalog/">API endpoint ба scope</a></li><li><span class="docs-nav-group">Лавлах</span><ul><li><a href="https://api.t21.one/docs">API лавлах <span aria-hidden="true">↗</span></a></li><li><a href="/docs/errors/">Алдааны код</a></li><li><a href="/docs/changelog/">Өөрчлөлтийн түүх</a></li></ul></li></ul></nav>
+  <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Байршил"><a href="/docs/">Баримт бичиг</a> <span aria-hidden="true">/</span> <a href="/docs/data-catalog/">API endpoint ба scope</a> <span aria-hidden="true">/</span> <span aria-current="page">Багцын арилжааны API</span></nav><div class="docs-title"><h1>Багцын арилжааны API</h1></div>
+  <div class="api-operation">
+ <p class="api-method"><code>GET <wbr>/v1<wbr>/securities<wbr>/{symbol}<wbr>/block-trades</code></p>
+ <p>Монголын үнэт цаасны багцын арилжааны ханш, арилжсан ширхэг, үнийн дүн, жигнэсэн дундаж үнийг өдрөөр, сүүлийн өдрөөс эхлэн буцаана.</p>
+ <p class="api-access"><span><span class="whole">APU-д</span> API түлхүүр шаардахгүй.</span> <span>Бусад үнэт цаас</span> <span>Open · <code>open:read</code> · сүүлийн 90 хоног</span> <span><a href="/docs/access/">Pro, Enterprise</a> · <code>market:read</code></span></p>
+ <h2>Хүсэлт</h2>
+ <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/securities/APU/block-trades&quot;</code></pre>
+ <h2>Параметр</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Нэр</th><th scope="col">Төрөл</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Нэр"><code>symbol</code><small>path · заавал</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Үнэт цаасны код. Бондын кодыг URL форматаар кодолно.</td></tr>
+<tr><td data-label="Нэр"><code>period</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Өгөгдлийг сүүлд авсан өдрөөс өмнөх хугацаа: <code>1M</code>, <code>3M</code>, <code>6M</code>, <code>1Y</code>, <code>3Y</code>, <code>5Y</code>, <code>ALL</code>. Анхдагч утга <code>5Y</code>.</td></tr>
+<tr><td data-label="Нэр"><code>observed_by</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Тухайн үеийн байдлаарх өгөгдөл. Огноо эсвэл цаг, ISO 8601. Зөвхөн огноо заасан бол өдрийн төгсгөл, UTC. Заагаагүй бол сүүлийн өгөгдлийг буцаана.</td></tr>
+<tr><td data-label="Нэр"><code>limit</code><small>query · сонголттой</small></td> <td data-label="Төрөл">integer · 1–1000</td> <td data-label="Утга">Нэг хуудасны мөрийн дээд тоо. Анхдагч утга <code>100</code>.</td></tr>
+<tr><td data-label="Нэр"><code>cursor</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Өмнөх хариуны <code>data.next_cursor</code> утгыг хэвээр дамжуулна. Хуудас хооронд зөвхөн <code>limit</code> өөрчилж болно. 2048 хүртэл тэмдэгт.</td></tr></tbody></table></div>
+ <h2 id="response">Хариу</h2>
+ <p class="api-abridged">Товчилсон хариу.</p><div class="api-json"><pre class="doc-code" tabindex="0"><code>{
+  &quot;data&quot;: {
+    &quot;symbol&quot;: &quot;APU&quot;,
+    &quot;period&quot;: &quot;5Y&quot;,
+    &quot;block_trades&quot;: [
+      {
+        &quot;date&quot;: &quot;2026-08-18&quot;,
+        &quot;open&quot;: 1020,
+        &quot;high&quot;: 1020,
+        &quot;low&quot;: 1020,
+        &quot;close&quot;: 1020,
+        &quot;volume&quot;: 490200,
+        &quot;turnover&quot;: 500004000,
+        &quot;vwap&quot;: 1020,
+        &quot;single_price&quot;: true,
+        &quot;condition&quot;: &quot;available&quot;,
+        &quot;order_book&quot;: &quot;block&quot;,
+        &quot;value_sources&quot;: [],
+        &quot;value_status&quot;: &quot;single_price&quot;
+      },
+      {
+        &quot;date&quot;: &quot;2023-12-28&quot;,
+        &quot;open&quot;: null,
+        &quot;high&quot;: 1018,
+        &quot;low&quot;: 1000,
+        &quot;close&quot;: null,
+        &quot;volume&quot;: 1437539,
+        &quot;turnover&quot;: 1454414702,
+        &quot;vwap&quot;: 1011.7393,
+        &quot;single_price&quot;: false,
+        &quot;condition&quot;: &quot;available&quot;,
+        &quot;order_book&quot;: &quot;block&quot;,
+        &quot;value_sources&quot;: [
+          {
+            &quot;report&quot;: &quot;weekly&quot;,
+            &quot;volume&quot;: 1437539,
+            &quot;url&quot;: &quot;https://mse.mn/news/doloo-khonogiin-ariljaany-toim-medee-11696&quot;,
+            &quot;published_on&quot;: &quot;2024-01-03&quot;,
+            &quot;captured_at&quot;: &quot;2027-01-01T17:17:14Z&quot;,
+            &quot;sha256&quot;: &quot;583f755cdeee5a31bb1585ae170fccdb9d87b6212fe5c7818c70da299771f0b1&quot;,
+            &quot;turnover&quot;: &quot;1454414702.00&quot;,
+            &quot;price_levels&quot;: [],
+            &quot;currency&quot;: &quot;MNT&quot;
+          },
+          {
+            &quot;report&quot;: &quot;market_total&quot;,
+            &quot;volume&quot;: 1437539,
+            &quot;url&quot;: &quot;https://mse.mn/news/12-r-saryn-28-ny-odriin-ariljaany-medee-11679&quot;,
+            &quot;published_on&quot;: &quot;2023-12-28&quot;,
+            &quot;captured_at&quot;: &quot;2027-01-01T17:16:27Z&quot;,
+            &quot;sha256&quot;: &quot;462fc1504ec21fa83493b960c5e4d2a34549bf25bab8e414919c2f1ac262efe1&quot;,
+            &quot;turnover&quot;: &quot;1454414702&quot;,
+            &quot;price_levels&quot;: [],
+            &quot;currency&quot;: &quot;MNT&quot;
+          }
+        ],
+        &quot;value_status&quot;: &quot;reported&quot;
+      }
+    ],
+    &quot;has_more&quot;: false,
+    &quot;next_cursor&quot;: null,
+    &quot;captured_at&quot;: &quot;2027-01-01T05:41:44Z&quot;
+  },
+  &quot;api_version&quot;: &quot;7.12.0&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T17:27:33Z&quot;,
+  &quot;request_id&quot;: &quot;cbf7c90b-a79c-4aa2-af2c-c845bdfc525d&quot;,
+  &quot;endpoint&quot;: &quot;/v1/securities/{symbol}/block-trades&quot;,
+  &quot;params&quot;: {
+    &quot;symbol&quot;: &quot;APU&quot;,
+    &quot;period&quot;: &quot;5Y&quot;,
+    &quot;observed_by&quot;: null,
+    &quot;limit&quot;: 100,
+    &quot;cursor&quot;: null
+  },
+  &quot;access&quot;: { &quot;tier&quot;: &quot;public&quot; }
+}</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Талбар</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Талбар"><code>data.<wbr>block_trades[].<wbr>date</code><small>string</small></td> <td data-label="Утга">Арилжааны өдөр.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>block_trades[].<wbr>open</code><small>number | null</small></td> <td data-label="Утга">Багцын ханш. Хэд хэдэн үнээр арилжсан өдөр <code>null</code>.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>block_trades[].<wbr>high</code><small>number | null</small></td> <td data-label="Утга">Өдрийн дээд ханш.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>block_trades[].<wbr>low</code><small>number | null</small></td> <td data-label="Утга">Өдрийн доод ханш.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>block_trades[].<wbr>close</code><small>number | null</small></td> <td data-label="Утга">Багцын ханш. Хэд хэдэн үнээр арилжсан өдөр <code>null</code>.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>block_trades[].<wbr>volume</code><small>number | null</small></td> <td data-label="Утга">Арилжсан ширхэг.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>block_trades[].<wbr>turnover</code><small>number | null</small></td> <td data-label="Утга">Үнийн дүн, төгрөгөөр.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>block_trades[].<wbr>vwap</code><small>number | null</small></td> <td data-label="Утга">Жигнэсэн дундаж үнэ: <code>turnover</code>-ийг <code>volume</code>-д хуваасан. Бүтэн хандалт шаардана.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>block_trades[].<wbr>single_price</code><small>boolean</small></td> <td data-label="Утга">Өдрийн бүх багц нэг үнээр арилжсан эсэх.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>block_trades[].<wbr>value_status</code><small>string</small></td> <td data-label="Утга">Үнийн дүнг тогтоосон арга. <code>single_price</code>: үнэ, ширхэгийн үржвэр. <code>reported</code>: нийтэлсэн дүн. <code>calculated</code>: зах зээлийн нийт дүнгээс тооцсон. <code>restricted</code>: бүтэн хандалт шаардана.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>block_trades[].<wbr>value_sources</code><small>array</small></td> <td data-label="Утга"><code>reported</code>, <code>calculated</code> үеийн эх тайлангууд.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>block_trades[].<wbr>value_sources[].<wbr>report</code><small>string</small></td> <td data-label="Утга">Тайлангийн төрөл. <code>market_total</code> бүх үнэт цаасыг хамарна.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>block_trades[].<wbr>value_sources[].<wbr>url</code><small>string</small></td> <td data-label="Утга">Тайлангийн холбоос.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>block_trades[].<wbr>condition</code><small>string</small></td> <td data-label="Утга">Өгөгдлийн төлөв. <code>available</code>: мэдэгдэж буй асуудалгүй. <code>degraded</code>: өгөгдөл дутуу эсвэл алдаатай байж болзошгүй.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>next_cursor</code><small>string | null</small></td> <td data-label="Утга">Дараагийн хуудасны <code>cursor</code>. Сүүлийн хуудсанд <code>null</code>.</td></tr></tbody></table></div>
+ <h2>Алдаа</h2>
+ <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">HTTP</th><th scope="col">Алдаа</th></tr></thead><tbody><tr><td data-label="HTTP">401</td> <td data-label="Алдаа"><a href="/docs/errors/#api_key_required"><code>api_key_required</code></a>, <a href="/docs/errors/#credential_invalid"><code>credential_invalid</code></a></td></tr>
+<tr><td data-label="HTTP">403</td> <td data-label="Алдаа"><a href="/docs/errors/#scope_missing"><code>scope_missing</code></a>, <a href="/docs/errors/#outside_open_access"><code>outside_open_access</code></a></td></tr>
+<tr><td data-label="HTTP">422</td> <td data-label="Алдаа"><a href="/docs/errors/#invalid_parameter"><code>invalid_parameter</code></a>, <a href="/docs/errors/#unknown_parameter"><code>unknown_parameter</code></a>, <a href="/docs/errors/#invalid_cursor"><code>invalid_cursor</code></a></td></tr>
+<tr><td data-label="HTTP">429</td> <td data-label="Алдаа"><a href="/docs/errors/#rate_limit_exceeded"><code>rate_limit_exceeded</code></a></td></tr>
+<tr><td data-label="HTTP">500</td> <td data-label="Алдаа"><a href="/docs/errors/#internal_server_error"><code>internal_server_error</code></a>, <a href="/docs/errors/#stored_data_invalid"><code>stored_data_invalid</code></a></td></tr>
+<tr><td data-label="HTTP">503</td> <td data-label="Алдаа"><a href="/docs/errors/#key_check_unavailable"><code>key_check_unavailable</code></a></td></tr></tbody></table></div>
+ <h2>Холбоос</h2>
+ <ul><li><a href="/data/trades/">Багцын арилжаа</a></li>
+<li><a href="/docs/concepts/point-in-time/">Тухайн үеийн өгөгдөл</a></li>
+<li><a href="/docs/guides/dataset-files/">Parquet · CSV</a></li>
+<li><a href="/docs/guides/mcp/">MCP</a></li></ul></div></article>
+</div></main>
+  <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
+ <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/stock-market-data-api/">Хувьцааны өгөгдлийн API</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

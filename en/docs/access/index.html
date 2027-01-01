@@ -19,7 +19,7 @@
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Scope</th><th scope="col">Data covered</th></tr></thead><tbody>
 <tr><td data-label="Scope"><code>open:read</code></td><td data-label="Data covered">Data on the Open plan. Granted to every account.</td></tr>
 <tr><td data-label="Scope"><code>reference:read</code></td><td data-label="Data covered">Securities, identifiers, company profiles, and the policy rate</td></tr>
-<tr><td data-label="Scope"><code>market:read</code></td><td data-label="Data covered">Prices, trading history, block trades, indices, risk measures, and total return</td></tr>
+<tr><td data-label="Scope"><code>market:read</code></td><td data-label="Data covered">Prices, trading history, block trades, index levels and constituents, fund net asset values, risk measures, and total return</td></tr>
 <tr><td data-label="Scope"><code>financials:read</code></td><td data-label="Data covered">Financial statements and quarterly summaries</td></tr>
 <tr><td data-label="Scope"><code>ownership:read</code></td><td data-label="Data covered">Shareholders, boards, and executives</td></tr>
 <tr><td data-label="Scope"><code>analytics:read</code></td><td data-label="Data covered">Financial ratios, valuations, ownership concentration, price history checks, and the knowledge graph</td></tr>
@@ -31,7 +31,9 @@
 <p>No API key required for APU. Valuation inputs require <code>analytics:read</code>.</p>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Data</th><th scope="col">Open</th><th scope="col">Pro and Enterprise</th></tr></thead><tbody>
 <tr><td data-label="Data">Securities, company profiles, market capitalization, announcements, shareholder meetings, and resolutions</td><td data-label="Open">All</td><td data-label="Pro and Enterprise">All</td></tr>
-<tr><td data-label="Data">Daily prices, intraday prices, trading history, block trades, indices, and dividends</td><td data-label="Open">Last 90 days</td><td data-label="Pro and Enterprise">Full history</td></tr>
+<tr><td data-label="Data">Daily prices, intraday prices, trading history, index levels, and dividends</td><td data-label="Open">Last 90 days</td><td data-label="Pro and Enterprise">Full history</td></tr>
+<tr><td data-label="Data">Block trades</td><td data-label="Open">Last 90 days of prices and volumes, with turnover on single-price days</td><td data-label="Pro and Enterprise">Full history, with turnover, volume-weighted average prices, and source reports</td></tr>
+<tr><td data-label="Data">Index constituents and fund net asset values</td><td data-label="Open">Not included</td><td data-label="Pro and Enterprise">All</td></tr>
 <tr><td data-label="Data">Financial statements and quarterly summaries</td><td data-label="Open">Each company’s latest statement</td><td data-label="Pro and Enterprise">Full history</td></tr>
 <tr><td data-label="Data">Shareholders and governance</td><td data-label="Open">Current information</td><td data-label="Pro and Enterprise">Full history</td></tr>
 <tr><td data-label="Data">Official statistics</td><td data-label="Open">All</td><td data-label="Pro and Enterprise">All</td></tr>

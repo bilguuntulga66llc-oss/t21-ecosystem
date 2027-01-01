@@ -636,6 +636,9 @@
 .inner .detail-facts {
   border-radius: 3px;
 }
+.inner .apu-access {
+  margin-bottom: 40px;
+}
 .inner .plan {
   padding: 32px clamp(18px, 2vw, 34px) 16px;
   border: 0;
@@ -858,6 +861,9 @@
   .inner .about,
   .inner .institution:not(:has(.plans)) {
     font-size: 16px;
+  }
+  .inner .apu-access {
+    margin-bottom: 28px;
   }
   .inner .plan {
     padding: 24px 20px 8px;

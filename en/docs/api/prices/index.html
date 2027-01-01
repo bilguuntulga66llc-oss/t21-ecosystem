@@ -153,7 +153,7 @@
 <tr><td data-label="Field"><code>data.<wbr>prices[].<wbr>log_index</code><small>integer | null</small></td> <td data-label="Meaning">Position of the record in the transparency log, from 0. Null when the log does not hold the record.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>prices[].<wbr>log_salt</code><small>string | null</small></td> <td data-label="Meaning">Random value hashed with the record in the transparency log. Null when the log does not hold the record.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>basis</code><small>string</small></td> <td data-label="Meaning">Adjustment basis for prices and volume.</td></tr>
-<tr><td data-label="Field"><code>data.<wbr>share_splits</code><small>object</small></td> <td data-label="Meaning">Splits and announcements used for <code>split_adjusted</code> prices.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>share_splits</code><small>object</small></td> <td data-label="Meaning">Splits and consolidations used for <code>split_adjusted</code> prices, oldest first.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>next_cursor</code><small>string | null</small></td> <td data-label="Meaning">Cursor for the next page. Null on the last page.</td></tr></tbody></table></div>
  <h2>Errors</h2>
  <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">HTTP</th><th scope="col">Error</th></tr></thead><tbody><tr><td data-label="HTTP">401</td> <td data-label="Error"><a href="/en/docs/errors/#api_key_required"><code>api_key_required</code></a>, <a href="/en/docs/errors/#credential_invalid"><code>credential_invalid</code></a></td></tr>
