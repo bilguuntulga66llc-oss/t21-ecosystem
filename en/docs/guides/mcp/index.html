@@ -10,7 +10,7 @@
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Breadcrumb"><a href="/en/docs/">Documentation</a> <span aria-hidden="true">/</span> Guides <span aria-hidden="true">/</span> <span aria-current="page">Connect over MCP</span></nav><div class="docs-title"><h1>Connect over MCP</h1></div>
   <h2>Server URL</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">URL</th><th scope="col">Transport</th><th scope="col">Data</th><th scope="col">API key</th></tr></thead><tbody>
-<tr><td data-label="URL"><code>https://mcp.t21.one/mcp</code></td><td data-label="Transport">Streamable HTTP</td><td data-label="Data">Tables of the National Statistics Office and the list of datasets</td><td data-label="API key">Not required</td></tr>
+<tr><td data-label="URL"><code>https://mcp.t21.one/mcp</code></td><td data-label="Transport">Streamable HTTP</td><td data-label="Data">APU data, National Statistics Office tables, and the dataset catalog</td><td data-label="API key">Not required</td></tr>
 <tr><td data-label="URL"><code>https://mcp.t21.one/mcp/authenticated</code></td><td data-label="Transport">Streamable HTTP</td><td data-label="Data">Securities, prices, financial statements, valuations, shareholders, announcements, and dividends</td><td data-label="API key">Required</td></tr>
 <tr><td data-label="URL"><code>https://mcp.t21.one/sse</code></td><td data-label="Transport">SSE</td><td data-label="Data">Securities, prices, financial statements, valuations, shareholders, announcements, and dividends</td><td data-label="API key">Required</td></tr>
 </tbody></table></div>
@@ -26,10 +26,22 @@
   }
 }</code></pre>
 <h3>Tools</h3>
+<p>Security symbol · <code>symbol=APU</code></p>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Name</th><th scope="col">Returns</th></tr></thead><tbody>
 <tr><td data-label="Name"><code>list_datasets</code></td><td data-label="Returns">The list of datasets</td></tr>
 <tr><td data-label="Name"><code>list_macro_tables</code></td><td data-label="Returns">The list of National Statistics Office tables</td></tr>
 <tr><td data-label="Name"><code>get_macro_statistics</code></td><td data-label="Returns">The values of a table</td></tr>
+<tr><td data-label="Name"><code>get_security</code></td><td data-label="Returns">A security with its latest price</td></tr>
+<tr><td data-label="Name"><code>get_company</code></td><td data-label="Returns">The profile of a company</td></tr>
+<tr><td data-label="Name"><code>get_price_history</code></td><td data-label="Returns">The daily prices of a security</td></tr>
+<tr><td data-label="Name"><code>get_financial_statements</code></td><td data-label="Returns">Statements for the selected periods, line by line, and the list of filings</td></tr>
+<tr><td data-label="Name"><code>get_financial_ratios</code></td><td data-label="Returns">Annual financial ratios</td></tr>
+<tr><td data-label="Name"><code>get_valuation_history</code></td><td data-label="Returns">Market capitalization, P/E, and P/B over time</td></tr>
+<tr><td data-label="Name"><code>list_shareholders</code></td><td data-label="Returns">The major shareholders of a company</td></tr>
+<tr><td data-label="Name"><code>list_dividends</code></td><td data-label="Returns">The dividend register</td></tr>
+<tr><td data-label="Name"><code>get_total_return</code></td><td data-label="Returns">Total return including dividends</td></tr>
+<tr><td data-label="Name"><code>get_risk_measures</code></td><td data-label="Returns">Volatility, drawdown, and price moves</td></tr>
+<tr><td data-label="Name"><code>get_governance</code></td><td data-label="Returns">Board members, officers, and executives</td></tr>
 </tbody></table></div>
 <h2>Authenticated MCP</h2>
 <p>A <a href="/en/docs/access/">Pro or Enterprise</a> <a href="/en/docs/get-started/">API key</a>.</p>
@@ -96,8 +108,11 @@ bearer_token_env_var = "T21_API_KEY"</code></pre>
 <tr><td data-label="Name"><code>get_valuation_history</code></td><td data-label="Returns">Market capitalization, P/E, and P/B over time</td><td data-label="Scope"><code>analytics:read</code></td></tr>
 <tr><td data-label="Name"><code>list_shareholders</code></td><td data-label="Returns">The major shareholders of a company</td><td data-label="Scope"><code>ownership:read</code></td></tr>
 <tr><td data-label="Name"><code>list_dividends</code></td><td data-label="Returns">The dividend register</td><td data-label="Scope"><code>disclosures:read</code></td></tr>
+<tr><td data-label="Name"><code>get_total_return</code></td><td data-label="Returns">Total return including dividends</td><td data-label="Scope"><code>market:read</code></td></tr>
+<tr><td data-label="Name"><code>get_risk_measures</code></td><td data-label="Returns">Volatility, drawdown, and price moves</td><td data-label="Scope"><code>market:read</code></td></tr>
+<tr><td data-label="Name"><code>get_governance</code></td><td data-label="Returns">Board members, officers, and executives</td><td data-label="Scope"><code>ownership:read</code></td></tr>
 <tr><td data-label="Name"><code>list_disclosures</code></td><td data-label="Returns">Company announcements</td><td data-label="Scope"><code>disclosures:read</code></td></tr>
 </tbody></table></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>
+ <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/stock-market-data-api/">Stock market data API</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

@@ -1,4 +1,4 @@
-<!doctype html><html lang="mn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Эхлэх · T21</title><meta name="description" content="API түлхүүр үүсгэж, T21 API-д HTTP, Python client, MCP-ээр хүсэлт илгээнэ."><meta property="og:type" content="website"><meta property="og:site_name" content="T21"><meta property="og:locale" content="mn_MN"><meta property="og:title" content="Эхлэх"><meta property="og:description" content="API түлхүүр үүсгэж, T21 API-д HTTP, Python client, MCP-ээр хүсэлт илгээнэ."><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#244bd8"><meta name="color-scheme" content="light"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23244bd8' d='M0 0h32v32H0z'/%3E%3Cpath fill='white' d='M6 7h20v5h-7v14h-6V12H6z'/%3E%3C/svg%3E"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/assets/shell.css"><link rel="stylesheet" href="/assets/pages.css"><script type="module" src="/app.js"></script><link rel="canonical" href="https://t21.one/docs/get-started/"><meta property="og:url" content="https://t21.one/docs/get-started/"><link rel="alternate" hreflang="mn" href="https://t21.one/docs/get-started/"><link rel="alternate" hreflang="en" href="https://t21.one/en/docs/get-started/"><link rel="alternate" hreflang="x-default" href="https://t21.one/docs/get-started/"><meta property="og:image" content="https://t21.one/og-mn.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="T21, Монголын санхүүгийн өгөгдлийн платформ"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://t21.one/#organization","name":"T21","url":"https://t21.one/"},{"@type":"BreadcrumbList","@id":"https://t21.one/docs/get-started/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Баримт бичиг","item":"https://t21.one/docs/"},{"@type":"ListItem","position":2,"name":"Эхлэх","item":"https://t21.one/docs/get-started/"}]}]}</script></head><body class="inner page-page">
+<!doctype html><html lang="mn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Эхлэх · T21</title><meta name="description" content="APU-ийн өдрийн ханшийг API түлхүүргүй авна. GitHub бүртгэлээр API түлхүүр үүсгэнэ."><meta property="og:type" content="website"><meta property="og:site_name" content="T21"><meta property="og:locale" content="mn_MN"><meta property="og:title" content="Эхлэх"><meta property="og:description" content="APU-ийн өдрийн ханшийг API түлхүүргүй авна. GitHub бүртгэлээр API түлхүүр үүсгэнэ."><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#244bd8"><meta name="color-scheme" content="light"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23244bd8' d='M0 0h32v32H0z'/%3E%3Cpath fill='white' d='M6 7h20v5h-7v14h-6V12H6z'/%3E%3C/svg%3E"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/assets/shell.css"><link rel="stylesheet" href="/assets/pages.css"><script type="module" src="/app.js"></script><link rel="canonical" href="https://t21.one/docs/get-started/"><meta property="og:url" content="https://t21.one/docs/get-started/"><link rel="alternate" hreflang="mn" href="https://t21.one/docs/get-started/"><link rel="alternate" hreflang="en" href="https://t21.one/en/docs/get-started/"><link rel="alternate" hreflang="x-default" href="https://t21.one/docs/get-started/"><meta property="og:image" content="https://t21.one/og-mn.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="T21, Монголын санхүүгийн өгөгдлийн платформ"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://t21.one/#organization","name":"T21","url":"https://t21.one/"},{"@type":"BreadcrumbList","@id":"https://t21.one/docs/get-started/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Баримт бичиг","item":"https://t21.one/docs/"},{"@type":"ListItem","position":2,"name":"Эхлэх","item":"https://t21.one/docs/get-started/"}]}]}</script></head><body class="inner page-page">
   <a class="skip" href="#main">Агуулга руу шилжих</a>
  <header class="top"><div class="wrap mast"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a>
  <div class="tools"><a class="language" href="/en/docs/get-started/" hreflang="en" lang="en">English</a>
@@ -8,12 +8,130 @@
   <form class="docs-search" role="search" data-docs-search hidden><label class="sr-only" for="docs-q">Баримт бичгээс хайх</label><input id="docs-q" name="q" type="search" placeholder="Хайх" maxlength="80" autocomplete="off"><p class="sr-only" data-search-status role="status" aria-live="polite"></p><ul class="docs-results" data-results hidden></ul></form>
   <nav class="docs-nav" aria-label="Баримт бичгийн цэс"><a class="docs-nav-home" href="/docs/">Баримт бичиг</a><ul><li class="docs-nav-single"><a href="/docs/get-started/" aria-current="page">Эхлэх</a></li><li><span class="docs-nav-group">Заавар</span><ul><li><a href="/docs/guides/price-history/">Ханшийн түүх авах</a></li><li><a href="/docs/guides/financial-statements/">Санхүүгийн тайлан авах</a></li><li><a href="/docs/guides/valuation-history/">Үнэлгээний түүх авах</a></li><li><a href="/docs/guides/ownership/">Хувь эзэмшлийн мэдээлэл авах</a></li><li><a href="/docs/guides/official-statistics/">Албан ёсны статистик авах</a></li><li><a href="/docs/guides/dataset-files/">Өгөгдлийг файлаар татах</a></li><li><a href="/docs/guides/mcp/"><span class="whole">MCP-ээр</span> холбох</a></li></ul></li><li><span class="docs-nav-group">Ойлголт</span><ul><li><a href="/docs/concepts/architecture/">Системийн бүтэц</a></li><li><a href="/docs/concepts/point-in-time/">Тухайн үеийн өгөгдөл</a></li><li><a href="/docs/concepts/provenance/">Өгөгдлийн гарал үүсэл</a></li><li><a href="/docs/concepts/data-quality/">Өгөгдлийн чанар</a></li><li><a href="/docs/concepts/data-integrity/">Өгөгдлийн бүрэн бүтэн байдал</a></li><li><a href="/docs/concepts/data-contracts/">Хариуны бүтэц ба хувилбар</a></li></ul></li><li class="docs-nav-single"><a href="/docs/access/">Хандалт</a></li><li class="docs-nav-single"><a href="/docs/data-catalog/">API endpoint ба scope</a></li><li><span class="docs-nav-group">Лавлах</span><ul><li><a href="https://api.t21.one/docs">API лавлах <span aria-hidden="true">↗</span></a></li><li><a href="/docs/errors/">Алдааны код</a></li><li><a href="/docs/changelog/">Өөрчлөлтийн түүх</a></li></ul></li></ul></nav>
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Байршил"><a href="/docs/">Баримт бичиг</a> <span aria-hidden="true">/</span> <span aria-current="page">Эхлэх</span></nav><div class="docs-title"><h1>Эхлэх</h1></div>
-  <h2>1. API түлхүүр үүсгэх</h2>
-<p><a href="https://platform.t21.one/">Developer Platform</a>-д нэвтэрч түлхүүр үүсгэнэ. Түлхүүр нэг удаа харагдана.</p>
+  <h2>1. Өдрийн ханш авах</h2>
+<pre class="doc-code" tabindex="0"><code>curl "https://api.t21.one/v1/securities/APU/prices?limit=5"</code></pre>
+<h3>Хариу</h3>
+
+<div class="start-response"><pre class="doc-code" tabindex="0"><code>{
+  &quot;data&quot;: {
+    &quot;symbol&quot;: &quot;APU&quot;,
+    &quot;order_book&quot;: &quot;regular&quot;,
+    &quot;basis&quot;: &quot;raw&quot;,
+    &quot;prices&quot;: [
+      {
+        &quot;date&quot;: &quot;2026-12-31&quot;,
+        &quot;open&quot;: 1079,
+        &quot;high&quot;: 1087,
+        &quot;low&quot;: 1071,
+        &quot;close&quot;: 1079,
+        &quot;previous_close&quot;: 1079,
+        &quot;change&quot;: 0,
+        &quot;change_percent&quot;: 0,
+        &quot;volume&quot;: 39766,
+        &quot;quality&quot;: {
+          &quot;status&quot;: &quot;pass&quot;,
+          &quot;reasons&quot;: []
+        },
+        &quot;report_url&quot;: null,
+        &quot;log_index&quot;: 757066,
+        &quot;log_salt&quot;: &quot;72f95603-60fc-44a6-b91b-cdc0ff2d61e9&quot;
+      },
+      {
+        &quot;date&quot;: &quot;2026-12-30&quot;,
+        &quot;open&quot;: 1070,
+        &quot;high&quot;: 1087,
+        &quot;low&quot;: 1065,
+        &quot;close&quot;: 1079,
+        &quot;previous_close&quot;: 1070,
+        &quot;change&quot;: 9,
+        &quot;change_percent&quot;: 0.8411,
+        &quot;volume&quot;: 37580,
+        &quot;quality&quot;: {
+          &quot;status&quot;: &quot;pass&quot;,
+          &quot;reasons&quot;: []
+        },
+        &quot;report_url&quot;: null,
+        &quot;log_index&quot;: 757001,
+        &quot;log_salt&quot;: &quot;85745ff7-4b63-4aa1-9bfe-2b3d5543cb26&quot;
+      },
+      {
+        &quot;date&quot;: &quot;2026-12-28&quot;,
+        &quot;open&quot;: 1069,
+        &quot;high&quot;: 1092,
+        &quot;low&quot;: 1057,
+        &quot;close&quot;: 1070,
+        &quot;previous_close&quot;: 1061,
+        &quot;change&quot;: 9,
+        &quot;change_percent&quot;: 0.8483,
+        &quot;volume&quot;: 50475,
+        &quot;quality&quot;: {
+          &quot;status&quot;: &quot;pass&quot;,
+          &quot;reasons&quot;: []
+        },
+        &quot;report_url&quot;: null,
+        &quot;log_index&quot;: 756931,
+        &quot;log_salt&quot;: &quot;7a904798-0fdc-4c79-98e8-525faef4401e&quot;
+      },
+      {
+        &quot;date&quot;: &quot;2026-12-25&quot;,
+        &quot;open&quot;: 1069,
+        &quot;high&quot;: 1075,
+        &quot;low&quot;: 1053,
+        &quot;close&quot;: 1061,
+        &quot;previous_close&quot;: 1069,
+        &quot;change&quot;: -8,
+        &quot;change_percent&quot;: -0.7484,
+        &quot;volume&quot;: 25678,
+        &quot;quality&quot;: {
+          &quot;status&quot;: &quot;pass&quot;,
+          &quot;reasons&quot;: []
+        },
+        &quot;report_url&quot;: null,
+        &quot;log_index&quot;: 756113,
+        &quot;log_salt&quot;: &quot;08f5b4f6-7960-4ecf-9801-340f4dbd1e66&quot;
+      },
+      {
+        &quot;date&quot;: &quot;2026-12-24&quot;,
+        &quot;open&quot;: 1084,
+        &quot;high&quot;: 1085,
+        &quot;low&quot;: 1055,
+        &quot;close&quot;: 1069,
+        &quot;previous_close&quot;: 1068,
+        &quot;change&quot;: 1,
+        &quot;change_percent&quot;: 0.0936,
+        &quot;volume&quot;: 38072,
+        &quot;quality&quot;: {
+          &quot;status&quot;: &quot;pass&quot;,
+          &quot;reasons&quot;: []
+        },
+        &quot;report_url&quot;: null,
+        &quot;log_index&quot;: 756047,
+        &quot;log_salt&quot;: &quot;4dcf1002-0473-4e63-8740-1a2bd9de5c91&quot;
+      }
+    ],
+    &quot;has_more&quot;: true,
+    &quot;next_cursor&quot;: &quot;W1siMjAyNi0xMi0yNCJdLDEsIjQ5YzFmZGIxNzZmNmIwMzAiXQ&quot;,
+    &quot;captured_at&quot;: &quot;2027-01-01T01:01:20Z&quot;
+  },
+  &quot;api_version&quot;: &quot;7.11.0&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T12:56:08Z&quot;,
+  &quot;request_id&quot;: &quot;a24e97ee-9558-4b7d-9a51-c8957000f471&quot;,
+  &quot;endpoint&quot;: &quot;/v1/securities/{symbol}/prices&quot;,
+  &quot;params&quot;: {
+    &quot;symbol&quot;: &quot;APU&quot;,
+    &quot;date_from&quot;: null,
+    &quot;date_to&quot;: null,
+    &quot;basis&quot;: &quot;raw&quot;,
+    &quot;limit&quot;: 5,
+    &quot;cursor&quot;: null
+  },
+  &quot;access&quot;: {
+    &quot;tier&quot;: &quot;public&quot;
+  }
+}</code></pre></div>
+<h2>2. API түлхүүр үүсгэх</h2>
+<p><a href="https://platform.t21.one/">GitHub бүртгэлээр нэвтэрч</a> түлхүүр үүсгэнэ. Түлхүүр нэг удаа харагдана.</p>
 <pre class="doc-code" tabindex="0"><code>export T21_API_KEY="&lt;API түлхүүр&gt;"</code></pre>
-<h2>2. <span class="whole">HTTP-ээр</span> хүсэлт илгээх</h2>
-<pre class="doc-code" tabindex="0"><code>curl "https://api.t21.one/v1/securities/APU/prices?limit=5" \
-  -H "Authorization: Bearer $T21_API_KEY"</code></pre>
 <h2>3. Python client ашиглах</h2>
 <p>Python 3.9 ба түүнээс дээш хувилбар. Нэмэлт сан шаардахгүй.</p>
 <pre class="doc-code" tabindex="0"><code>curl -O https://platform.t21.one/sdk/python/t21.py</code></pre>
@@ -28,4 +146,4 @@ for row in t21.prices("APU", limit=5).rows:
 <ul class="doc-links"><li><a href="/docs/guides/price-history/">Ханшийн түүх авах</a></li><li><a href="/docs/access/">Scope, хандалтын түвшин</a></li><li><a href="/docs/errors/">Алдааны код</a></li></ul></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>
+ <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/stock-market-data-api/">Хувьцааны өгөгдлийн API</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

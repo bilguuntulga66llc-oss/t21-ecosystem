@@ -1,4 +1,4 @@
-<!doctype html><html lang="mn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Монголын хувьцааны өгөгдлийн API · T21</title><meta name="description" content="Монголын хөрөнгийн биржид бүртгэлтэй хувьцааны өдрийн ханш 1999 оноос, компанийн санхүүгийн тайлан 2011 оноос, ногдол ашиг 2013 оноос."><meta property="og:type" content="website"><meta property="og:site_name" content="T21"><meta property="og:locale" content="mn_MN"><meta property="og:title" content="Монголын хувьцааны өгөгдлийн API"><meta property="og:description" content="Монголын хөрөнгийн биржид бүртгэлтэй хувьцааны өдрийн ханш 1999 оноос, компанийн санхүүгийн тайлан 2011 оноос, ногдол ашиг 2013 оноос."><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#244bd8"><meta name="color-scheme" content="light"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23244bd8' d='M0 0h32v32H0z'/%3E%3Cpath fill='white' d='M6 7h20v5h-7v14h-6V12H6z'/%3E%3C/svg%3E"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/assets/shell.css"><link rel="stylesheet" href="/assets/pages.css"><script type="module" src="/app.js"></script><link rel="canonical" href="https://t21.one/stock-market-data-api/"><meta property="og:url" content="https://t21.one/stock-market-data-api/"><link rel="alternate" hreflang="mn" href="https://t21.one/stock-market-data-api/"><link rel="alternate" hreflang="en" href="https://t21.one/en/stock-market-data-api/"><link rel="alternate" hreflang="x-default" href="https://t21.one/stock-market-data-api/"><meta property="og:image" content="https://t21.one/og-mn.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="T21, Монголын санхүүгийн өгөгдлийн платформ"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://t21.one/#organization","name":"T21","url":"https://t21.one/"},{"@type":"WebAPI","@id":"https://t21.one/developers/#api","name":"T21 API","url":"https://api.t21.one","provider":{"@id":"https://t21.one/#organization"}},{"@type":"WebPage","@id":"https://t21.one/stock-market-data-api/#page","url":"https://t21.one/stock-market-data-api/","name":"Монголын хувьцааны өгөгдлийн API","description":"Монголын хөрөнгийн биржид бүртгэлтэй хувьцааны өдрийн ханш 1999 оноос, компанийн санхүүгийн тайлан 2011 оноос, ногдол ашиг 2013 оноос.","inLanguage":"mn","publisher":{"@id":"https://t21.one/#organization"},"mainEntity":{"@id":"https://t21.one/developers/#api"},"mentions":[{"@id":"https://t21.one/data/prices/#dataset"},{"@id":"https://t21.one/data/statements/#dataset"},{"@id":"https://t21.one/data/dividends/#dataset"},{"@id":"https://t21.one/data/major-shareholders/#dataset"}]},{"@type":"BreadcrumbList","@id":"https://t21.one/stock-market-data-api/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Хөгжүүлэгчдэд","item":"https://t21.one/developers/"},{"@type":"ListItem","position":2,"name":"Монголын хувьцааны өгөгдлийн API","item":"https://t21.one/stock-market-data-api/"}]}]}</script></head><body class="inner page-stock-api">
+<!doctype html><html lang="mn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Монголын хувьцааны өгөгдлийн API · T21</title><meta name="description" content="Монголын хөрөнгийн бирж (МХБ)-д бүртгэлтэй хувьцааны өдрийн ханш 1999 оноос, компанийн санхүүгийн тайлан 2011 оноос, ногдол ашиг 2013 оноос."><meta property="og:type" content="website"><meta property="og:site_name" content="T21"><meta property="og:locale" content="mn_MN"><meta property="og:title" content="Монголын хувьцааны өгөгдлийн API"><meta property="og:description" content="Монголын хөрөнгийн бирж (МХБ)-д бүртгэлтэй хувьцааны өдрийн ханш 1999 оноос, компанийн санхүүгийн тайлан 2011 оноос, ногдол ашиг 2013 оноос."><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#244bd8"><meta name="color-scheme" content="light"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23244bd8' d='M0 0h32v32H0z'/%3E%3Cpath fill='white' d='M6 7h20v5h-7v14h-6V12H6z'/%3E%3C/svg%3E"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/assets/shell.css"><link rel="stylesheet" href="/assets/pages.css"><script type="module" src="/app.js"></script><link rel="canonical" href="https://t21.one/stock-market-data-api/"><meta property="og:url" content="https://t21.one/stock-market-data-api/"><link rel="alternate" hreflang="mn" href="https://t21.one/stock-market-data-api/"><link rel="alternate" hreflang="en" href="https://t21.one/en/stock-market-data-api/"><link rel="alternate" hreflang="x-default" href="https://t21.one/stock-market-data-api/"><meta property="og:image" content="https://t21.one/og-mn.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="T21, Монголын санхүүгийн өгөгдлийн платформ"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://t21.one/#organization","name":"T21","url":"https://t21.one/"},{"@type":"WebAPI","@id":"https://t21.one/developers/#api","name":"T21 API","url":"https://api.t21.one","provider":{"@id":"https://t21.one/#organization"}},{"@type":"WebPage","@id":"https://t21.one/stock-market-data-api/#page","url":"https://t21.one/stock-market-data-api/","name":"Монголын хувьцааны өгөгдлийн API","description":"Монголын хөрөнгийн бирж (МХБ)-д бүртгэлтэй хувьцааны өдрийн ханш 1999 оноос, компанийн санхүүгийн тайлан 2011 оноос, ногдол ашиг 2013 оноос.","inLanguage":"mn","publisher":{"@id":"https://t21.one/#organization"},"mainEntity":{"@id":"https://t21.one/developers/#api"},"mentions":[{"@id":"https://t21.one/data/prices/#dataset"},{"@id":"https://t21.one/data/statements/#dataset"},{"@id":"https://t21.one/data/dividends/#dataset"},{"@id":"https://t21.one/data/major-shareholders/#dataset"}]},{"@type":"BreadcrumbList","@id":"https://t21.one/stock-market-data-api/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Хөгжүүлэгчдэд","item":"https://t21.one/developers/"},{"@type":"ListItem","position":2,"name":"Монголын хувьцааны өгөгдлийн API","item":"https://t21.one/stock-market-data-api/"}]}]}</script></head><body class="inner page-stock-api">
   <a class="skip" href="#main">Агуулга руу шилжих</a>
  <header class="top"><div class="wrap mast"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a>
  <div class="tools"><a class="language" href="/en/stock-market-data-api/" hreflang="en" lang="en">English</a>
@@ -6,21 +6,57 @@
  <button type="button" class="menu" aria-label="Цэс" aria-expanded="false" aria-controls="site-nav"><svg class="i i-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg><svg class="i i-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><nav id="site-nav" aria-label="Үндсэн цэс"><a href="/data/">Өгөгдөл</a><a href="/developers/" aria-current="page">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a></nav></div></header>
   <main id="main" tabindex="-1" class="wrap"><section class="stock-lead">
   <div class="stock-lead-content"><h1>Монголын хувьцааны өгөгдлийн API</h1>
-  <p>Монголын хөрөнгийн биржид бүртгэлтэй хувьцааны өдрийн ханш 1999 оноос, компанийн санхүүгийн тайлан 2011 оноос, ногдол ашиг 2013 оноос.</p>
+  <p>Монголын хөрөнгийн бирж (МХБ)-д бүртгэлтэй хувьцааны өдрийн ханш 1999 оноос, компанийн санхүүгийн тайлан 2011 оноос, ногдол ашиг 2013 оноос.</p>
   <div class="stock-actions"><a class="button primary" href="https://platform.t21.one/">Бүртгүүлэх <span aria-hidden="true">↗</span></a>
   <a class="text-link" href="/pricing/">Үнэ <span aria-hidden="true">→</span></a></div></div>
   <div class="stock-request">
   <div class="stock-picker"><strong>APU</strong> <span>Өдрийн ханш</span>
-  <select hidden aria-label="APU хувьцааны өгөгдөл" aria-controls="stock-sample stock-response"><option value="/v1/securities/APU/prices?limit=5">Өдрийн ханш</option><option value="/v1/companies/APU/financial-statements">Санхүүгийн тайлан</option><option value="/v1/dividend-register?symbols=APU">Ногдол ашиг</option><option value="/v1/companies/APU/shareholders">Хувь эзэмшил</option></select></div>
-  <pre class="doc-code" tabindex="0"><code id="stock-sample">curl "https://api.t21.one<span>/v1/securities/APU/prices?limit=5</span>" \
-  -H "Authorization: Bearer $T21_API_KEY"</code></pre><section class="stock-response" id="stock-response" aria-labelledby="stock-response-title">
+  <select hidden aria-label="APU хувьцааны өгөгдөл" aria-controls="stock-sample stock-response"><option value="/v1/securities/APU/prices?limit=5">Өдрийн ханш</option><option value="/v1/companies/APU/financial-statements">Санхүүгийн тайлан</option><option value="/v1/dividend-register?symbols=APU&amp;limit=5">Ногдол ашиг</option><option value="/v1/companies/APU/shareholders">Хувь эзэмшил</option></select></div>
+  <pre class="doc-code" tabindex="0"><code id="stock-sample">curl "https://api.t21.one<span>/v1/securities/APU/prices?limit=5</span>"</code></pre><section class="stock-response" id="stock-response" aria-labelledby="stock-response-title">
   <h2 id="stock-response-title">Хариу</h2>
+  
   <pre class="doc-code" tabindex="0" aria-labelledby="stock-response-title"><code>{
   &quot;data&quot;: {
     &quot;symbol&quot;: &quot;APU&quot;,
     &quot;order_book&quot;: &quot;regular&quot;,
     &quot;basis&quot;: &quot;raw&quot;,
     &quot;prices&quot;: [
+      {
+        &quot;date&quot;: &quot;2026-12-31&quot;,
+        &quot;open&quot;: 1079,
+        &quot;high&quot;: 1087,
+        &quot;low&quot;: 1071,
+        &quot;close&quot;: 1079,
+        &quot;previous_close&quot;: 1079,
+        &quot;change&quot;: 0,
+        &quot;change_percent&quot;: 0,
+        &quot;volume&quot;: 39766,
+        &quot;quality&quot;: {
+          &quot;status&quot;: &quot;pass&quot;,
+          &quot;reasons&quot;: []
+        },
+        &quot;report_url&quot;: null,
+        &quot;log_index&quot;: 757066,
+        &quot;log_salt&quot;: &quot;72f95603-60fc-44a6-b91b-cdc0ff2d61e9&quot;
+      },
+      {
+        &quot;date&quot;: &quot;2026-12-30&quot;,
+        &quot;open&quot;: 1070,
+        &quot;high&quot;: 1087,
+        &quot;low&quot;: 1065,
+        &quot;close&quot;: 1079,
+        &quot;previous_close&quot;: 1070,
+        &quot;change&quot;: 9,
+        &quot;change_percent&quot;: 0.8411,
+        &quot;volume&quot;: 37580,
+        &quot;quality&quot;: {
+          &quot;status&quot;: &quot;pass&quot;,
+          &quot;reasons&quot;: []
+        },
+        &quot;report_url&quot;: null,
+        &quot;log_index&quot;: 757001,
+        &quot;log_salt&quot;: &quot;85745ff7-4b63-4aa1-9bfe-2b3d5543cb26&quot;
+      },
       {
         &quot;date&quot;: &quot;2026-12-28&quot;,
         &quot;open&quot;: 1069,
@@ -35,7 +71,9 @@
           &quot;status&quot;: &quot;pass&quot;,
           &quot;reasons&quot;: []
         },
-        &quot;report_url&quot;: null
+        &quot;report_url&quot;: null,
+        &quot;log_index&quot;: 756931,
+        &quot;log_salt&quot;: &quot;7a904798-0fdc-4c79-98e8-525faef4401e&quot;
       },
       {
         &quot;date&quot;: &quot;2026-12-25&quot;,
@@ -51,7 +89,9 @@
           &quot;status&quot;: &quot;pass&quot;,
           &quot;reasons&quot;: []
         },
-        &quot;report_url&quot;: null
+        &quot;report_url&quot;: null,
+        &quot;log_index&quot;: 756113,
+        &quot;log_salt&quot;: &quot;08f5b4f6-7960-4ecf-9801-340f4dbd1e66&quot;
       },
       {
         &quot;date&quot;: &quot;2026-12-24&quot;,
@@ -67,48 +107,18 @@
           &quot;status&quot;: &quot;pass&quot;,
           &quot;reasons&quot;: []
         },
-        &quot;report_url&quot;: null
-      },
-      {
-        &quot;date&quot;: &quot;2026-12-23&quot;,
-        &quot;open&quot;: 1080,
-        &quot;high&quot;: 1089,
-        &quot;low&quot;: 1054,
-        &quot;close&quot;: 1068,
-        &quot;previous_close&quot;: 1065,
-        &quot;change&quot;: 3,
-        &quot;change_percent&quot;: 0.2817,
-        &quot;volume&quot;: 52571,
-        &quot;quality&quot;: {
-          &quot;status&quot;: &quot;pass&quot;,
-          &quot;reasons&quot;: []
-        },
-        &quot;report_url&quot;: null
-      },
-      {
-        &quot;date&quot;: &quot;2026-12-22&quot;,
-        &quot;open&quot;: 1088,
-        &quot;high&quot;: 1089,
-        &quot;low&quot;: 1055,
-        &quot;close&quot;: 1065,
-        &quot;previous_close&quot;: 1072,
-        &quot;change&quot;: -7,
-        &quot;change_percent&quot;: -0.653,
-        &quot;volume&quot;: 31404,
-        &quot;quality&quot;: {
-          &quot;status&quot;: &quot;pass&quot;,
-          &quot;reasons&quot;: []
-        },
-        &quot;report_url&quot;: null
+        &quot;report_url&quot;: null,
+        &quot;log_index&quot;: 756047,
+        &quot;log_salt&quot;: &quot;4dcf1002-0473-4e63-8740-1a2bd9de5c91&quot;
       }
     ],
     &quot;has_more&quot;: true,
-    &quot;next_cursor&quot;: &quot;W1siMjAyNi0xMi0yMiJdLDEsIjQ5YzFmZGIxNzZmNmIwMzAiXQ&quot;,
-    &quot;captured_at&quot;: &quot;2026-12-29T01:01:23Z&quot;
+    &quot;next_cursor&quot;: &quot;W1siMjAyNi0xMi0yNCJdLDEsIjQ5YzFmZGIxNzZmNmIwMzAiXQ&quot;,
+    &quot;captured_at&quot;: &quot;2027-01-01T01:01:20Z&quot;
   },
-  &quot;api_version&quot;: &quot;7.3.0&quot;,
-  &quot;generated_at&quot;: &quot;2026-12-30T09:51:28Z&quot;,
-  &quot;request_id&quot;: &quot;4a624374-1814-4686-b6f2-b11c26c9fbf2&quot;,
+  &quot;api_version&quot;: &quot;7.11.0&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T12:56:08Z&quot;,
+  &quot;request_id&quot;: &quot;a24e97ee-9558-4b7d-9a51-c8957000f471&quot;,
   &quot;endpoint&quot;: &quot;/v1/securities/{symbol}/prices&quot;,
   &quot;params&quot;: {
     &quot;symbol&quot;: &quot;APU&quot;,
@@ -119,24 +129,669 @@
     &quot;cursor&quot;: null
   },
   &quot;access&quot;: {
-    &quot;tier&quot;: &quot;open&quot;,
-    &quot;rule&quot;: &quot;window&quot;,
-    &quot;date_from&quot;: &quot;2026-09-30&quot;,
-    &quot;date_to&quot;: &quot;2026-12-28&quot;,
-    &quot;rows_withheld&quot;: 4202
+    &quot;tier&quot;: &quot;public&quot;
   }
 }</code></pre>
+  <template data-request="/v1/companies/APU/financial-statements" data-title="Хариу · Товчилсон"><div class="api-json">{
+  &quot;data&quot;: {
+    &quot;schema_version&quot;: &quot;financial_statements.v1&quot;,
+    &quot;symbol&quot;: &quot;APU&quot;,
+    &quot;value_vintage&quot;: &quot;as_stated&quot;,
+    &quot;filing_index_first_observed_at&quot;: &quot;2026-10-08T11:07:41Z&quot;,
+    &quot;financial_statements&quot;: [
+      {
+        &quot;year&quot;: 2026,
+        &quot;quarter&quot;: 2,
+        &quot;description&quot;: &quot;2026 оны 2 -р улирлын тайлан&quot;,
+        &quot;published_date&quot;: &quot;2026-07-28&quot;,
+        &quot;workbook_url&quot;: &quot;https://issuers.mse.mn/uploads/finance_reports/90_finance_report_xls_6a680eea2ff37.xlsx&quot;,
+        &quot;file&quot;: {
+          &quot;bytes&quot;: 36795,
+          &quot;format&quot;: &quot;xlsx&quot;,
+          &quot;sha256&quot;: &quot;a906056690f502591608fab7200d67acb151ffedbb34baa240cf68dc69ca1cc8&quot;,
+          &quot;source_url&quot;: &quot;https://issuers.mse.mn/uploads/finance_reports/90_finance_report_xls_6a680eea2ff37.xlsx&quot;
+        },
+        &quot;content_first_observed_at&quot;: &quot;2027-01-01T06:36:33Z&quot;,
+        &quot;statements&quot;: [
+          {
+            &quot;sheet&quot;: &quot;BS&quot;,
+            &quot;sheet_name&quot;: &quot;BS&quot;,
+            &quot;statement&quot;: &quot;financial_position&quot;,
+            &quot;title&quot;: &quot;Consolidated statement of financial position&quot;,
+            &quot;heading&quot;: [
+              &quot;APU JSC&quot;, &quot;Consolidated statement of financial position&quot;,
+              &quot;Reporting date:&quot;, &quot;2026.01.01-2026.06.30&quot;, &quot;/tugrik/&quot;
+            ],
+            &quot;scope&quot;: &quot;consolidated&quot;,
+            &quot;unit&quot;: &quot;/tugrik/&quot;,
+            &quot;unit_multiplier&quot;: 1,
+            &quot;columns&quot;: [&quot;Beginning balance&quot;, &quot;Ending balance&quot;],
+            &quot;lines&quot;: [
+              {
+                &quot;row&quot;: 6,
+                &quot;line_no&quot;: &quot;1&quot;,
+                &quot;label&quot;: &quot;ASSETS&quot;,
+                &quot;values&quot;: [null, null],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 7,
+                &quot;line_no&quot;: &quot;1.1&quot;,
+                &quot;label&quot;: &quot;Current assets&quot;,
+                &quot;values&quot;: [null, null],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 8,
+                &quot;line_no&quot;: &quot;1.1.1&quot;,
+                &quot;label&quot;: &quot;Cash and cash equivalents&quot;,
+                &quot;values&quot;: [108972079398.23991, 108003850741.52002],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 9,
+                &quot;line_no&quot;: &quot;1.1.2&quot;,
+                &quot;label&quot;: &quot;Trade receivables&quot;,
+                &quot;values&quot;: [84197039734.99998, 95291080139.59999],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 10,
+                &quot;line_no&quot;: &quot;1.1.3&quot;,
+                &quot;label&quot;: &quot;Tax and social insurance receivables&quot;,
+                &quot;values&quot;: [24162605490.43914, 21871753948.929142],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 11,
+                &quot;line_no&quot;: &quot;1.1.4&quot;,
+                &quot;label&quot;: &quot;Other receivables&quot;,
+                &quot;values&quot;: [21339409570.520004, 8210439204.35],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 12,
+                &quot;line_no&quot;: &quot;1.1.5&quot;,
+                &quot;label&quot;: &quot;Other financial assets&quot;,
+                &quot;values&quot;: [0, null],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 13,
+                &quot;line_no&quot;: &quot;1.1.6&quot;,
+                &quot;label&quot;: &quot;Inventories&quot;,
+                &quot;values&quot;: [174654172074.36002, 172754944620.59018],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 14,
+                &quot;line_no&quot;: &quot;1.1.7&quot;,
+                &quot;label&quot;: &quot;Prepayments&quot;,
+                &quot;values&quot;: [12091500332.919996, 28972088858.16],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 15,
+                &quot;line_no&quot;: &quot;1.1.8&quot;,
+                &quot;label&quot;: &quot;Other current assets&quot;,
+                &quot;values&quot;: [0, null],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 16,
+                &quot;line_no&quot;: &quot;1.1.9&quot;,
+                &quot;label&quot;: &quot;Assets held for sale&quot;,
+                &quot;values&quot;: [216000000, 561000000],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 17,
+                &quot;line_no&quot;: &quot;1.1.20&quot;,
+                &quot;label&quot;: &quot;Total current assets&quot;,
+                &quot;values&quot;: [425632806601.47906, 435665157513.1493],
+                &quot;hidden&quot;: false
+              }
+            ]
+          },
+          {
+            &quot;sheet&quot;: &quot;IS&quot;,
+            &quot;sheet_name&quot;: &quot;IS&quot;,
+            &quot;statement&quot;: &quot;income&quot;,
+            &quot;title&quot;: &quot;Consolidated statement of Profit or loss and other comprehensive income&quot;,
+            &quot;heading&quot;: [
+              &quot;APU JSC&quot;,
+              &quot;Consolidated statement of Profit or loss and other comprehensive income&quot;,
+              &quot;Reporting date:&quot;, &quot;2026.01.01-2026.06.30&quot;, &quot;/tugrik/&quot;
+            ],
+            &quot;scope&quot;: &quot;consolidated&quot;,
+            &quot;unit&quot;: &quot;/tugrik/&quot;,
+            &quot;unit_multiplier&quot;: 1,
+            &quot;columns&quot;: [&quot;Prior year&quot;, &quot;Current year&quot;],
+            &quot;lines&quot;: [
+              {
+                &quot;row&quot;: 7,
+                &quot;line_no&quot;: &quot;1&quot;,
+                &quot;label&quot;: &quot;Revenue&quot;,
+                &quot;values&quot;: [1320663899828.038, 667120808327.9401],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 8,
+                &quot;line_no&quot;: &quot;2&quot;,
+                &quot;label&quot;: &quot;Cost of sales&quot;,
+                &quot;values&quot;: [748938544730.6387, 384553376130.2602],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 9,
+                &quot;line_no&quot;: &quot;3&quot;,
+                &quot;label&quot;: &quot;Gross profit&quot;,
+                &quot;values&quot;: [571725355097.3994, 282567432197.6799],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 10,
+                &quot;line_no&quot;: &quot;4&quot;,
+                &quot;label&quot;: &quot;Rent income&quot;,
+                &quot;values&quot;: [990050313.8000001, 620996101.4200001],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 11,
+                &quot;line_no&quot;: &quot;5&quot;,
+                &quot;label&quot;: &quot;Interest income&quot;,
+                &quot;values&quot;: [9105684690.09, 2414798682.3],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 12,
+                &quot;line_no&quot;: &quot;6&quot;,
+                &quot;label&quot;: &quot;Dividend income&quot;,
+                &quot;values&quot;: [0, 0],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 13,
+                &quot;line_no&quot;: &quot;7&quot;,
+                &quot;label&quot;: &quot;Royalty income&quot;,
+                &quot;values&quot;: [0, 0],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 14,
+                &quot;line_no&quot;: &quot;8&quot;,
+                &quot;label&quot;: &quot;Other income&quot;,
+                &quot;values&quot;: [6631416543.329998, 4923044867.509999],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 15,
+                &quot;line_no&quot;: &quot;9&quot;,
+                &quot;label&quot;: &quot;Sales and marketing expenses&quot;,
+                &quot;values&quot;: [163795738631.37024, 81912906697.45003],
+                &quot;hidden&quot;: false
+              }
+            ]
+          },
+          {
+            &quot;sheet&quot;: &quot;CF&quot;,
+            &quot;sheet_name&quot;: &quot;CF&quot;,
+            &quot;statement&quot;: &quot;cash_flow&quot;,
+            &quot;title&quot;: &quot;Consolidated statement of cash flow&quot;,
+            &quot;heading&quot;: [
+              &quot;APU JSC&quot;, &quot;Consolidated statement of cash flow&quot;,
+              &quot;Reporting date:&quot;, &quot;2026.01.01-2026.06.30&quot;, &quot;/tugrik/&quot;
+            ],
+            &quot;scope&quot;: &quot;consolidated&quot;,
+            &quot;unit&quot;: &quot;/tugrik/&quot;,
+            &quot;unit_multiplier&quot;: 1,
+            &quot;columns&quot;: [&quot;Prior year&quot;, &quot;Current year&quot;],
+            &quot;lines&quot;: [
+              {
+                &quot;row&quot;: 6,
+                &quot;line_no&quot;: &quot;1&quot;,
+                &quot;label&quot;: &quot;Operating cash flow&quot;,
+                &quot;values&quot;: [null, null],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 7,
+                &quot;line_no&quot;: &quot;1.1&quot;,
+                &quot;label&quot;: &quot;Cash inflow&quot;,
+                &quot;values&quot;: [1450929765943.6099, 731219874460.1803],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 8,
+                &quot;line_no&quot;: &quot;1.1.1&quot;,
+                &quot;label&quot;: &quot;Collection from customers&quot;,
+                &quot;values&quot;: [1435792023208.52, 713834608507.1704],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 9,
+                &quot;line_no&quot;: &quot;1.1.2&quot;,
+                &quot;label&quot;: &quot;Royalty received&quot;,
+                &quot;values&quot;: [0, 0],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 10,
+                &quot;line_no&quot;: &quot;1.1.3&quot;,
+                &quot;label&quot;: &quot;Insurance received&quot;,
+                &quot;values&quot;: [232124902, 155844197.9399999],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 11,
+                &quot;line_no&quot;: &quot;1.1.4&quot;,
+                &quot;label&quot;: &quot;Tax returns&quot;,
+                &quot;values&quot;: [112672497.7, 0],
+                &quot;hidden&quot;: false
+              }
+            ]
+          },
+          {
+            &quot;sheet&quot;: &quot;Equity&quot;,
+            &quot;sheet_name&quot;: &quot;Equity&quot;,
+            &quot;statement&quot;: &quot;changes_in_equity&quot;,
+            &quot;title&quot;: &quot;Consolidated statement of Changes in Equity&quot;,
+            &quot;heading&quot;: [
+              &quot;APU JSC&quot;, &quot;Consolidated statement of Changes in Equity&quot;,
+              &quot;Reporting date:&quot;, &quot;2026.01.01-2026.06.30&quot;, &quot;/tugrik/&quot;
+            ],
+            &quot;scope&quot;: &quot;consolidated&quot;,
+            &quot;unit&quot;: &quot;/tugrik/&quot;,
+            &quot;unit_multiplier&quot;: 1,
+            &quot;columns&quot;: [
+              &quot;Share capital&quot;, &quot;Treasury stock&quot;, &quot;Share premium&quot;,
+              &quot;Revaluation reserve&quot;, &quot;Foreign currency translation reserve&quot;,
+              &quot;Other reserves&quot;, &quot;Retained earnings&quot;, &quot;Total&quot;,
+              &quot;Non-controlling interest&quot;, &quot;Total equity&quot;
+            ],
+            &quot;lines&quot;: [
+              {
+                &quot;row&quot;: 7,
+                &quot;line_no&quot;: &quot;1&quot;,
+                &quot;label&quot;: &quot;Balance at 31 December 2024&quot;,
+                &quot;values&quot;: [
+                  106418200, 0, 226646951295.79, 156572931000, -457461000, 0,
+                  392482641000, 775351480495.79, 19648112000, 794999592495.79
+                ],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 8,
+                &quot;line_no&quot;: &quot;2&quot;,
+                &quot;label&quot;: &quot;Adjustments of error corrections and policy changes&quot;,
+                &quot;values&quot;: [
+                  null, null, null, null, null, null, -3320736233.81,
+                  -3320736233.81, -19648112000, -22968848233.81
+                ],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 9,
+                &quot;line_no&quot;: &quot;3&quot;,
+                &quot;label&quot;: &quot;Adjusted balance&quot;,
+                &quot;values&quot;: [
+                  106418200, 0, 226646951295.79, 156572931000, -457461000, 0,
+                  389161904766.19, 772030744261.98, 0, 772030744261.98
+                ],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 10,
+                &quot;line_no&quot;: &quot;4&quot;,
+                &quot;label&quot;: &quot;Profit for the year&quot;,
+                &quot;values&quot;: [
+                  null, null, null, null, null, null, 207857407906.43732,
+                  207857407906.43732, 0, 207857407906.43732
+                ],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 11,
+                &quot;line_no&quot;: &quot;5&quot;,
+                &quot;label&quot;: &quot;Other comprehensive loss&quot;,
+                &quot;values&quot;: [
+                  null, null, null, null, 1203320829, 0, -455849121.625747,
+                  747471707.374253, null, 747471707.374253
+                ],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 12,
+                &quot;line_no&quot;: &quot;6&quot;,
+                &quot;label&quot;: &quot;Other changes in equity&quot;,
+                &quot;values&quot;: [null, null, null, null, null, null, null, 0, 0, 0],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 13,
+                &quot;line_no&quot;: &quot;7&quot;,
+                &quot;label&quot;: &quot;Dividends declared&quot;,
+                &quot;values&quot;: [
+                  null, null, null, null, null, null, -138343601890,
+                  -138343601890, null, -138343601890
+                ],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 14,
+                &quot;line_no&quot;: &quot;8&quot;,
+                &quot;label&quot;: &quot;Transfers to retained earnings&quot;,
+                &quot;values&quot;: [
+                  null, null, null, -1463179563, null, null, 1463179563, 0,
+                  null, 0
+                ],
+                &quot;hidden&quot;: false
+              },
+              {
+                &quot;row&quot;: 15,
+                &quot;line_no&quot;: &quot;9&quot;,
+                &quot;label&quot;: &quot;Balance at 31 December 2025&quot;,
+                &quot;values&quot;: [
+                  106418200, 0, 226646951295.79, 155109751437, 745859829, 0,
+                  459683041224.0016, 842292021985.7915, 0, 842292021985.7915
+                ],
+                &quot;hidden&quot;: false
+              }
+            ]
+          }
+        ],
+        &quot;other_sheets&quot;: []
+      }
+    ],
+    &quot;sources&quot;: [&quot;mse.companyFinanceAllData&quot;],
+    &quot;captured_at&quot;: &quot;2027-01-01T11:23:56Z&quot;
+  },
+  &quot;api_version&quot;: &quot;7.11.0&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T12:54:53Z&quot;,
+  &quot;request_id&quot;: &quot;44268834-0aa5-475e-ac13-1c47cd608bb1&quot;,
+  &quot;endpoint&quot;: &quot;/v1/companies/{symbol}/financial-statements&quot;,
+  &quot;params&quot;: {
+    &quot;symbol&quot;: &quot;APU&quot;,
+    &quot;year&quot;: null,
+    &quot;quarter&quot;: null,
+    &quot;published_by&quot;: null,
+    &quot;observed_by&quot;: null
+  },
+  &quot;access&quot;: { &quot;tier&quot;: &quot;public&quot; }
+}</div></template><template data-request="/v1/dividend-register?symbols=APU&amp;limit=5" data-title="Хариу · Товчилсон"><div class="api-json">{
+  &quot;data&quot;: {
+    &quot;schema_version&quot;: &quot;dividend_register.v1&quot;,
+    &quot;selection&quot;: { &quot;observed_by&quot;: null, &quot;decided_from&quot;: null },
+    &quot;value_vintage&quot;: &quot;as_stated&quot;,
+    &quot;requested_symbol_count&quot;: 1,
+    &quot;read_symbol_count&quot;: 1,
+    &quot;dividends&quot;: [
+      {
+        &quot;symbol&quot;: &quot;APU&quot;,
+        &quot;company_code&quot;: &quot;90&quot;,
+        &quot;company_name&quot;: &quot;АПУ ХК&quot;,
+        &quot;decision_date&quot;: &quot;2026-08-18&quot;,
+        &quot;record_date&quot;: &quot;2026-09-03&quot;,
+        &quot;payment_date&quot;: &quot;2026-12-31&quot;,
+        &quot;per_share&quot;: 80,
+        &quot;total_amount&quot;: 85134524240,
+        &quot;class&quot;: &quot;listed&quot;,
+        &quot;amount_check&quot;: &quot;confirmed&quot;,
+        &quot;confirmed_by&quot;: {
+          &quot;announcement_id&quot;: &quot;ann_ee684b9ba7ff8df7&quot;,
+          &quot;published_date&quot;: &quot;2026-08-19&quot;,
+          &quot;source&quot;: {
+            &quot;content_sha256&quot;: &quot;b8ce4a18fd7c418b4835014c61ba439b7f67c483e1a2da583298af0f7ec8e719&quot;,
+            &quot;first_observed_at&quot;: &quot;2026-10-03T20:34:49Z&quot;
+          }
+        },
+        &quot;contradiction&quot;: null,
+        &quot;first_announced&quot;: {
+          &quot;announcement_id&quot;: &quot;ann_ee684b9ba7ff8df7&quot;,
+          &quot;published_at&quot;: &quot;2026-08-19T15:29:50&quot;,
+          &quot;published_date&quot;: &quot;2026-08-19&quot;,
+          &quot;source&quot;: {
+            &quot;content_sha256&quot;: &quot;b8ce4a18fd7c418b4835014c61ba439b7f67c483e1a2da583298af0f7ec8e719&quot;,
+            &quot;first_observed_at&quot;: &quot;2026-10-03T20:34:49Z&quot;
+          }
+        },
+        &quot;stated_decision&quot;: {
+          &quot;decided_by&quot;: &quot;board&quot;,
+          &quot;date&quot;: &quot;2026-08-18&quot;,
+          &quot;resolution&quot;: &quot;26/10&quot;,
+          &quot;stated_by&quot;: [
+            {
+              &quot;announcement_id&quot;: &quot;ann_ee684b9ba7ff8df7&quot;,
+              &quot;published_date&quot;: &quot;2026-08-19&quot;,
+              &quot;source&quot;: {
+                &quot;content_sha256&quot;: &quot;b8ce4a18fd7c418b4835014c61ba439b7f67c483e1a2da583298af0f7ec8e719&quot;,
+                &quot;first_observed_at&quot;: &quot;2026-10-03T20:34:49Z&quot;
+              }
+            }
+          ],
+          &quot;date_is_register_date&quot;: true
+        },
+        &quot;paid_from&quot;: {
+          &quot;fiscal_year&quot;: null,
+          &quot;part&quot;: null,
+          &quot;stated_by&quot;: [],
+          &quot;net_profit&quot;: null,
+          &quot;profit_filings&quot;: [],
+          &quot;stated_net_profit&quot;: null,
+          &quot;profit_check&quot;: null,
+          &quot;profit_factor&quot;: null,
+          &quot;payout_ratio&quot;: null,
+          &quot;stated_payout_percent&quot;: null,
+          &quot;known_from&quot;: null,
+          &quot;formulas&quot;: null,
+          &quot;nulls&quot;: { &quot;fiscal_year&quot;: &quot;not_stated&quot;, &quot;payout_ratio&quot;: &quot;no_period&quot; }
+        },
+        &quot;captured_at&quot;: &quot;2027-01-01T05:51:42Z&quot;,
+        &quot;content_first_observed_at&quot;: &quot;2026-10-29T04:01:37Z&quot;,
+        &quot;source&quot;: {
+          &quot;content_sha256&quot;: &quot;5f80773593b44ae04be768360ff24e34820e894ee6db8ce653e0a41d3cfbc348&quot;
+        },
+        &quot;latest_attempt&quot;: {
+          &quot;status&quot;: &quot;ok&quot;,
+          &quot;observed_at&quot;: &quot;2027-01-01T05:51:42Z&quot;,
+          &quot;error_code&quot;: &quot;&quot;
+        },
+        &quot;condition&quot;: &quot;available&quot;
+      },
+      {
+        &quot;symbol&quot;: &quot;APU&quot;,
+        &quot;company_code&quot;: &quot;90&quot;,
+        &quot;company_name&quot;: &quot;АПУ ХК&quot;,
+        &quot;decision_date&quot;: &quot;2025-07-31&quot;,
+        &quot;record_date&quot;: &quot;2025-08-18&quot;,
+        &quot;payment_date&quot;: &quot;2026-02-10&quot;,
+        &quot;per_share&quot;: 65,
+        &quot;total_amount&quot;: 69171800945,
+        &quot;class&quot;: &quot;listed&quot;,
+        &quot;amount_check&quot;: &quot;confirmed&quot;,
+        &quot;confirmed_by&quot;: {
+          &quot;announcement_id&quot;: &quot;ann_f74712276607cf34&quot;,
+          &quot;published_date&quot;: &quot;2025-07-31&quot;,
+          &quot;source&quot;: {
+            &quot;content_sha256&quot;: &quot;b8ce4a18fd7c418b4835014c61ba439b7f67c483e1a2da583298af0f7ec8e719&quot;,
+            &quot;first_observed_at&quot;: &quot;2026-10-03T20:34:49Z&quot;
+          }
+        },
+        &quot;contradiction&quot;: null,
+        &quot;first_announced&quot;: {
+          &quot;announcement_id&quot;: &quot;ann_f74712276607cf34&quot;,
+          &quot;published_at&quot;: &quot;2025-07-31T16:58:20&quot;,
+          &quot;published_date&quot;: &quot;2025-07-31&quot;,
+          &quot;source&quot;: {
+            &quot;content_sha256&quot;: &quot;b8ce4a18fd7c418b4835014c61ba439b7f67c483e1a2da583298af0f7ec8e719&quot;,
+            &quot;first_observed_at&quot;: &quot;2026-10-03T20:34:49Z&quot;
+          }
+        },
+        &quot;stated_decision&quot;: {
+          &quot;decided_by&quot;: &quot;board&quot;,
+          &quot;date&quot;: &quot;2025-07-31&quot;,
+          &quot;resolution&quot;: &quot;25/11&quot;,
+          &quot;stated_by&quot;: [
+            {
+              &quot;announcement_id&quot;: &quot;ann_f74712276607cf34&quot;,
+              &quot;published_date&quot;: &quot;2025-07-31&quot;,
+              &quot;source&quot;: {
+                &quot;content_sha256&quot;: &quot;b8ce4a18fd7c418b4835014c61ba439b7f67c483e1a2da583298af0f7ec8e719&quot;,
+                &quot;first_observed_at&quot;: &quot;2026-10-03T20:34:49Z&quot;
+              }
+            }
+          ],
+          &quot;date_is_register_date&quot;: true
+        },
+        &quot;paid_from&quot;: {
+          &quot;fiscal_year&quot;: 2025,
+          &quot;part&quot;: &quot;first_half&quot;,
+          &quot;stated_by&quot;: [
+            {
+              &quot;announcement_id&quot;: &quot;ann_f74712276607cf34&quot;,
+              &quot;published_date&quot;: &quot;2025-07-31&quot;,
+              &quot;source&quot;: {
+                &quot;content_sha256&quot;: &quot;b8ce4a18fd7c418b4835014c61ba439b7f67c483e1a2da583298af0f7ec8e719&quot;,
+                &quot;first_observed_at&quot;: &quot;2026-10-03T20:34:49Z&quot;
+              }
+            }
+          ],
+          &quot;net_profit&quot;: 97646135595.69997,
+          &quot;profit_filings&quot;: [
+            {
+              &quot;year&quot;: 2025,
+              &quot;quarter&quot;: 2,
+              &quot;published_date&quot;: &quot;2025-07-21&quot;,
+              &quot;net_profit&quot;: 97646135595.69997,
+              &quot;net_profit_cell&quot;: {
+                &quot;sheet&quot;: &quot;ОДТ&quot;,
+                &quot;cell&quot;: &quot;E29&quot;,
+                &quot;stated&quot;: 97646135.59569997,
+                &quot;unit_multiplier&quot;: 1000,
+                &quot;unit_from&quot;: &quot;sheet&quot;,
+                &quot;label&quot;: &quot;Тайлант үеийн цэвэр ашиг ( алдагдал)&quot;,
+                &quot;line_no&quot;: &quot;24&quot;,
+                &quot;column_heading&quot;: &quot;Эцсийн үлдэгдэл&quot;
+              },
+              &quot;source&quot;: {
+                &quot;file_sha256&quot;: &quot;ee74c0c5b51217106bf693319d8cfcde6358643b9288a6504098d87dae9e1d8a&quot;,
+                &quot;file_format&quot;: &quot;xls&quot;,
+                &quot;content_sha256&quot;: &quot;1e2b51b849b032547e0d493273d0443e4ed0c15bae6a24f6fc3cd9ee1bba5d18&quot;,
+                &quot;items_sha256&quot;: &quot;b9d7395db243718185092a08e3cf75acc7b37d721c237c764ec44b3600d66220&quot;
+              }
+            }
+          ],
+          &quot;stated_net_profit&quot;: null,
+          &quot;profit_check&quot;: null,
+          &quot;profit_factor&quot;: null,
+          &quot;payout_ratio&quot;: 0.7083926109621291,
+          &quot;stated_payout_percent&quot;: null,
+          &quot;known_from&quot;: &quot;2025-07-31&quot;,
+          &quot;formulas&quot;: {
+            &quot;paid_from.net_profit&quot;: &quot;paid_from.profit_filings.0.net_profit&quot;,
+            &quot;paid_from.payout_ratio&quot;: {
+              &quot;divide&quot;: [&quot;total_amount&quot;, &quot;paid_from.net_profit&quot;]
+            }
+          },
+          &quot;nulls&quot;: {}
+        },
+        &quot;captured_at&quot;: &quot;2027-01-01T05:51:42Z&quot;,
+        &quot;content_first_observed_at&quot;: &quot;2026-10-29T04:01:37Z&quot;,
+        &quot;source&quot;: {
+          &quot;content_sha256&quot;: &quot;5f80773593b44ae04be768360ff24e34820e894ee6db8ce653e0a41d3cfbc348&quot;
+        },
+        &quot;latest_attempt&quot;: {
+          &quot;status&quot;: &quot;ok&quot;,
+          &quot;observed_at&quot;: &quot;2027-01-01T05:51:42Z&quot;,
+          &quot;error_code&quot;: &quot;&quot;
+        },
+        &quot;condition&quot;: &quot;available&quot;
+      }
+    ],
+    &quot;sources&quot;: [&quot;mse.xknoogdolData&quot;],
+    &quot;currency&quot;: &quot;MNT&quot;,
+    &quot;has_more&quot;: true,
+    &quot;next_cursor&quot;: &quot;W1siMjAyNC0wOC0wMSIsIkFQVSIsIjIwMjQtMDgtMjAiXSwxLCIxNzU5NjNiYzE3M2VlYmRiIl0&quot;,
+    &quot;captured_at&quot;: &quot;2027-01-01T01:01:20Z&quot;
+  },
+  &quot;api_version&quot;: &quot;7.11.0&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T12:55:50Z&quot;,
+  &quot;request_id&quot;: &quot;a912f9e7-c0fb-4137-bdb2-c24acc199d02&quot;,
+  &quot;endpoint&quot;: &quot;/v1/dividend-register&quot;,
+  &quot;params&quot;: {
+    &quot;decided_from&quot;: null,
+    &quot;observed_by&quot;: null,
+    &quot;symbols&quot;: &quot;APU&quot;,
+    &quot;limit&quot;: 5,
+    &quot;cursor&quot;: null
+  },
+  &quot;access&quot;: { &quot;tier&quot;: &quot;public&quot; }
+}</div></template><template data-request="/v1/companies/APU/shareholders" data-title="Хариу · Товчилсон"><div class="api-json">{
+  &quot;data&quot;: {
+    &quot;symbol&quot;: &quot;APU&quot;,
+    &quot;ownership&quot;: {
+      &quot;holder_count&quot;: 3,
+      &quot;holder_row_count&quot;: 3,
+      &quot;entity_count&quot;: 3,
+      &quot;alias_group_count&quot;: 0,
+      &quot;holders_with_percent&quot;: 3,
+      &quot;holders_without_percent&quot;: 0,
+      &quot;known_percent_total&quot;: 87.23,
+      &quot;top_holder_percent&quot;: 56.63,
+      &quot;top3_percent&quot;: 87.23,
+      &quot;top5_percent&quot;: 87.23,
+      &quot;hhi&quot;: 3863.3169,
+      &quot;top_holders&quot;: [
+        {
+          &quot;rank&quot;: 1,
+          &quot;name&quot;: &quot;Шунхлай Холдинг ХХК&quot;,
+          &quot;percent&quot;: 56.63,
+          &quot;shares&quot;: null,
+          &quot;entity_key&quot;: &quot;holder:шунхлай_холдинг&quot;,
+          &quot;normalized_name&quot;: &quot;Шунхлай Холдинг ХХК&quot;,
+          &quot;aliases&quot;: [&quot;Шунхлай Холдинг ХХК&quot;],
+          &quot;source_holder_count&quot;: 1
+        }
+      ],
+      &quot;entities&quot;: [
+        {
+          &quot;name&quot;: &quot;Шунхлай Холдинг ХХК&quot;,
+          &quot;normalized_name&quot;: &quot;Шунхлай Холдинг ХХК&quot;,
+          &quot;entity_key&quot;: &quot;holder:шунхлай_холдинг&quot;,
+          &quot;aliases&quot;: [&quot;Шунхлай Холдинг ХХК&quot;],
+          &quot;percent&quot;: 56.63,
+          &quot;shares&quot;: null,
+          &quot;source_holder_count&quot;: 1,
+          &quot;percent_observation_count&quot;: 1,
+          &quot;share_observation_count&quot;: 0,
+          &quot;numeric_conflict&quot;: false,
+          &quot;own_shares&quot;: false
+        }
+      ],
+      &quot;own_shares_percent&quot;: null,
+      &quot;condition&quot;: &quot;available&quot;
+    },
+    &quot;captured_at&quot;: &quot;2027-01-01T05:32:09Z&quot;,
+    &quot;stated_as_of&quot;: &quot;2024-11-21&quot;,
+    &quot;observed_by&quot;: null
+  },
+  &quot;api_version&quot;: &quot;7.11.0&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T12:55:31Z&quot;,
+  &quot;request_id&quot;: &quot;afcd5f19-f472-49f5-a9ba-6c41be7df078&quot;,
+  &quot;endpoint&quot;: &quot;/v1/companies/{symbol}/shareholders&quot;,
+  &quot;params&quot;: { &quot;symbol&quot;: &quot;APU&quot;, &quot;top_n&quot;: 10, &quot;observed_by&quot;: null },
+  &quot;access&quot;: { &quot;tier&quot;: &quot;public&quot; }
+}</div></template>
   </section>
   </div>
 </section>
 <section class="stock-series" aria-labelledby="stock-data">
   <div><h2 id="stock-data">Өгөгдөл</h2><a class="text-link" href="/docs/data-catalog/">API endpoint ба scope <span aria-hidden="true">→</span></a></div>
-  <ul><li><a href="/data/prices/"><strong>Өдрийн ханш</strong> <span>Нээлт, дээд, доод, хаалтын ханш, арилжсан ширхэг, үнийн дүн.</span> <code>GET /v1/securities/{symbol}/prices</code> <span aria-hidden="true">→</span></a></li> <li><a href="/data/statements/"><strong>Санхүүгийн тайлан</strong> <span>Санхүүгийн байдлын тайлан, орлогын дэлгэрэнгүй тайлан, өмчийн өөрчлөлтийн тайлан, мөнгөн гүйлгээний тайлангийн мөр бүрийн дүн.</span> <code>GET /v1/companies/{symbol}/financial-statements</code> <span aria-hidden="true">→</span></a></li> <li><a href="/data/dividends/"><strong>Ногдол ашиг</strong> <span>Нэгж хувьцаанд ногдох болон нийт дүн, шийдвэрийн, бүртгэлийн, олгох огноо.</span> <code>GET /v1/dividend-register</code> <span aria-hidden="true">→</span></a></li> <li><a href="/data/major-shareholders/"><strong>Томоохон хувьцаа эзэмшигчид</strong> <span>Эзэмшлийн хувь, жагсаалтын огноо.</span> <code>GET /v1/companies/{symbol}/shareholders</code> <span aria-hidden="true">→</span></a></li></ul>
+  <ul><li><strong><a href="/data/prices/">Өдрийн ханш</a></strong> <span>Нээлт, дээд, доод, хаалтын ханш, арилжсан ширхэг, үнийн дүн.</span> <code><a href="/docs/api/prices/">GET /v1/securities/{symbol}/prices</a></code> <span aria-hidden="true">→</span></li> <li><strong><a href="/data/statements/">Санхүүгийн тайлан</a></strong> <span>Санхүүгийн байдлын тайлан, орлогын дэлгэрэнгүй тайлан, өмчийн өөрчлөлтийн тайлан, мөнгөн гүйлгээний тайлангийн мөр бүрийн дүн.</span> <code><a href="/docs/api/financial-statements/">GET /v1/companies/{symbol}/financial-statements</a></code> <span aria-hidden="true">→</span></li> <li><strong><a href="/data/dividends/">Ногдол ашиг</a></strong> <span>Нэгж хувьцаанд ногдох болон нийт дүн, шийдвэрийн, бүртгэлийн, олгох огноо.</span> <code><a href="/docs/api/dividend-register/">GET /v1/dividend-register</a></code> <span aria-hidden="true">→</span></li> <li><strong><a href="/data/major-shareholders/">Томоохон хувьцаа эзэмшигчид</a></strong> <span>Эзэмшлийн хувь, жагсаалтын огноо.</span> <code><a href="/docs/api/shareholders/">GET /v1/companies/{symbol}/shareholders</a></code> <span aria-hidden="true">→</span></li></ul>
 </section>
 <section class="stock-guides">
   <section class="stock-guide-content" aria-labelledby="stock-research"><h2 id="stock-research">Судалгаа</h2>
   <a href="/docs/concepts/point-in-time/">Тухайн үеийн өгөгдөл <span aria-hidden="true">→</span></a>
-  <a href="/data/statement-reconciliation/">Санхүүгийн тайлангийн тулгалт <span aria-hidden="true">→</span></a>
   <a href="/docs/concepts/data-integrity/">Өгөгдлийн бүрэн бүтэн байдлын нотолгоо <span aria-hidden="true">→</span></a>
   <a href="/docs/guides/valuation-history/" aria-describedby="valuation-rule">Үнэлгээний тооцооллын эх өгөгдөл <span aria-hidden="true">→</span></a>
   <p id="valuation-rule">Өдрийн үнэлгээг тухайн өдрөөс өмнө нийтлэгдсэн санхүүгийн тайлангаар тооцно.</p>
@@ -150,4 +805,4 @@
   </section>
 </section></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>
+ <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/stock-market-data-api/">Хувьцааны өгөгдлийн API</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

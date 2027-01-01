@@ -15,6 +15,7 @@
 <tr><td data-label="Data">Company profiles</td> <td data-label="Endpoint"><div><code>/v1<wbr>/companies</code></div>
 <div><code>/v1<wbr>/companies<wbr>/{symbol}</code></div></td> <td data-label="Scope (full history)"><code>reference:read</code></td></tr>
 <tr><td data-label="Data">Market capitalization</td> <td data-label="Endpoint"><div><code>/v1<wbr>/companies</code></div></td> <td data-label="Scope (full history)"><code>reference:read</code></td></tr>
+<tr><td data-label="Data">Policy rate</td> <td data-label="Endpoint"><div><code>/v1<wbr>/macro<wbr>/policy-rates</code></div></td> <td data-label="Scope (full history)"><code>reference:read</code></td></tr>
 <tr><td data-label="Data">Daily prices</td> <td data-label="Endpoint"><div><code>/v1<wbr>/prices</code></div>
 <div><a href="/en/docs/api/prices/"><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/prices</code></a></div></td> <td data-label="Scope (full history)"><code>market:read</code></td></tr>
 <tr><td data-label="Data">Trading day details</td> <td data-label="Endpoint"><div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/trading-history</code></div>
@@ -38,8 +39,6 @@
 <div><a href="/en/docs/api/valuation-inputs/"><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/valuation-history<wbr>/inputs</code></a></div></td> <td data-label="Scope (full history)"><code>analytics:read</code></td></tr>
 <tr><td data-label="Data">Ownership concentration</td> <td data-label="Endpoint"><div><code>/v1<wbr>/ownership-concentration</code></div>
 <div><a href="/en/docs/api/ownership-concentration/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/ownership-concentration</code></a></div></td> <td data-label="Scope (full history)"><code>analytics:read</code></td></tr>
-<tr><td data-label="Data">Statement reconciliation</td> <td data-label="Endpoint"><div><code>/v1<wbr>/statement-reconciliation</code></div>
-<div><a href="/en/docs/api/statement-reconciliation/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/statement-reconciliation</code></a></div></td> <td data-label="Scope (full history)"><code>analytics:read</code></td></tr>
 <tr><td data-label="Data">Knowledge graph</td> <td data-label="Endpoint"><div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/knowledge-graph</code></div></td> <td data-label="Scope (full history)"><code>analytics:read</code></td></tr>
 <tr><td data-label="Data">Price history checks</td> <td data-label="Endpoint"><div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/price-integrity</code></div></td> <td data-label="Scope (full history)"><code>analytics:read</code></td></tr>
 <tr><td data-label="Data">Announcements</td> <td data-label="Endpoint"><div><code>/v1<wbr>/disclosures</code></div>
@@ -77,9 +76,9 @@
 <tr><td data-label="Dataset"><a href="/en/data/ownership-concentration/">Ownership concentration</a></td> <td data-label="Updates">When the shareholder list is updated</td> <td data-label="File list · JSON"><a href="https://api.t21.one/v1/datasets/ds_mw8eahq6/files">ds_mw8eahq6</a></td></tr>
 <tr><td data-label="Dataset"><a href="/en/data/risk-measures/">Risk measures</a></td> <td data-label="Updates">Every trading day</td> <td data-label="File list · JSON"><a href="https://api.t21.one/v1/datasets/ds_fjk0z3k2/files">ds_fjk0z3k2</a></td></tr>
 <tr><td data-label="Dataset"><a href="/en/data/total-return/">Total return</a></td> <td data-label="Updates">Every trading day</td> <td data-label="File list · JSON"><a href="https://api.t21.one/v1/datasets/ds_bb73y133/files">ds_bb73y133</a></td></tr>
-<tr><td data-label="Dataset"><a href="/en/data/statement-reconciliation/">Statement reconciliation</a></td> <td data-label="Updates">When a new statement is published</td> <td data-label="File list · JSON"><a href="https://api.t21.one/v1/datasets/ds_apw1yjdm/files">ds_apw1yjdm</a></td></tr>
 <tr><td data-label="Dataset"><a href="/en/data/official-statistics/">Official statistics</a></td> <td data-label="Updates">Monthly and quarterly</td> <td data-label="File list · JSON"><a href="https://api.t21.one/v1/datasets/ds_t9tbh2ze/files">ds_t9tbh2ze</a></td></tr>
+<tr><td data-label="Dataset"><a href="/en/data/policy-rates/">Policy rate</a> · from 2017</td> <td data-label="Updates">When a decision is announced</td> <td data-label="File list · JSON"><a href="https://api.t21.one/v1/datasets/ds_v3p8kq6d/files">ds_v3p8kq6d</a></td></tr>
 </tbody></table></section></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>
+ <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/stock-market-data-api/">Stock market data API</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

@@ -10,15 +10,6 @@
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Breadcrumb"><a href="/en/docs/">Documentation</a> <span aria-hidden="true">/</span> Reference <span aria-hidden="true">/</span> <span aria-current="page">Error codes</span></nav><div class="docs-title"><h1>Error codes</h1></div>
   <h2>Error format</h2>
 <p>Errors use the Problem Details format (RFC 9457). The <code>Content-Type</code> is <code>application/problem+json</code>.</p>
-<pre class="doc-code" tabindex="0"><code>{
-  "type": "https://t21.one/docs/errors#scope_missing",
-  "title": "Forbidden",
-  "status": 403,
-  "detail": "This API key doesn’t have the required scope. Request the scope in the Developer Platform, then create a key with it.",
-  "instance": "/v1/financial-ratios",
-  "code": "scope_missing",
-  "request_id": "&lt;request ID&gt;"
-}</code></pre>
 <ul>
 <li><code>code</code>: stable within <code>/v1/</code>.</li>
 <li><code>detail</code>: an explanation of the error. The wording can change.</li>
@@ -60,7 +51,6 @@
 <tr><td data-label="Code"><span id="rate_limit_exceeded"></span><code>rate_limit_exceeded</code></td><td data-label="HTTP">429</td><td data-label="Meaning">The per-minute rate limit was exceeded. Wait for the time in the <code>Retry-After</code> header, then send the request again.</td></tr>
 <tr><td data-label="Code"><span id="internal_server_error"></span><code>internal_server_error</code></td><td data-label="HTTP">500</td><td data-label="Meaning">Internal server error. If the error persists, contact T21 with the <code>request_id</code>.</td></tr>
 <tr><td data-label="Code"><span id="stored_data_invalid"></span><code>stored_data_invalid</code></td><td data-label="HTTP">500</td><td data-label="Meaning">Internal server error. Contact T21 with the <code>request_id</code>.</td></tr>
-<tr><td data-label="Code"><span id="conflicting_source_data"></span><code>conflicting_source_data</code></td><td data-label="HTTP">502</td><td data-label="Meaning">Conflicting source data. Contact T21 with the <code>request_id</code>.</td></tr>
 <tr><td data-label="Code"><span id="service_unavailable"></span><code>service_unavailable</code></td><td data-label="HTTP">503</td><td data-label="Meaning">The service is temporarily unavailable. Send the request again.</td></tr>
 <tr><td data-label="Code"><span id="key_check_unavailable"></span><code>key_check_unavailable</code></td><td data-label="HTTP">503</td><td data-label="Meaning">API key checks are temporarily unavailable. Send the request again.</td></tr>
 </tbody></table></div>
@@ -76,4 +66,4 @@
 </tbody></table></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>
+ <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/stock-market-data-api/">Stock market data API</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

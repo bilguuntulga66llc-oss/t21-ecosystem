@@ -10,15 +10,14 @@
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Breadcrumb"><a href="/en/docs/">Documentation</a> <span aria-hidden="true">/</span> Guides <span aria-hidden="true">/</span> <span aria-current="page">Get price history</span></nav><div class="docs-title"><h1>Get price history</h1></div>
   <p class="doc-intro"><a href="/en/data/prices/">Daily open, high, low, and close prices</a>, with volume.</p>
 <h2>Requirements</h2>
-<p>An <a href="/en/docs/get-started/">API key</a>. The <code>open:read</code> scope covers the last 90 days, and <code>market:read</code> covers the full history.</p>
+<p>No API key required for APU. For other securities, the <code>open:read</code> scope covers the last 90 days, and <code>market:read</code> covers the full history.</p>
 <h2>HTTP</h2>
-<pre class="doc-code" tabindex="0"><code>curl "https://api.t21.one/v1/securities/APU/prices?limit=5" \
-  -H "Authorization: Bearer $T21_API_KEY"</code></pre>
+<pre class="doc-code" tabindex="0"><code>curl "https://api.t21.one/v1/securities/APU/prices?limit=5"</code></pre>
 <p><a href="/en/docs/api/prices/">Daily stock prices API</a></p>
 <h2>Python client</h2>
 <pre class="doc-code" tabindex="0"><code>from t21 import T21
 
-t21 = T21()
+t21 = T21(public=True)
 for row in t21.prices("APU", limit=5).rows:
     print(row["date"], row["close"], row["volume"])</code></pre>
 <h2>Parameters</h2>
@@ -39,7 +38,10 @@ for row in t21.prices("APU", limit=5).rows:
 <p>Block trades: <code>GET /v1/securities/{symbol}/block-trades</code>.</p>
 <h2>Turnover and trade count</h2>
 <p><code>GET /v1/securities/{symbol}/trading-history</code> returns the trading record of each day, and <code>GET /v1/trading-snapshots</code> the end-of-day record. Trade counts are available from 2012-07-02.</p>
+<ul>
+<li><code>condition</code>: the condition of the end-of-day record. <code>available</code>: no known issues. <code>degraded</code>: data may be missing or incorrect.</li>
+</ul>
 <p><a href="/en/docs/guides/dataset-files/">Download dataset files</a> · Parquet, CSV</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>
+ <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/stock-market-data-api/">Stock market data API</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

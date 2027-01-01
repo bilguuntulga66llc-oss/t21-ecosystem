@@ -11,10 +11,9 @@
   <div class="api-operation">
  <p class="api-method"><code>GET <wbr>/v1<wbr>/securities<wbr>/{symbol}<wbr>/intraday-prices</code></p>
  <p>Mongolian stock prices at five-minute intervals during trading hours. Unchanged prices are not repeated.</p>
- <p class="api-access"><span>Open · <code>open:read</code> · last 90 days</span> <span><a href="/en/docs/access/">Pro and Enterprise</a> · <code>market:read</code></span></p>
+ <p class="api-access"><span>No API key required for APU.</span> <span>Other securities</span> <span>Open · <code>open:read</code> · last 90 days</span> <span><a href="/en/docs/access/">Pro and Enterprise</a> · <code>market:read</code></span></p>
  <h2>Request</h2>
- <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/securities/APU/intraday-prices&quot; \
-  -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
+ <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/securities/APU/intraday-prices&quot;</code></pre>
  <h2>Parameters</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Name"><code>symbol</code><small>path · required</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Trading symbol. URL-encode bond symbols.</td></tr>
 <tr><td data-label="Name"><code>observed_from</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Start date or time, ISO 8601. A date alone means 00:00 UTC. Omit for the latest prices.</td></tr>
 <tr><td data-label="Name"><code>observed_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Data as of this time. Date or time, ISO 8601. A date alone means the end of that day, UTC. Omit for the latest data.</td></tr>
@@ -24,39 +23,36 @@
  <div class="api-json"><pre class="doc-code" tabindex="0"><code>{
   &quot;data&quot;: {
     &quot;schema_version&quot;: &quot;market_intraday.v1&quot;,
-    &quot;as_of&quot;: &quot;2026-12-30T05:05:02Z&quot;,
+    &quot;as_of&quot;: &quot;2026-12-31T05:05:04Z&quot;,
     &quot;observed_by&quot;: null,
     &quot;observed_from&quot;: null,
     &quot;symbol&quot;: &quot;APU&quot;,
     &quot;snapshots&quot;: [
       {
-        &quot;observed_at&quot;: &quot;2026-12-30T05:05:02Z&quot;,
-        &quot;date&quot;: &quot;2026-12-30&quot;,
+        &quot;observed_at&quot;: &quot;2026-12-31T05:05:04Z&quot;,
+        &quot;date&quot;: &quot;2026-12-31&quot;,
         &quot;session_phase&quot;: &quot;post_close&quot;,
-        &quot;content_sha256&quot;: &quot;6d258956f0d4e916fd4f433e947c863c7bef18a11d6a15bbc29033d6268fb1bb&quot;,
+        &quot;content_sha256&quot;: null,
         &quot;price_count&quot;: 1,
         &quot;prices&quot;: [
-          {
-            &quot;symbol&quot;: &quot;APU&quot;,
-            &quot;price&quot;: 1080,
-            &quot;change&quot;: 9,
-            &quot;change_percent&quot;: 0.84
-          }
-        ]
+          { &quot;symbol&quot;: &quot;APU&quot;, &quot;price&quot;: 1080, &quot;change&quot;: 0, &quot;change_percent&quot;: 0 }
+        ],
+        &quot;log_index&quot;: 424848,
+        &quot;log_leaf&quot;: null
       }
     ],
     &quot;latest_attempt&quot;: {
-      &quot;observed_at&quot;: &quot;2026-12-30T05:55:02Z&quot;,
+      &quot;observed_at&quot;: &quot;2027-01-01T05:55:03Z&quot;,
       &quot;status&quot;: &quot;captured&quot;,
       &quot;error_code&quot;: null
     },
     &quot;has_more&quot;: false,
     &quot;next_cursor&quot;: null,
-    &quot;captured_at&quot;: &quot;2026-12-30T05:55:02Z&quot;
+    &quot;captured_at&quot;: &quot;2027-01-01T05:55:03Z&quot;
   },
-  &quot;api_version&quot;: &quot;7.3.0&quot;,
-  &quot;generated_at&quot;: &quot;2026-12-30T14:09:48Z&quot;,
-  &quot;request_id&quot;: &quot;a15608c7-9dbc-44af-8d69-9f5b540cf3f2&quot;,
+  &quot;api_version&quot;: &quot;7.11.0&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T12:54:34Z&quot;,
+  &quot;request_id&quot;: &quot;10ec1ae9-072d-4908-8aea-d9b241dc8dbc&quot;,
   &quot;endpoint&quot;: &quot;/v1/securities/{symbol}/intraday-prices&quot;,
   &quot;params&quot;: {
     &quot;symbol&quot;: &quot;APU&quot;,
@@ -65,10 +61,12 @@
     &quot;limit&quot;: 100,
     &quot;cursor&quot;: null
   },
-  &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
+  &quot;access&quot;: { &quot;tier&quot;: &quot;public&quot; }
 }</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Field"><code>data.<wbr>snapshots[].<wbr>date</code><small>string | null</small></td> <td data-label="Meaning">Trading date in Ulaanbaatar.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>snapshots[].<wbr>observed_at</code><small>string | null</small></td> <td data-label="Meaning">Time the prices were first recorded, in UTC.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>snapshots[].<wbr>session_phase</code><small>string | null</small></td> <td data-label="Meaning">Session phase. <code>pre_open</code>, <code>in_session</code>, or <code>post_close</code>.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>snapshots[].<wbr>log_index</code><small>integer | null</small></td> <td data-label="Meaning">Position of the record in the transparency log, from 0. Null when the log does not hold the record.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>snapshots[].<wbr>log_leaf</code><small>string | null</small></td> <td data-label="Meaning">Leaf of the record in the transparency log, as canonical JSON. Null when the log does not hold the record or the plan does not include the leaf.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>snapshots[].<wbr>prices[].<wbr>price</code><small>number | null</small></td> <td data-label="Meaning">Price during the session, before the official close. Stock prices are in tugrik.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>snapshots[].<wbr>prices[].<wbr>change</code><small>number | null</small></td> <td data-label="Meaning">Change from the previous close in the price currency. Uses the official close in <code>post_close</code>.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>snapshots[].<wbr>prices[].<wbr>change_percent</code><small>number | null</small></td> <td data-label="Meaning">Percentage change from the previous close.</td></tr>
@@ -87,4 +85,4 @@
 <li><a href="/en/docs/guides/mcp/">MCP</a></li></ul></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>
+ <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/stock-market-data-api/">Stock market data API</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

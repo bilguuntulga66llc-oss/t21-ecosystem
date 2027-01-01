@@ -11,13 +11,12 @@
   <div class="api-operation">
  <p class="api-method"><code>GET <wbr>/v1<wbr>/companies<wbr>/{symbol}<wbr>/shareholders</code></p>
  <p>Монголын компаниудын томоохон хувьцаа эзэмшигчдийн эзэмшлийн хувь, хувьцааны тоог буцаана.</p>
- <p class="api-access"><span>Open · <code>open:read</code> · одоогийн эзэмшил</span> <span><a href="/docs/access/">Pro, Enterprise</a> · <code>ownership:read</code></span></p>
+ <p class="api-access"><span><span class="whole">APU-д</span> API түлхүүр шаардахгүй.</span> <span>Бусад үнэт цаас</span> <span>Open · <code>open:read</code> · одоогийн эзэмшил</span> <span><a href="/docs/access/">Pro, Enterprise</a> · <code>ownership:read</code></span></p>
  <h2>Хүсэлт</h2>
- <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/companies/APU/shareholders&quot; \
-  -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
+ <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/companies/APU/shareholders&quot;</code></pre>
  <h2>Параметр</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Нэр</th><th scope="col">Төрөл</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Нэр"><code>symbol</code><small>path · заавал</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Үнэт цаасны код. Бондын кодыг URL форматаар кодолно.</td></tr>
 <tr><td data-label="Нэр"><code>top_n</code><small>query · сонголттой</small></td> <td data-label="Төрөл">integer · 1–100</td> <td data-label="Утга"><code>top_holders</code> жагсаалтын мөрийн дээд тоо. Анхдагч утга <code>10</code>.</td></tr>
-<tr><td data-label="Нэр"><code>observed_by</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Тухайн үеийн байдлаарх өгөгдөл. Огноо эсвэл цаг, ISO 8601. Зөвхөн огноо заасан бол өдрийн төгсгөл, UTC. Заагаагүй бол сүүлийн өгөгдлийг буцаана. <small>Scope · <code>ownership:read</code></small></td></tr></tbody></table></div>
+<tr><td data-label="Нэр"><code>observed_by</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Тухайн үеийн байдлаарх өгөгдөл. Огноо эсвэл цаг, ISO 8601. Зөвхөн огноо заасан бол өдрийн төгсгөл, UTC. Заагаагүй бол сүүлийн өгөгдлийг буцаана. <small>Scope (бусад үнэт цаас) · <code>ownership:read</code></small></td></tr></tbody></table></div>
  <h2 id="response">Хариу</h2>
  <p class="api-abridged">Товчилсон хариу.</p><div class="api-json"><pre class="doc-code" tabindex="0"><code>{
   &quot;data&quot;: {
@@ -57,26 +56,32 @@
           &quot;source_holder_count&quot;: 1,
           &quot;percent_observation_count&quot;: 1,
           &quot;share_observation_count&quot;: 0,
-          &quot;numeric_conflict&quot;: false
+          &quot;numeric_conflict&quot;: false,
+          &quot;own_shares&quot;: false
         }
-      ]
+      ],
+      &quot;own_shares_percent&quot;: null,
+      &quot;condition&quot;: &quot;available&quot;
     },
-    &quot;captured_at&quot;: &quot;2026-12-30T05:32:07Z&quot;,
+    &quot;captured_at&quot;: &quot;2027-01-01T05:32:09Z&quot;,
     &quot;stated_as_of&quot;: &quot;2024-11-21&quot;,
     &quot;observed_by&quot;: null
   },
-  &quot;api_version&quot;: &quot;7.3.0&quot;,
-  &quot;generated_at&quot;: &quot;2026-12-30T14:09:47Z&quot;,
-  &quot;request_id&quot;: &quot;61257c9f-22dd-4cf6-82a5-dfe1f8fde230&quot;,
+  &quot;api_version&quot;: &quot;7.11.0&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T12:55:31Z&quot;,
+  &quot;request_id&quot;: &quot;afcd5f19-f472-49f5-a9ba-6c41be7df078&quot;,
   &quot;endpoint&quot;: &quot;/v1/companies/{symbol}/shareholders&quot;,
   &quot;params&quot;: { &quot;symbol&quot;: &quot;APU&quot;, &quot;top_n&quot;: 10, &quot;observed_by&quot;: null },
-  &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
+  &quot;access&quot;: { &quot;tier&quot;: &quot;public&quot; }
 }</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Талбар</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Талбар"><code>data.<wbr>ownership.<wbr>entities</code><small>array</small></td> <td data-label="Утга">Хувьцаа эзэмшигчид.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>ownership.<wbr>entities[].<wbr>percent</code><small>number | null</small></td> <td data-label="Утга">Эзэмшлийн хувь.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>ownership.<wbr>entities[].<wbr>shares</code><small>number | null</small></td> <td data-label="Утга">Хувьцааны тоо.</td></tr>
-<tr><td data-label="Талбар"><code>data.<wbr>ownership.<wbr>entities[].<wbr>numeric_conflict</code><small>boolean</small></td> <td data-label="Утга">Эзэмшигчийн дүн зөрүүтэй эсэх.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>ownership.<wbr>entities[].<wbr>numeric_conflict</code><small>boolean</small></td> <td data-label="Утга">Ижил нэртэй мөрүүдийн дүн зөрүүтэй эсэх.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>ownership.<wbr>entities[].<wbr>own_shares</code><small>boolean</small></td> <td data-label="Утга">Эзэмшигч нь тухайн компани өөрөө эсэх.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>ownership.<wbr>top_holders</code><small>array</small></td> <td data-label="Утга">Эзэмшлээр эрэмбэлсэн жагсаалт. Open түвшинд хоосон байна.</td></tr>
-<tr><td data-label="Талбар"><code>data.<wbr>ownership.<wbr>hhi</code><small>number | null</small></td> <td data-label="Утга">Төвлөрлийн индекс. Open түвшинд төвлөрлийн хэмжүүрүүд <code>null</code> байна.</td></tr></tbody></table></div>
+<tr><td data-label="Талбар"><code>data.<wbr>ownership.<wbr>hhi</code><small>number | null</small></td> <td data-label="Утга">Төвлөрлийн индекс. Open түвшинд төвлөрлийн хэмжүүрүүд <code>null</code> байна.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>ownership.<wbr>own_shares_percent</code><small>number | null</small></td> <td data-label="Утга">Компанийн өөрийн хувьцаа, хувиар. Төвлөрлийн хэмжүүрт ороогүй.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>ownership.<wbr>condition</code><small>string</small></td> <td data-label="Утга">Өгөгдлийн төлөв. <code>available</code>: мэдэгдэж буй асуудалгүй. <code>degraded</code>: өгөгдөл дутуу эсвэл алдаатай байж болзошгүй.</td></tr></tbody></table></div>
  <h2>Алдаа</h2>
  <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">HTTP</th><th scope="col">Алдаа</th></tr></thead><tbody><tr><td data-label="HTTP">401</td> <td data-label="Алдаа"><a href="/docs/errors/#api_key_required"><code>api_key_required</code></a>, <a href="/docs/errors/#credential_invalid"><code>credential_invalid</code></a></td></tr>
 <tr><td data-label="HTTP">403</td> <td data-label="Алдаа"><a href="/docs/errors/#scope_missing"><code>scope_missing</code></a>, <a href="/docs/errors/#outside_open_access"><code>outside_open_access</code></a></td></tr>
@@ -95,4 +100,4 @@
 <li><a href="/docs/guides/mcp/">MCP</a></li></ul></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>
+ <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/stock-market-data-api/">Хувьцааны өгөгдлийн API</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

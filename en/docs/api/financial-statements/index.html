@@ -11,15 +11,14 @@
   <div class="api-operation">
  <p class="api-method"><code>GET <wbr>/v1<wbr>/companies<wbr>/{symbol}<wbr>/financial-statements</code></p>
  <p>Financial statement lines and source files for Mongolian companies since 2011. Omit year and quarter for the latest statement.</p>
- <p class="api-access"><span>Open · <code>open:read</code> · latest report</span> <span><a href="/en/docs/access/">Pro and Enterprise</a> · <code>financials:read</code></span></p>
+ <p class="api-access"><span>No API key required for APU.</span> <span>Other securities</span> <span>Open · <code>open:read</code> · latest report</span> <span><a href="/en/docs/access/">Pro and Enterprise</a> · <code>financials:read</code></span></p>
  <h2>Request</h2>
- <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/companies/APU/financial-statements&quot; \
-  -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
+ <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/companies/APU/financial-statements&quot;</code></pre>
  <h2>Parameters</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Name"><code>symbol</code><small>path · required</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Trading symbol. URL-encode bond symbols.</td></tr>
-<tr><td data-label="Name"><code>year</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Financial year, 1990–2100. Omit <code>quarter</code> for all quarters of that year. <small>Scope · <code>financials:read</code></small></td></tr>
-<tr><td data-label="Name"><code>quarter</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Financial quarter, 1–4. Use 4 for annual statements. Omit <code>year</code> for the same quarter across years. <small>Scope · <code>financials:read</code></small></td></tr>
-<tr><td data-label="Name"><code>published_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Reports published on or before this date, <code>YYYY-MM-DD</code>. <small>Scope · <code>financials:read</code></small></td></tr>
-<tr><td data-label="Name"><code>observed_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Data as of this time. Date or time, ISO 8601. A date alone means the end of that day, UTC. Omit for the latest data. <small>Scope · <code>financials:read</code></small></td></tr></tbody></table></div>
+<tr><td data-label="Name"><code>year</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Financial year, 1990–2100. Omit <code>quarter</code> for all quarters of that year. <small>Scope (other securities) · <code>financials:read</code></small></td></tr>
+<tr><td data-label="Name"><code>quarter</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Financial quarter, 1–4. Use 4 for annual statements. Omit <code>year</code> for the same quarter across years. <small>Scope (other securities) · <code>financials:read</code></small></td></tr>
+<tr><td data-label="Name"><code>published_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Reports published on or before this date, <code>YYYY-MM-DD</code>. <small>Scope (other securities) · <code>financials:read</code></small></td></tr>
+<tr><td data-label="Name"><code>observed_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Data as of this time. Date or time, ISO 8601. A date alone means the end of that day, UTC. Omit for the latest data. <small>Scope (other securities) · <code>financials:read</code></small></td></tr></tbody></table></div>
  <h2 id="response">Response</h2>
  <p class="api-abridged">Abridged.</p><div class="api-json"><pre class="doc-code" tabindex="0"><code>{
   &quot;data&quot;: {
@@ -40,7 +39,7 @@
           &quot;sha256&quot;: &quot;a906056690f502591608fab7200d67acb151ffedbb34baa240cf68dc69ca1cc8&quot;,
           &quot;source_url&quot;: &quot;https://issuers.mse.mn/uploads/finance_reports/90_finance_report_xls_6a680eea2ff37.xlsx&quot;
         },
-        &quot;content_first_observed_at&quot;: &quot;2026-10-19T08:48:30Z&quot;,
+        &quot;content_first_observed_at&quot;: &quot;2027-01-01T06:36:33Z&quot;,
         &quot;statements&quot;: [
           {
             &quot;sheet&quot;: &quot;BS&quot;,
@@ -393,11 +392,11 @@
       }
     ],
     &quot;sources&quot;: [&quot;mse.companyFinanceAllData&quot;],
-    &quot;captured_at&quot;: &quot;2026-12-30T08:47:06Z&quot;
+    &quot;captured_at&quot;: &quot;2027-01-01T11:23:56Z&quot;
   },
-  &quot;api_version&quot;: &quot;7.3.0&quot;,
-  &quot;generated_at&quot;: &quot;2026-12-30T14:09:41Z&quot;,
-  &quot;request_id&quot;: &quot;f00a2081-2d02-482d-a8d0-316ddbc7a860&quot;,
+  &quot;api_version&quot;: &quot;7.11.0&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T12:54:53Z&quot;,
+  &quot;request_id&quot;: &quot;44268834-0aa5-475e-ac13-1c47cd608bb1&quot;,
   &quot;endpoint&quot;: &quot;/v1/companies/{symbol}/financial-statements&quot;,
   &quot;params&quot;: {
     &quot;symbol&quot;: &quot;APU&quot;,
@@ -406,7 +405,7 @@
     &quot;published_by&quot;: null,
     &quot;observed_by&quot;: null
   },
-  &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
+  &quot;access&quot;: { &quot;tier&quot;: &quot;public&quot; }
 }</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Field"><code>data.<wbr>financial_statements[].<wbr>year</code><small>integer</small></td> <td data-label="Meaning">Financial year.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>financial_statements[].<wbr>quarter</code><small>integer</small></td> <td data-label="Meaning">Financial quarter, 1–4.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>financial_statements[].<wbr>published_date</code><small>string | null</small></td> <td data-label="Meaning">Publication date.</td></tr>
@@ -439,4 +438,4 @@
 <li><a href="/en/docs/guides/mcp/">MCP</a></li></ul></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>
+ <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/stock-market-data-api/">Stock market data API</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

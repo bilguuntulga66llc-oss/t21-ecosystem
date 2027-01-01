@@ -18,16 +18,17 @@
 <h2>Scope</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Scope</th><th scope="col">Хамрах өгөгдөл</th></tr></thead><tbody>
 <tr><td data-label="Scope"><code>open:read</code></td><td data-label="Хамрах өгөгдөл">Open түвшний өгөгдөл. Бүх бүртгэлд олгоно.</td></tr>
-<tr><td data-label="Scope"><code>reference:read</code></td><td data-label="Хамрах өгөгдөл">Үнэт цаас, таних код, компанийн танилцуулга</td></tr>
+<tr><td data-label="Scope"><code>reference:read</code></td><td data-label="Хамрах өгөгдөл">Үнэт цаас, таних код, компанийн танилцуулга, бодлогын хүү</td></tr>
 <tr><td data-label="Scope"><code>market:read</code></td><td data-label="Хамрах өгөгдөл">Ханш, арилжааны түүх, багцын арилжаа, индекс, эрсдэлийн хэмжүүр, нийт өгөөж</td></tr>
 <tr><td data-label="Scope"><code>financials:read</code></td><td data-label="Хамрах өгөгдөл">Санхүүгийн тайлан, улирлын хураангуй</td></tr>
 <tr><td data-label="Scope"><code>ownership:read</code></td><td data-label="Хамрах өгөгдөл">Хувьцаа эзэмшигч, төлөөлөн удирдах зөвлөл, гүйцэтгэх удирдлага</td></tr>
-<tr><td data-label="Scope"><code>analytics:read</code></td><td data-label="Хамрах өгөгдөл">Санхүүгийн харьцаа, үнэлгээ, тайлангийн тулгалт, эзэмшлийн төвлөрөл, ханшийн түүхийн шалгалт, мэдлэгийн граф</td></tr>
+<tr><td data-label="Scope"><code>analytics:read</code></td><td data-label="Хамрах өгөгдөл">Санхүүгийн харьцаа, үнэлгээ, эзэмшлийн төвлөрөл, ханшийн түүхийн шалгалт, мэдлэгийн граф</td></tr>
 <tr><td data-label="Scope"><code>disclosures:read</code></td><td data-label="Хамрах өгөгдөл">Мэдэгдэл, ногдол ашиг, компанийн үйл явдал</td></tr>
 <tr><td data-label="Scope"><code>files:read</code></td><td data-label="Хамрах өгөгдөл">Өгөгдлийн багцын бүтэн файл</td></tr>
 </tbody></table></div>
 <p>Нэмэлт scope авах хүсэлтийг Developer <span class="whole">Platform-оор</span> илгээнэ. Хүсэлт зөвшөөрөгдсөний дараа тухайн <span class="whole">scope-той</span> шинэ түлхүүр үүсгэнэ.</p>
 <h2>Хандалтын түвшин</h2>
+<p><span class="whole">APU-д</span> API түлхүүр шаардахгүй. Үнэлгээний тооцооллын эх өгөгдөлд <code>analytics:read</code> scope шаардлагатай.</p>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Өгөгдөл</th><th scope="col">Open</th><th scope="col">Pro, Enterprise</th></tr></thead><tbody>
 <tr><td data-label="Өгөгдөл">Үнэт цаас, компанийн танилцуулга, зах зээлийн үнэлгээ, мэдэгдэл, хувьцаа эзэмшигчдийн хурал, шийдвэр</td><td data-label="Open">Бүгд</td><td data-label="Pro, Enterprise">Бүгд</td></tr>
 <tr><td data-label="Өгөгдөл">Өдрийн ханш, өдрийн доторх ханш, арилжааны түүх, багцын арилжаа, индекс, ногдол ашиг</td><td data-label="Open">Сүүлийн 90 хоног</td><td data-label="Pro, Enterprise">Бүтэн түүх</td></tr>
@@ -35,10 +36,10 @@
 <tr><td data-label="Өгөгдөл">Хувьцаа эзэмшигч, засаглал</td><td data-label="Open">Одоогийн мэдээлэл</td><td data-label="Pro, Enterprise">Бүтэн түүх</td></tr>
 <tr><td data-label="Өгөгдөл">Албан ёсны статистик</td><td data-label="Open">Бүгд</td><td data-label="Pro, Enterprise">Бүгд</td></tr>
 <tr><td data-label="Өгөгдөл">Өгөгдлийн файл</td><td data-label="Open">Файл бүрд 100 хүртэлх мөр</td><td data-label="Pro, Enterprise">Бүтэн түүх</td></tr>
-<tr><td data-label="Өгөгдөл">Санхүүгийн харьцаа, үнэлгээний түүх, нийт өгөөж, эрсдэлийн хэмжүүр, эзэмшлийн төвлөрөл, тайлангийн тулгалт</td><td data-label="Open">Багтаагүй</td><td data-label="Pro, Enterprise">Бүгд</td></tr>
-<tr><td data-label="Өгөгдөл">MCP</td><td data-label="Open">Албан ёсны статистик, өгөгдлийн багцын жагсаалт</td><td data-label="Pro, Enterprise">Бүх хэрэгсэл</td></tr>
+<tr><td data-label="Өгөгдөл">Санхүүгийн харьцаа, үнэлгээний түүх, нийт өгөөж, эрсдэлийн хэмжүүр, эзэмшлийн төвлөрөл</td><td data-label="Open">Багтаагүй</td><td data-label="Pro, Enterprise">Бүгд</td></tr>
+<tr><td data-label="Өгөгдөл">MCP</td><td data-label="Open">APU, албан ёсны статистик, өгөгдлийн багцын жагсаалт</td><td data-label="Pro, Enterprise">Бүх хэрэгсэл</td></tr>
 </tbody></table></div>
-<p>Open түвшинд сүүлийн 90 хоногоос өмнөх огноо хүсвэл HTTP 403, <code>outside_open_access</code> алдаа буцаана. <a href="/pricing/">Үнэ</a></p>
+<p>Бусад үнэт цаасны хувьд Open түвшинд сүүлийн 90 хоногоос өмнөх огноо хүсвэл HTTP 403, <code>outside_open_access</code> алдаа буцаана. <a href="/pricing/">Үнэ</a></p>
 <p>Хуваалтад тохируулсан ханш авахад <code>market:read</code> scope шаардлагатай. <code>ownership:read</code> <span class="whole">scope-той</span> түлхүүрээр <code>shareholders</code> хүсэлт илгээвэл хариунд эрэмбэ, төвлөрлийн үзүүлэлт багтана.</p>
 <p>Компанийн үйл явдлаас зөвхөн ногдол ашигт Open түвшний 90 хоногийн хязгаар үйлчилнэ. <code>paid_from</code> талбарт <code>disclosures:read</code> scope шаардлагатай. Open түвшинд <code>null</code> буцаана.</p>
 <h2>Хариун дахь <code>access</code></h2>
@@ -63,7 +64,7 @@
 <li>Үйлчилгээний төлөв: <code>GET /v1/system/health</code></li>
 </ul>
 <h2>Хүсэлтийн хязгаар</h2>
-<p>Минутын хязгаарыг бүрэн хандалтад project бүрээр, Open түвшинд бүртгэл бүрээр, API түлхүүр шаардахгүй хүсэлтэд IP хаяг бүрээр тооцно.</p>
+<p>Минутад илгээх хүсэлт: <span class="whole">APU-ийн</span> өгөгдөлд түлхүүргүй бол IP хаяг бүрд 10, Open түвшинд бүртгэл бүрд 30, Pro, Enterprise түвшинд project бүрд 120.</p>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Header</th><th scope="col">Утга</th></tr></thead><tbody>
 <tr><td data-label="Header"><code>X-RateLimit-Limit</code></td><td data-label="Утга">Минутад илгээх хүсэлтийн дээд тоо</td></tr>
 <tr><td data-label="Header"><code>X-RateLimit-Remaining</code></td><td data-label="Утга">Тухайн минутад үлдсэн хүсэлтийн тоо</td></tr>
@@ -78,4 +79,4 @@
 <p>Хариунд <code>access_token</code>, <code>token_type</code>, <code>expires_in</code>, <code>scopes</code> багтана. <span class="whole">Token-ийг</span> API түлхүүртэй ижил <span class="whole">header-ээр</span> илгээнэ. Token нь PASETO <code>v4.public</code> (Ed25519) хэлбэртэй.</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>
+ <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/stock-market-data-api/">Хувьцааны өгөгдлийн API</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

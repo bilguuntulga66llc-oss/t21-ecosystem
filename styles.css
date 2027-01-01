@@ -86,14 +86,14 @@ a[href^="https:"]>span[aria-hidden="true"]::after{width:15px;border-top:1.5px so
 @media(min-width:901px){.plans{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:1200px){.plans{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(min-width:901px){@supports(grid-template-rows:subgrid){
-.plans:not(:has(li:nth-child(7))){grid-template-rows:repeat(18,auto);row-gap:0}
-.plans:not(:has(li:nth-child(7))) .plan{display:grid;grid-row:1/10;grid-template-rows:subgrid;grid-template-columns:minmax(0,1fr)}
-.plans:not(:has(li:nth-child(7))) .plan:nth-child(n+3){grid-row:10/-1;margin-top:16px}
-.plans:not(:has(li:nth-child(7))) .plan ul{display:grid;grid-row:4/-1;grid-template-rows:subgrid}
+.plans:not(:has(li:nth-child(8))){grid-template-rows:repeat(20,auto);row-gap:0}
+.plans:not(:has(li:nth-child(8))) .plan{display:grid;grid-row:1/11;grid-template-rows:subgrid;grid-template-columns:minmax(0,1fr)}
+.plans:not(:has(li:nth-child(8))) .plan:nth-child(n+3){grid-row:11/-1;margin-top:16px}
+.plans:not(:has(li:nth-child(8))) .plan ul{display:grid;grid-row:4/-1;grid-template-rows:subgrid}
 }}
 @media(min-width:1200px){@supports(grid-template-rows:subgrid){
-.plans:not(:has(li:nth-child(7))){grid-template-rows:repeat(9,auto)}
-.plans:not(:has(li:nth-child(7))) .plan:nth-child(n){grid-row:1/-1;margin-top:0}
+.plans:not(:has(li:nth-child(8))){grid-template-rows:repeat(10,auto)}
+.plans:not(:has(li:nth-child(8))) .plan:nth-child(n){grid-row:1/-1;margin-top:0}
 }}
 .docs-article .release-note{padding:24px 0;max-width:66ch}
 .release-note+.release-note{border-top:1px solid var(--line)}

@@ -11,10 +11,9 @@
   <div class="api-operation">
  <p class="api-method"><code>GET <wbr>/v1<wbr>/dividends</code></p>
  <p>Dividend per share and the source paragraph from Mongolian company announcements.</p>
- <p class="api-access"><span>Open · <code>open:read</code> · last 90 days</span> <span><a href="/en/docs/access/">Pro and Enterprise</a> · <code>disclosures:read</code></span></p>
+ <p class="api-access"><span>No API key required for APU.</span> <span>Other securities</span> <span>Open · <code>open:read</code> · last 90 days</span> <span><a href="/en/docs/access/">Pro and Enterprise</a> · <code>disclosures:read</code></span></p>
  <h2>Request</h2>
- <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/dividends?symbols=APU&amp;limit=5&quot; \
-  -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
+ <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/dividends?symbols=APU&amp;limit=5&quot;</code></pre>
  <h2>Parameters</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Name"><code>published_from</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">First publication date to include, <code>YYYY-MM-DD</code>.</td></tr>
 <tr><td data-label="Name"><code>observed_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Data as of this time. Date or time, ISO 8601. A date alone means the end of that day, UTC. Omit for the latest data.</td></tr>
 <tr><td data-label="Name"><code>symbols</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Comma-separated symbols. Omit for all companies.</td></tr>
@@ -39,7 +38,7 @@
         &quot;title_names_dividend&quot;: true,
         &quot;per_share&quot;: 80,
         &quot;evidence&quot;: &quot;\&quot;АПУ\&quot; ХК нь Компанийн тухай хуулийн 46 зүйл, “АПУ” ХК-ийн ногдол ашгийн бодлогын 02 дугаар зүйлийн 2.4 дэх заалт, Компанийн Төлөөлөн удирдах зөвлөлийн 2026 оны 08 сарын 18-ны өдрийн дугаар 26/10 тоот тогтоолын дагуу 2026 оны эхний хагас жилийн санхүүгийн үр дүнг харгалзан, хувьцаа эзэмшигчдийн нэгж хувьцаанд 80 (ная) төгрөг, нийт 85,134,524,240 (наян таван тэрбум нэг зуун гучин дөрвөн сая таван зуун хорин дөрвөн мянга хоёр зуун дөчин) төгрөгийн ногдол ашиг хуваарилахаар мэдэгдлээ.&quot;,
-        &quot;captured_at&quot;: &quot;2026-12-30T05:44:09Z&quot;,
+        &quot;captured_at&quot;: &quot;2027-01-01T05:44:14Z&quot;,
         &quot;content_first_observed_at&quot;: &quot;2026-10-03T20:34:49Z&quot;,
         &quot;still_listed&quot;: true,
         &quot;source&quot;: {
@@ -48,7 +47,7 @@
         },
         &quot;latest_attempt&quot;: {
           &quot;status&quot;: &quot;ok&quot;,
-          &quot;observed_at&quot;: &quot;2026-12-30T05:44:09Z&quot;,
+          &quot;observed_at&quot;: &quot;2027-01-01T05:44:14Z&quot;,
           &quot;error_code&quot;: &quot;&quot;
         }
       },
@@ -61,7 +60,7 @@
         &quot;title_names_dividend&quot;: true,
         &quot;per_share&quot;: 65,
         &quot;evidence&quot;: &quot;Нэгж хувьцаанд 65 (жаран таван) төгрөгийн ногдол ашгийг олгох бөгөөд ногдол ашиг авах эрхтэй хувьцаа эзэмшигчдийн жагсаалт гаргах бүртгэлийн өдрийг 2025 оны 08-р сарын 18-ны өдрөөр тогтоож, ногдол ашгийг 2026 оны 02 дугаар сарын 10-ны өдрийн дотор хувьцаа эзэмшигчдийн дансанд байршуулах шийдвэр гаргасан байна.&quot;,
-        &quot;captured_at&quot;: &quot;2026-12-30T05:44:09Z&quot;,
+        &quot;captured_at&quot;: &quot;2027-01-01T05:44:14Z&quot;,
         &quot;content_first_observed_at&quot;: &quot;2026-10-03T20:34:49Z&quot;,
         &quot;still_listed&quot;: true,
         &quot;source&quot;: {
@@ -70,7 +69,7 @@
         },
         &quot;latest_attempt&quot;: {
           &quot;status&quot;: &quot;ok&quot;,
-          &quot;observed_at&quot;: &quot;2026-12-30T05:44:09Z&quot;,
+          &quot;observed_at&quot;: &quot;2027-01-01T05:44:14Z&quot;,
           &quot;error_code&quot;: &quot;&quot;
         }
       }
@@ -79,11 +78,11 @@
     &quot;currency&quot;: &quot;MNT&quot;,
     &quot;has_more&quot;: true,
     &quot;next_cursor&quot;: &quot;W1siMjAyNC0wOC0wOCIsIkFQVSIsImFubl83OGZiZDQxYTg1Mzk4MWMzIl0sMSwiZTRjZjY4NWRlMDRlNmJkOCJd&quot;,
-    &quot;captured_at&quot;: &quot;2026-12-30T05:44:09Z&quot;
+    &quot;captured_at&quot;: &quot;2027-01-01T05:44:14Z&quot;
   },
-  &quot;api_version&quot;: &quot;7.3.0&quot;,
-  &quot;generated_at&quot;: &quot;2026-12-30T14:09:47Z&quot;,
-  &quot;request_id&quot;: &quot;5fbf24b2-157b-4267-9910-392204d48d97&quot;,
+  &quot;api_version&quot;: &quot;7.11.0&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T12:55:56Z&quot;,
+  &quot;request_id&quot;: &quot;3f01ecfe-1c96-4409-a8a9-26b33f37ff52&quot;,
   &quot;endpoint&quot;: &quot;/v1/dividends&quot;,
   &quot;params&quot;: {
     &quot;published_from&quot;: null,
@@ -92,7 +91,7 @@
     &quot;limit&quot;: 5,
     &quot;cursor&quot;: null
   },
-  &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
+  &quot;access&quot;: { &quot;tier&quot;: &quot;public&quot; }
 }</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Field"><code>data.<wbr>dividends[].<wbr>published_date</code><small>string</small></td> <td data-label="Meaning">Publication date.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>dividends[].<wbr>per_share</code><small>number</small></td> <td data-label="Meaning">Tugrik per share.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>dividends[].<wbr>evidence</code><small>string</small></td> <td data-label="Meaning">Paragraph stating the amount, in Mongolian.</td></tr>
@@ -114,4 +113,4 @@
 <li><a href="/en/docs/guides/mcp/">MCP</a></li></ul></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>
+ <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/stock-market-data-api/">Stock market data API</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

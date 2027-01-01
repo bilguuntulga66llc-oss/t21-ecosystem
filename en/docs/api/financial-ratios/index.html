@@ -11,10 +11,9 @@
   <div class="api-operation">
  <p class="api-method"><code>GET <wbr>/v1<wbr>/companies<wbr>/{symbol}<wbr>/financial-ratios</code></p>
  <p>Annual ROE, margins, leverage, liquidity, and growth of Mongolian companies, with P/E and P/B at the latest price.</p>
- <p class="api-access"><a href="/en/docs/access/">Pro and Enterprise</a> · <code>analytics:read</code></p>
+ <p class="api-access"><span>No API key required for APU.</span> <span>Other securities</span> <a href="/en/docs/access/">Pro and Enterprise</a> · <code>analytics:read</code></p>
  <h2>Request</h2>
- <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/companies/APU/financial-ratios&quot; \
-  -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
+ <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/companies/APU/financial-ratios&quot;</code></pre>
  <h2>Parameters</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Name"><code>symbol</code><small>path · required</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Trading symbol. URL-encode bond symbols.</td></tr>
 <tr><td data-label="Name"><code>observed_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Data as of this time. Date or time, ISO 8601. A date alone means the end of that day, UTC. Omit for the latest data.</td></tr></tbody></table></div>
  <h2 id="response">Response</h2>
@@ -27,13 +26,13 @@
     &quot;valuation&quot;: {
       &quot;fiscal_year&quot;: 2025,
       &quot;market&quot;: {
-        &quot;date&quot;: &quot;2026-12-30&quot;,
+        &quot;date&quot;: &quot;2026-12-31&quot;,
         &quot;close&quot;: 1079,
         &quot;shares_outstanding&quot;: 1064181553,
         &quot;market_cap&quot;: 1148251895687,
         &quot;source&quot;: {
-          &quot;content_sha256&quot;: &quot;d3ed038acf74c8e04c9c1032fd3ac8bc42d279a1c72122ab06f24259fb05c6b8&quot;,
-          &quot;first_observed_at&quot;: &quot;2026-12-30T05:30:10Z&quot;
+          &quot;content_sha256&quot;: &quot;1f36a1e456da337954ae32aa82bef91196d00c42749b3e067d29ff4efce6a1cc&quot;,
+          &quot;first_observed_at&quot;: &quot;2026-12-31T05:30:11Z&quot;
         }
       },
       &quot;measures&quot;: {
@@ -47,12 +46,12 @@
       &quot;nulls&quot;: {}
     },
     &quot;valuation_ttm&quot;: {
-      &quot;date&quot;: &quot;2026-12-30&quot;,
+      &quot;date&quot;: &quot;2026-12-31&quot;,
       &quot;close&quot;: 1079,
       &quot;close_from&quot;: &quot;end_of_session_record&quot;,
       &quot;shares&quot;: 1064181553,
       &quot;shares_source&quot;: &quot;session_record&quot;,
-      &quot;shares_as_of&quot;: &quot;2026-12-30&quot;,
+      &quot;shares_as_of&quot;: &quot;2026-12-31&quot;,
       &quot;market_cap&quot;: 1148251895687,
       &quot;measures&quot;: {
         &quot;pe&quot;: 5.2477323260007775,
@@ -63,8 +62,8 @@
       },
       &quot;nulls&quot;: {},
       &quot;source&quot;: {
-        &quot;content_sha256&quot;: &quot;d3ed038acf74c8e04c9c1032fd3ac8bc42d279a1c72122ab06f24259fb05c6b8&quot;,
-        &quot;first_observed_at&quot;: &quot;2026-12-30T05:30:10Z&quot;
+        &quot;content_sha256&quot;: &quot;1f36a1e456da337954ae32aa82bef91196d00c42749b3e067d29ff4efce6a1cc&quot;,
+        &quot;first_observed_at&quot;: &quot;2026-12-31T05:30:11Z&quot;
       },
       &quot;earnings&quot;: {
         &quot;basis&quot;: &quot;trailing_twelve_months&quot;,
@@ -76,41 +75,41 @@
             &quot;year&quot;: 2025,
             &quot;quarter&quot;: 4,
             &quot;published_date&quot;: &quot;2026-02-28&quot;,
-            &quot;recorded_at&quot;: &quot;2026-12-27T11:28:21Z&quot;,
+            &quot;recorded_at&quot;: &quot;2027-01-01T06:53:46Z&quot;,
             &quot;source&quot;: {
               &quot;file_sha256&quot;: &quot;085ebb17773d3a255203a2e8be87c9c5beac3aedd8fe0ad5f7a952b333abf0be&quot;,
               &quot;file_format&quot;: &quot;xlsx&quot;,
-              &quot;content_sha256&quot;: &quot;ddbd7541903e02b415e6abfc203b38ccb99eb510423e242097b98eb26152ef42&quot;,
-              &quot;items_sha256&quot;: &quot;c647238dd680e9c45df40940f82fddf2c7d47d72dbffa194ec2a092f4e3d23d0&quot;
+              &quot;content_sha256&quot;: &quot;e2c7b7a2ffa04789338f968565fb626be5fc47d76e3048e16f2a3399e1c48a9f&quot;,
+              &quot;items_sha256&quot;: &quot;7fdb43bedeb21988eab04ea3d16e8606085b48ffbe1989264e40f4cdb5781d74&quot;
             }
           },
           {
             &quot;year&quot;: 2026,
             &quot;quarter&quot;: 2,
             &quot;published_date&quot;: &quot;2026-07-28&quot;,
-            &quot;recorded_at&quot;: &quot;2026-12-27T11:28:21Z&quot;,
+            &quot;recorded_at&quot;: &quot;2027-01-01T06:53:46Z&quot;,
             &quot;source&quot;: {
               &quot;file_sha256&quot;: &quot;a906056690f502591608fab7200d67acb151ffedbb34baa240cf68dc69ca1cc8&quot;,
               &quot;file_format&quot;: &quot;xlsx&quot;,
-              &quot;content_sha256&quot;: &quot;4afbd6b6cb17ee568d655204840a350425fe8e1e29b1383d7721f4959de2150b&quot;,
-              &quot;items_sha256&quot;: &quot;1f6824e8d3034755bc4390ddba80b8a3d998c162b99b2ff9587f85f57ccf69e9&quot;
+              &quot;content_sha256&quot;: &quot;15d1acd5a2d9a109c8948344ac8774461c315120858081b9daa755ec9e6de616&quot;,
+              &quot;items_sha256&quot;: &quot;5daaeb659406763882c7ffa2fb69189fa321aad77d63b3da6d2ec4fd2e23e561&quot;
             }
           },
           {
             &quot;year&quot;: 2025,
             &quot;quarter&quot;: 2,
             &quot;published_date&quot;: &quot;2025-07-21&quot;,
-            &quot;recorded_at&quot;: &quot;2026-12-27T11:28:20Z&quot;,
+            &quot;recorded_at&quot;: &quot;2027-01-01T11:24:21Z&quot;,
             &quot;source&quot;: {
               &quot;file_sha256&quot;: &quot;ee74c0c5b51217106bf693319d8cfcde6358643b9288a6504098d87dae9e1d8a&quot;,
               &quot;file_format&quot;: &quot;xls&quot;,
-              &quot;content_sha256&quot;: &quot;f7baaab69254a77af1a8c436a8b4aa3a2c3b00759b9b7ecd0280a7831b893ef6&quot;,
-              &quot;items_sha256&quot;: &quot;98bf30ba2a2edd388bb8bb453e1dd9b28e293e92f58349fa3bbd08d38bbec824&quot;
+              &quot;content_sha256&quot;: &quot;1e2b51b849b032547e0d493273d0443e4ed0c15bae6a24f6fc3cd9ee1bba5d18&quot;,
+              &quot;items_sha256&quot;: &quot;b9d7395db243718185092a08e3cf75acc7b37d721c237c764ec44b3600d66220&quot;
             }
           }
         ],
         &quot;available_from&quot;: &quot;2026-07-28&quot;,
-        &quot;recorded_at&quot;: &quot;2026-12-27T11:28:21Z&quot;
+        &quot;recorded_at&quot;: &quot;2027-01-01T11:24:21Z&quot;
       },
       &quot;balance&quot;: {
         &quot;as_of&quot;: &quot;2026-06-30&quot;,
@@ -120,12 +119,12 @@
           &quot;year&quot;: 2026,
           &quot;quarter&quot;: 2,
           &quot;published_date&quot;: &quot;2026-07-28&quot;,
-          &quot;recorded_at&quot;: &quot;2026-12-27T11:28:21Z&quot;,
+          &quot;recorded_at&quot;: &quot;2027-01-01T06:53:46Z&quot;,
           &quot;source&quot;: {
             &quot;file_sha256&quot;: &quot;a906056690f502591608fab7200d67acb151ffedbb34baa240cf68dc69ca1cc8&quot;,
             &quot;file_format&quot;: &quot;xlsx&quot;,
-            &quot;content_sha256&quot;: &quot;4afbd6b6cb17ee568d655204840a350425fe8e1e29b1383d7721f4959de2150b&quot;,
-            &quot;items_sha256&quot;: &quot;1f6824e8d3034755bc4390ddba80b8a3d998c162b99b2ff9587f85f57ccf69e9&quot;
+            &quot;content_sha256&quot;: &quot;15d1acd5a2d9a109c8948344ac8774461c315120858081b9daa755ec9e6de616&quot;,
+            &quot;items_sha256&quot;: &quot;5daaeb659406763882c7ffa2fb69189fa321aad77d63b3da6d2ec4fd2e23e561&quot;
           }
         },
         &quot;available_from&quot;: &quot;2026-07-28&quot;
@@ -139,8 +138,8 @@
         &quot;source&quot;: {
           &quot;file_sha256&quot;: &quot;085ebb17773d3a255203a2e8be87c9c5beac3aedd8fe0ad5f7a952b333abf0be&quot;,
           &quot;file_format&quot;: &quot;xlsx&quot;,
-          &quot;content_sha256&quot;: &quot;ddbd7541903e02b415e6abfc203b38ccb99eb510423e242097b98eb26152ef42&quot;,
-          &quot;items_sha256&quot;: &quot;c647238dd680e9c45df40940f82fddf2c7d47d72dbffa194ec2a092f4e3d23d0&quot;
+          &quot;content_sha256&quot;: &quot;e2c7b7a2ffa04789338f968565fb626be5fc47d76e3048e16f2a3399e1c48a9f&quot;,
+          &quot;items_sha256&quot;: &quot;7fdb43bedeb21988eab04ea3d16e8606085b48ffbe1989264e40f4cdb5781d74&quot;
         },
         &quot;unit_stated&quot;: true,
         &quot;units_as_stated&quot;: {
@@ -255,18 +254,19 @@
           &quot;roa_average_assets&quot;: 0.19599988397746443
         },
         &quot;nulls&quot;: {},
-        &quot;content_first_observed_at&quot;: &quot;2026-12-27T11:28:21Z&quot;
+        &quot;content_first_observed_at&quot;: &quot;2027-01-01T06:53:46Z&quot;
       }
     ],
-    &quot;captured_at&quot;: &quot;2026-12-30T05:30:10Z&quot;
+    &quot;captured_at&quot;: &quot;2027-01-01T05:30:12Z&quot;
   },
-  &quot;api_version&quot;: &quot;7.3.0&quot;,
-  &quot;generated_at&quot;: &quot;2026-12-30T14:09:42Z&quot;,
-  &quot;request_id&quot;: &quot;30638b9c-a653-4b22-9ad2-4bb7e108529f&quot;,
+  &quot;api_version&quot;: &quot;7.11.0&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T12:55:12Z&quot;,
+  &quot;request_id&quot;: &quot;48bee7ae-1618-49aa-9160-d03ee578f0e9&quot;,
   &quot;endpoint&quot;: &quot;/v1/companies/{symbol}/financial-ratios&quot;,
   &quot;params&quot;: { &quot;symbol&quot;: &quot;APU&quot;, &quot;observed_by&quot;: null },
-  &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
-}</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Field"><code>data.<wbr>fiscal_years[].<wbr>figures</code><small>object</small></td> <td data-label="Meaning">Figures used in the calculations. In tugrik when <code>unit_stated</code> is <code>true</code>.</td></tr>
+  &quot;access&quot;: { &quot;tier&quot;: &quot;public&quot; }
+}</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Field"><code>data.<wbr>fiscal_years[].<wbr>available_from</code><small>string | null</small></td> <td data-label="Meaning">First date the figures were publicly available.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>fiscal_years[].<wbr>figures</code><small>object</small></td> <td data-label="Meaning">Figures used in the calculations. In tugrik when <code>unit_stated</code> is <code>true</code>.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>fiscal_years[].<wbr>cells</code><small>object</small></td> <td data-label="Meaning">Sheet, cell, and line item behind each figure.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>fiscal_years[].<wbr>measures</code><small>object</small></td> <td data-label="Meaning">Ratios and growth as fractions. <code>roe</code> divides net profit by year-end equity.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>fiscal_years[].<wbr>nulls</code><small>object</small></td> <td data-label="Meaning">Reason for each null measure.</td></tr>
@@ -286,4 +286,4 @@
 <li><a href="/en/docs/guides/mcp/">MCP</a></li></ul></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>
+ <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/stock-market-data-api/">Stock market data API</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

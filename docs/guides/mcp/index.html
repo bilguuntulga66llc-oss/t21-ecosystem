@@ -10,7 +10,7 @@
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Байршил"><a href="/docs/">Баримт бичиг</a> <span aria-hidden="true">/</span> Заавар <span aria-hidden="true">/</span> <span aria-current="page"><span class="whole">MCP-ээр</span> холбох</span></nav><div class="docs-title"><h1><span class="whole">MCP-ээр</span> холбох</h1></div>
   <h2>Серверийн хаяг</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Хаяг</th><th scope="col">Transport</th><th scope="col">Өгөгдөл</th><th scope="col">API түлхүүр</th></tr></thead><tbody>
-<tr><td data-label="Хаяг"><code>https://mcp.t21.one/mcp</code></td><td data-label="Transport">Streamable HTTP</td><td data-label="Өгөгдөл">Үндэсний статистикийн хорооны хүснэгт, өгөгдлийн багцын жагсаалт</td><td data-label="API түлхүүр">Шаардахгүй</td></tr>
+<tr><td data-label="Хаяг"><code>https://mcp.t21.one/mcp</code></td><td data-label="Transport">Streamable HTTP</td><td data-label="Өгөгдөл">APU, Үндэсний статистикийн хорооны хүснэгт, өгөгдлийн багцын жагсаалт</td><td data-label="API түлхүүр">Шаардахгүй</td></tr>
 <tr><td data-label="Хаяг"><code>https://mcp.t21.one/mcp/authenticated</code></td><td data-label="Transport">Streamable HTTP</td><td data-label="Өгөгдөл">Үнэт цаас, ханш, санхүүгийн тайлан, үнэлгээ, хувьцаа эзэмшигч, мэдэгдэл, ногдол ашиг</td><td data-label="API түлхүүр">Шаардлагатай</td></tr>
 <tr><td data-label="Хаяг"><code>https://mcp.t21.one/sse</code></td><td data-label="Transport">SSE</td><td data-label="Өгөгдөл">Үнэт цаас, ханш, санхүүгийн тайлан, үнэлгээ, хувьцаа эзэмшигч, мэдэгдэл, ногдол ашиг</td><td data-label="API түлхүүр">Шаардлагатай</td></tr>
 </tbody></table></div>
@@ -26,10 +26,22 @@
   }
 }</code></pre>
 <h3>Хэрэгсэл</h3>
+<p>Үнэт цаасны код · <code>symbol=APU</code></p>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Нэр</th><th scope="col">Буцаах өгөгдөл</th></tr></thead><tbody>
 <tr><td data-label="Нэр"><code>list_datasets</code></td><td data-label="Буцаах өгөгдөл">Өгөгдлийн багцын жагсаалт</td></tr>
 <tr><td data-label="Нэр"><code>list_macro_tables</code></td><td data-label="Буцаах өгөгдөл">Үндэсний статистикийн хорооны хүснэгтийн жагсаалт</td></tr>
 <tr><td data-label="Нэр"><code>get_macro_statistics</code></td><td data-label="Буцаах өгөгдөл">Хүснэгтийн утга</td></tr>
+<tr><td data-label="Нэр"><code>get_security</code></td><td data-label="Буцаах өгөгдөл">Үнэт цаасны мэдээлэл, сүүлийн ханш</td></tr>
+<tr><td data-label="Нэр"><code>get_company</code></td><td data-label="Буцаах өгөгдөл">Компанийн танилцуулга</td></tr>
+<tr><td data-label="Нэр"><code>get_price_history</code></td><td data-label="Буцаах өгөгдөл">Үнэт цаасны өдрийн ханшийн түүх</td></tr>
+<tr><td data-label="Нэр"><code>get_financial_statements</code></td><td data-label="Буцаах өгөгдөл">Сонгосон үеийн тайлангийн мөр бүрийн дүн, тайлангийн жагсаалт</td></tr>
+<tr><td data-label="Нэр"><code>get_financial_ratios</code></td><td data-label="Буцаах өгөгдөл">Жилийн санхүүгийн харьцаа</td></tr>
+<tr><td data-label="Нэр"><code>get_valuation_history</code></td><td data-label="Буцаах өгөгдөл">Зах зээлийн үнэлгээ, P/E, P/<span class="whole">B-ийн</span> түүх</td></tr>
+<tr><td data-label="Нэр"><code>list_shareholders</code></td><td data-label="Буцаах өгөгдөл">Компанийн томоохон хувьцаа эзэмшигчид</td></tr>
+<tr><td data-label="Нэр"><code>list_dividends</code></td><td data-label="Буцаах өгөгдөл">Ногдол ашгийн бүртгэл</td></tr>
+<tr><td data-label="Нэр"><code>get_total_return</code></td><td data-label="Буцаах өгөгдөл">Ногдол ашиг орсон нийт өгөөж</td></tr>
+<tr><td data-label="Нэр"><code>get_risk_measures</code></td><td data-label="Буцаах өгөгдөл">Хэлбэлзэл, уналт, ханшийн өөрчлөлт</td></tr>
+<tr><td data-label="Нэр"><code>get_governance</code></td><td data-label="Буцаах өгөгдөл">Төлөөлөн удирдах зөвлөл, удирдлагын бүрэлдэхүүн</td></tr>
 </tbody></table></div>
 <h2>Хамгаалагдсан MCP</h2>
 <p><a href="/docs/access/">Pro эсвэл Enterprise</a> түвшний <a href="/docs/get-started/">API түлхүүр</a>.</p>
@@ -96,8 +108,11 @@ bearer_token_env_var = "T21_API_KEY"</code></pre>
 <tr><td data-label="Нэр"><code>get_valuation_history</code></td><td data-label="Буцаах өгөгдөл">Зах зээлийн үнэлгээ, P/E, P/<span class="whole">B-ийн</span> түүх</td><td data-label="Scope"><code>analytics:read</code></td></tr>
 <tr><td data-label="Нэр"><code>list_shareholders</code></td><td data-label="Буцаах өгөгдөл">Компанийн томоохон хувьцаа эзэмшигчид</td><td data-label="Scope"><code>ownership:read</code></td></tr>
 <tr><td data-label="Нэр"><code>list_dividends</code></td><td data-label="Буцаах өгөгдөл">Ногдол ашгийн бүртгэл</td><td data-label="Scope"><code>disclosures:read</code></td></tr>
+<tr><td data-label="Нэр"><code>get_total_return</code></td><td data-label="Буцаах өгөгдөл">Ногдол ашиг орсон нийт өгөөж</td><td data-label="Scope"><code>market:read</code></td></tr>
+<tr><td data-label="Нэр"><code>get_risk_measures</code></td><td data-label="Буцаах өгөгдөл">Хэлбэлзэл, уналт, ханшийн өөрчлөлт</td><td data-label="Scope"><code>market:read</code></td></tr>
+<tr><td data-label="Нэр"><code>get_governance</code></td><td data-label="Буцаах өгөгдөл">Төлөөлөн удирдах зөвлөл, удирдлагын бүрэлдэхүүн</td><td data-label="Scope"><code>ownership:read</code></td></tr>
 <tr><td data-label="Нэр"><code>list_disclosures</code></td><td data-label="Буцаах өгөгдөл">Компаниудын мэдэгдэл</td><td data-label="Scope"><code>disclosures:read</code></td></tr>
 </tbody></table></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>
+ <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/stock-market-data-api/">Хувьцааны өгөгдлийн API</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

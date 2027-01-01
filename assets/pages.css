@@ -1095,7 +1095,7 @@
   margin: 0;
   padding: 0;
 }
-.stock-series a:not(.text-link),
+.stock-series li,
 .stock-guide-content a {
   display: grid;
   align-items: baseline;
@@ -1106,8 +1106,23 @@
   color: var(--ink);
   text-decoration: none;
 }
-.stock-series li:first-child a {
+.stock-series li {
+  position: relative;
+}
+.stock-series li:first-child {
   border-top: 1px solid var(--line);
+}
+.stock-series li a {
+  text-decoration: none;
+}
+.stock-series strong a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+.stock-series code a {
+  position: relative;
+  padding-block: 8px;
 }
 .stock-series strong {
   font-size: clamp(18px, 1.44vw, 22px);
@@ -1129,7 +1144,7 @@
   font-size: 20px;
   color: var(--blue);
 }
-.stock-series li a:hover strong,
+.stock-series li a:hover,
 .stock-guide-content a:hover {
   color: var(--blue);
 }
@@ -1161,7 +1176,7 @@
   place-self: center;
 }
 @media (max-width: 1100px) {
-  .stock-series a:not(.text-link) {
+  .stock-series li {
     grid-template-columns: minmax(0, 38fr) minmax(0, 62fr) 20px;
     gap: 8px 20px;
   }
@@ -1204,7 +1219,7 @@
   .inner .stock-request .copy-code {
     padding: 0 16px;
   }
-  .stock-series a:not(.text-link) {
+  .stock-series li {
     grid-template-columns: minmax(0, 1fr) 20px;
     gap: 8px;
   }
@@ -1239,18 +1254,32 @@
 .inner .stock-response .code-block::before {
   content: none;
 }
+.inner .start-response pre.doc-code {
+  max-height: min(22rem, 45vh);
+  overflow-y: auto;
+}
+.stock-capture {
+  grid-area: 2/1/3/-1;
+  padding: 0 16px 6px 24px;
+  color: #b6caff;
+  font: 13px/1.5 var(--mono);
+}
+.inner .stock-response:has(.stock-capture:not([hidden])) pre.doc-code {
+  grid-row: 3;
+}
 .inner .stock-response pre.doc-code {
   max-height: min(22rem, 45vh);
   overflow-y: auto;
   scrollbar-color: #8799b5 transparent;
 }
 @media (max-width: 650px) {
+  .stock-capture,
   .inner .stock-request .stock-response h2 {
     padding-inline-start: 16px;
   }
 }
 
-.inner .api-operation .api-access span {
+.inner .api-operation .api-access > span {
   display: block;
 }
 .inner .api-operation .api-method code {

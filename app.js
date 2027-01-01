@@ -142,10 +142,23 @@ const stockPicker = document.querySelector('.stock-picker select');
 if (stockPicker) {
   const request = document.querySelector('#stock-sample span');
   const response = document.querySelector('#stock-response');
-  const priceRequest = request.textContent;
+  const heading = response.querySelector('h2');
+  const code = response.querySelector('code');
+  const firstRequest = request.textContent;
+  const capture = response.querySelector('.stock-capture');
+  const replies = new Map([[request.textContent, [heading.textContent, code.textContent]]]);
+  for (const item of response.querySelectorAll('template[data-request]')) {
+    replies.set(item.dataset.request, [item.dataset.title, item.content.textContent]);
+  }
   const showRequest = () => {
     request.textContent = stockPicker.value;
-    if (response) response.hidden = stockPicker.value !== priceRequest;
+    const reply = replies.get(stockPicker.value);
+    response.hidden = !reply;
+    if (capture) capture.hidden = stockPicker.value !== firstRequest;
+    if (reply) {
+      [heading.textContent, code.textContent] = reply;
+      code.closest('pre').scrollTop = 0;
+    }
   };
   document.querySelector('.stock-picker span').hidden = true;
   stockPicker.hidden = false;

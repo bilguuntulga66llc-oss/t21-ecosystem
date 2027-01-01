@@ -11,13 +11,12 @@
   <div class="api-operation">
  <p class="api-method"><code>GET <wbr>/v1<wbr>/companies<wbr>/{symbol}<wbr>/financial-summary</code></p>
  <p>Quarterly assets, liabilities, equity, revenue, and profit of Mongolian companies, newest first.</p>
- <p class="api-access"><span>Open · <code>open:read</code> · latest report</span> <span><a href="/en/docs/access/">Pro and Enterprise</a> · <code>financials:read</code></span></p>
+ <p class="api-access"><span>No API key required for APU.</span> <span>Other securities</span> <span>Open · <code>open:read</code> · latest report</span> <span><a href="/en/docs/access/">Pro and Enterprise</a> · <code>financials:read</code></span></p>
  <h2>Request</h2>
- <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/companies/APU/financial-summary&quot; \
-  -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
+ <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/companies/APU/financial-summary&quot;</code></pre>
  <h2>Parameters</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Name"><code>symbol</code><small>path · required</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Trading symbol. URL-encode bond symbols.</td></tr>
-<tr><td data-label="Name"><code>published_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Reports published on or before this date, <code>YYYY-MM-DD</code>. <small>Scope · <code>financials:read</code></small></td></tr>
-<tr><td data-label="Name"><code>observed_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Data as of this time. Date or time, ISO 8601. A date alone means the end of that day, UTC. Omit for the latest data. <small>Scope · <code>financials:read</code></small></td></tr></tbody></table></div>
+<tr><td data-label="Name"><code>published_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Reports published on or before this date, <code>YYYY-MM-DD</code>. <small>Scope (other securities) · <code>financials:read</code></small></td></tr>
+<tr><td data-label="Name"><code>observed_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Data as of this time. Date or time, ISO 8601. A date alone means the end of that day, UTC. Omit for the latest data. <small>Scope (other securities) · <code>financials:read</code></small></td></tr></tbody></table></div>
  <h2 id="response">Response</h2>
  <p class="api-abridged">Abridged.</p><div class="api-json"><pre class="doc-code" tabindex="0"><code>{
   &quot;data&quot;: {
@@ -42,28 +41,43 @@
         &quot;values&quot;: {
           &quot;gross_profit&quot;: 647020102000,
           &quot;cost_of_sales&quot;: 680502489000,
-          &quot;equity&quot;: 775351480500,
+          &quot;equity&quot;: 794999592500,
           &quot;total_assets&quot;: 1078556029000,
           &quot;total_liabilities&quot;: 283556436000,
           &quot;revenue&quot;: 1327522591000,
           &quot;shares_outstanding&quot;: 1064060872,
-          &quot;close_price&quot;: 1211,
+          &quot;close_price&quot;: 1001,
           &quot;net_profit&quot;: 192890851999.78,
           &quot;dividend_per_share&quot;: 120
         },
-        &quot;values_source&quot;: &quot;mse.companyFinanceData&quot;
+        &quot;values_source&quot;: &quot;mse.companyFinanceData&quot;,
+        &quot;figure_sources&quot;: {
+          &quot;gross_profit&quot;: &quot;mse.companyFinanceData&quot;,
+          &quot;cost_of_sales&quot;: &quot;mse.companyFinanceData&quot;,
+          &quot;equity&quot;: &quot;mse.company.finance&quot;,
+          &quot;total_assets&quot;: &quot;mse.companyFinanceData&quot;,
+          &quot;total_liabilities&quot;: &quot;mse.companyFinanceData&quot;,
+          &quot;revenue&quot;: &quot;mse.companyFinanceData&quot;,
+          &quot;shares_outstanding&quot;: &quot;mse.companyFinanceData&quot;,
+          &quot;close_price&quot;: &quot;open.mse.mn.tradeinfo&quot;,
+          &quot;net_profit&quot;: &quot;mse.companyFinanceData&quot;,
+          &quot;dividend_per_share&quot;: &quot;mse.companyFinanceData&quot;
+        },
+        &quot;condition&quot;: &quot;available&quot;
       }
     ]
   },
-  &quot;api_version&quot;: &quot;7.3.0&quot;,
-  &quot;generated_at&quot;: &quot;2026-12-30T14:09:41Z&quot;,
-  &quot;request_id&quot;: &quot;0994d2b4-a392-4688-992c-9a1d530a53bb&quot;,
+  &quot;api_version&quot;: &quot;7.11.0&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T12:55:00Z&quot;,
+  &quot;request_id&quot;: &quot;ba91c5ff-467f-41e0-a7ae-2329a7ebfedb&quot;,
   &quot;endpoint&quot;: &quot;/v1/companies/{symbol}/financial-summary&quot;,
   &quot;params&quot;: { &quot;symbol&quot;: &quot;APU&quot;, &quot;published_by&quot;: &quot;&quot;, &quot;observed_by&quot;: null },
-  &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
+  &quot;access&quot;: { &quot;tier&quot;: &quot;public&quot; }
 }</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Field"><code>data.<wbr>periods[].<wbr>period_key</code><small>string</small></td> <td data-label="Meaning">Reporting period key.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>periods[].<wbr>first_published_date</code><small>string | null</small></td> <td data-label="Meaning">First publication date.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>periods[].<wbr>values</code><small>object</small></td> <td data-label="Meaning">Published figure for each item. No unit is stated.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>periods[].<wbr>figure_sources</code><small>object</small></td> <td data-label="Meaning">Source of each figure, by name.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>periods[].<wbr>condition</code><small>string</small></td> <td data-label="Meaning">Condition of the data. <code>available</code>: no known issues. <code>degraded</code>: data may be missing or incorrect.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>periods[].<wbr>refiled_after_published_by</code><small>boolean | null</small></td> <td data-label="Meaning">Whether the company filed again for that period after <code>published_by</code>.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>periods[].<wbr>stated_items</code><small>array</small></td> <td data-label="Meaning">All published items.</td></tr></tbody></table></div>
  <h2>Errors</h2>
@@ -82,4 +96,4 @@
 <li><a href="/en/docs/guides/mcp/">MCP</a></li></ul></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>
+ <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/stock-market-data-api/">Stock market data API</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

@@ -11,10 +11,9 @@
   <div class="api-operation">
  <p class="api-method"><code>GET <wbr>/v1<wbr>/securities<wbr>/{symbol}<wbr>/prices</code></p>
  <p>Daily open, high, low, close, and volume for Mongolian stocks since 1999, newest trading day first.</p>
- <p class="api-access"><span>Open · <code>open:read</code> · last 90 days</span> <span><a href="/en/docs/access/">Pro and Enterprise</a> · <code>market:read</code></span></p>
+ <p class="api-access"><span>No API key required for APU.</span> <span>Other securities</span> <span>Open · <code>open:read</code> · last 90 days</span> <span><a href="/en/docs/access/">Pro and Enterprise</a> · <code>market:read</code></span></p>
  <h2>Request</h2>
- <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/securities/APU/prices?limit=5&quot; \
-  -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
+ <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/securities/APU/prices?limit=5&quot;</code></pre>
  <h2>Parameters</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Name"><code>symbol</code><small>path · required</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Trading symbol. URL-encode bond symbols.</td></tr>
 <tr><td data-label="Name"><code>date_from</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">First trading day, <code>YYYY-MM-DD</code>.</td></tr>
 <tr><td data-label="Name"><code>date_to</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Last trading day, <code>YYYY-MM-DD</code>.</td></tr>
@@ -29,6 +28,42 @@
     &quot;basis&quot;: &quot;raw&quot;,
     &quot;prices&quot;: [
       {
+        &quot;date&quot;: &quot;2026-12-31&quot;,
+        &quot;open&quot;: 1079,
+        &quot;high&quot;: 1087,
+        &quot;low&quot;: 1071,
+        &quot;close&quot;: 1079,
+        &quot;previous_close&quot;: 1079,
+        &quot;change&quot;: 0,
+        &quot;change_percent&quot;: 0,
+        &quot;volume&quot;: 39766,
+        &quot;quality&quot;: {
+          &quot;status&quot;: &quot;pass&quot;,
+          &quot;reasons&quot;: []
+        },
+        &quot;report_url&quot;: null,
+        &quot;log_index&quot;: 757066,
+        &quot;log_salt&quot;: &quot;72f95603-60fc-44a6-b91b-cdc0ff2d61e9&quot;
+      },
+      {
+        &quot;date&quot;: &quot;2026-12-30&quot;,
+        &quot;open&quot;: 1070,
+        &quot;high&quot;: 1087,
+        &quot;low&quot;: 1065,
+        &quot;close&quot;: 1079,
+        &quot;previous_close&quot;: 1070,
+        &quot;change&quot;: 9,
+        &quot;change_percent&quot;: 0.8411,
+        &quot;volume&quot;: 37580,
+        &quot;quality&quot;: {
+          &quot;status&quot;: &quot;pass&quot;,
+          &quot;reasons&quot;: []
+        },
+        &quot;report_url&quot;: null,
+        &quot;log_index&quot;: 757001,
+        &quot;log_salt&quot;: &quot;85745ff7-4b63-4aa1-9bfe-2b3d5543cb26&quot;
+      },
+      {
         &quot;date&quot;: &quot;2026-12-28&quot;,
         &quot;open&quot;: 1069,
         &quot;high&quot;: 1092,
@@ -42,7 +77,9 @@
           &quot;status&quot;: &quot;pass&quot;,
           &quot;reasons&quot;: []
         },
-        &quot;report_url&quot;: null
+        &quot;report_url&quot;: null,
+        &quot;log_index&quot;: 756931,
+        &quot;log_salt&quot;: &quot;7a904798-0fdc-4c79-98e8-525faef4401e&quot;
       },
       {
         &quot;date&quot;: &quot;2026-12-25&quot;,
@@ -58,7 +95,9 @@
           &quot;status&quot;: &quot;pass&quot;,
           &quot;reasons&quot;: []
         },
-        &quot;report_url&quot;: null
+        &quot;report_url&quot;: null,
+        &quot;log_index&quot;: 756113,
+        &quot;log_salt&quot;: &quot;08f5b4f6-7960-4ecf-9801-340f4dbd1e66&quot;
       },
       {
         &quot;date&quot;: &quot;2026-12-24&quot;,
@@ -74,48 +113,18 @@
           &quot;status&quot;: &quot;pass&quot;,
           &quot;reasons&quot;: []
         },
-        &quot;report_url&quot;: null
-      },
-      {
-        &quot;date&quot;: &quot;2026-12-23&quot;,
-        &quot;open&quot;: 1080,
-        &quot;high&quot;: 1089,
-        &quot;low&quot;: 1054,
-        &quot;close&quot;: 1068,
-        &quot;previous_close&quot;: 1065,
-        &quot;change&quot;: 3,
-        &quot;change_percent&quot;: 0.2817,
-        &quot;volume&quot;: 52571,
-        &quot;quality&quot;: {
-          &quot;status&quot;: &quot;pass&quot;,
-          &quot;reasons&quot;: []
-        },
-        &quot;report_url&quot;: null
-      },
-      {
-        &quot;date&quot;: &quot;2026-12-22&quot;,
-        &quot;open&quot;: 1088,
-        &quot;high&quot;: 1089,
-        &quot;low&quot;: 1055,
-        &quot;close&quot;: 1065,
-        &quot;previous_close&quot;: 1072,
-        &quot;change&quot;: -7,
-        &quot;change_percent&quot;: -0.653,
-        &quot;volume&quot;: 31404,
-        &quot;quality&quot;: {
-          &quot;status&quot;: &quot;pass&quot;,
-          &quot;reasons&quot;: []
-        },
-        &quot;report_url&quot;: null
+        &quot;report_url&quot;: null,
+        &quot;log_index&quot;: 756047,
+        &quot;log_salt&quot;: &quot;4dcf1002-0473-4e63-8740-1a2bd9de5c91&quot;
       }
     ],
     &quot;has_more&quot;: true,
-    &quot;next_cursor&quot;: &quot;W1siMjAyNi0xMi0yMiJdLDEsIjQ5YzFmZGIxNzZmNmIwMzAiXQ&quot;,
-    &quot;captured_at&quot;: &quot;2026-12-29T01:01:23Z&quot;
+    &quot;next_cursor&quot;: &quot;W1siMjAyNi0xMi0yNCJdLDEsIjQ5YzFmZGIxNzZmNmIwMzAiXQ&quot;,
+    &quot;captured_at&quot;: &quot;2027-01-01T01:01:20Z&quot;
   },
-  &quot;api_version&quot;: &quot;7.3.0&quot;,
-  &quot;generated_at&quot;: &quot;2026-12-30T09:51:28Z&quot;,
-  &quot;request_id&quot;: &quot;4a624374-1814-4686-b6f2-b11c26c9fbf2&quot;,
+  &quot;api_version&quot;: &quot;7.11.0&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T12:56:08Z&quot;,
+  &quot;request_id&quot;: &quot;a24e97ee-9558-4b7d-9a51-c8957000f471&quot;,
   &quot;endpoint&quot;: &quot;/v1/securities/{symbol}/prices&quot;,
   &quot;params&quot;: {
     &quot;symbol&quot;: &quot;APU&quot;,
@@ -126,11 +135,7 @@
     &quot;cursor&quot;: null
   },
   &quot;access&quot;: {
-    &quot;tier&quot;: &quot;open&quot;,
-    &quot;rule&quot;: &quot;window&quot;,
-    &quot;date_from&quot;: &quot;2026-09-30&quot;,
-    &quot;date_to&quot;: &quot;2026-12-28&quot;,
-    &quot;rows_withheld&quot;: 4202
+    &quot;tier&quot;: &quot;public&quot;
   }
 }</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Field"><code>data.<wbr>order_book</code><small>string</small></td> <td data-label="Meaning">Regular trades only. Stock prices are in tugrik. Excludes block trades.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>prices[].<wbr>date</code><small>string</small></td> <td data-label="Meaning">Trading date.</td></tr>
@@ -145,6 +150,8 @@
 <tr><td data-label="Field"><code>data.<wbr>prices[].<wbr>quality.<wbr>status</code><small>string</small></td> <td data-label="Meaning">Price quality status.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>prices[].<wbr>quality.<wbr>reasons</code><small>array</small></td> <td data-label="Meaning">Reasons for a status other than <code>pass</code>.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>prices[].<wbr>report_url</code><small>string | null</small></td> <td data-label="Meaning">Link to the trading report for the day.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>prices[].<wbr>log_index</code><small>integer | null</small></td> <td data-label="Meaning">Position of the record in the transparency log, from 0. Null when the log does not hold the record.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>prices[].<wbr>log_salt</code><small>string | null</small></td> <td data-label="Meaning">Random value hashed with the record in the transparency log. Null when the log does not hold the record.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>basis</code><small>string</small></td> <td data-label="Meaning">Adjustment basis for prices and volume.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>share_splits</code><small>object</small></td> <td data-label="Meaning">Splits and announcements used for <code>split_adjusted</code> prices.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>next_cursor</code><small>string | null</small></td> <td data-label="Meaning">Cursor for the next page. Null on the last page.</td></tr></tbody></table></div>
@@ -163,4 +170,4 @@
 <li><a href="/en/docs/guides/mcp/">MCP</a></li></ul></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>
+ <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/stock-market-data-api/">Stock market data API</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

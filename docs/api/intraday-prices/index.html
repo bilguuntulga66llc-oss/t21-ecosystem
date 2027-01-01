@@ -11,10 +11,9 @@
   <div class="api-operation">
  <p class="api-method"><code>GET <wbr>/v1<wbr>/securities<wbr>/{symbol}<wbr>/intraday-prices</code></p>
  <p>Монголын хувьцааны арилжааны үеийн 5 минут тутмын ханшийг буцаана. Өөрчлөгдөөгүй ханш давтагдахгүй.</p>
- <p class="api-access"><span>Open · <code>open:read</code> · сүүлийн 90 хоног</span> <span><a href="/docs/access/">Pro, Enterprise</a> · <code>market:read</code></span></p>
+ <p class="api-access"><span><span class="whole">APU-д</span> API түлхүүр шаардахгүй.</span> <span>Бусад үнэт цаас</span> <span>Open · <code>open:read</code> · сүүлийн 90 хоног</span> <span><a href="/docs/access/">Pro, Enterprise</a> · <code>market:read</code></span></p>
  <h2>Хүсэлт</h2>
- <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/securities/APU/intraday-prices&quot; \
-  -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
+ <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/securities/APU/intraday-prices&quot;</code></pre>
  <h2>Параметр</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Нэр</th><th scope="col">Төрөл</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Нэр"><code>symbol</code><small>path · заавал</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Үнэт цаасны код. Бондын кодыг URL форматаар кодолно.</td></tr>
 <tr><td data-label="Нэр"><code>observed_from</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Эхлэх огноо эсвэл цаг, ISO 8601. Зөвхөн огноо заасан бол 00:00 UTC. Заагаагүй бол сүүлийн ханшийг буцаана.</td></tr>
 <tr><td data-label="Нэр"><code>observed_by</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Тухайн үеийн байдлаарх өгөгдөл. Огноо эсвэл цаг, ISO 8601. Зөвхөн огноо заасан бол өдрийн төгсгөл, UTC. Заагаагүй бол сүүлийн өгөгдлийг буцаана.</td></tr>
@@ -24,39 +23,36 @@
  <div class="api-json"><pre class="doc-code" tabindex="0"><code>{
   &quot;data&quot;: {
     &quot;schema_version&quot;: &quot;market_intraday.v1&quot;,
-    &quot;as_of&quot;: &quot;2026-12-30T05:05:02Z&quot;,
+    &quot;as_of&quot;: &quot;2026-12-31T05:05:04Z&quot;,
     &quot;observed_by&quot;: null,
     &quot;observed_from&quot;: null,
     &quot;symbol&quot;: &quot;APU&quot;,
     &quot;snapshots&quot;: [
       {
-        &quot;observed_at&quot;: &quot;2026-12-30T05:05:02Z&quot;,
-        &quot;date&quot;: &quot;2026-12-30&quot;,
+        &quot;observed_at&quot;: &quot;2026-12-31T05:05:04Z&quot;,
+        &quot;date&quot;: &quot;2026-12-31&quot;,
         &quot;session_phase&quot;: &quot;post_close&quot;,
-        &quot;content_sha256&quot;: &quot;6d258956f0d4e916fd4f433e947c863c7bef18a11d6a15bbc29033d6268fb1bb&quot;,
+        &quot;content_sha256&quot;: null,
         &quot;price_count&quot;: 1,
         &quot;prices&quot;: [
-          {
-            &quot;symbol&quot;: &quot;APU&quot;,
-            &quot;price&quot;: 1080,
-            &quot;change&quot;: 9,
-            &quot;change_percent&quot;: 0.84
-          }
-        ]
+          { &quot;symbol&quot;: &quot;APU&quot;, &quot;price&quot;: 1080, &quot;change&quot;: 0, &quot;change_percent&quot;: 0 }
+        ],
+        &quot;log_index&quot;: 424848,
+        &quot;log_leaf&quot;: null
       }
     ],
     &quot;latest_attempt&quot;: {
-      &quot;observed_at&quot;: &quot;2026-12-30T05:55:02Z&quot;,
+      &quot;observed_at&quot;: &quot;2027-01-01T05:55:03Z&quot;,
       &quot;status&quot;: &quot;captured&quot;,
       &quot;error_code&quot;: null
     },
     &quot;has_more&quot;: false,
     &quot;next_cursor&quot;: null,
-    &quot;captured_at&quot;: &quot;2026-12-30T05:55:02Z&quot;
+    &quot;captured_at&quot;: &quot;2027-01-01T05:55:03Z&quot;
   },
-  &quot;api_version&quot;: &quot;7.3.0&quot;,
-  &quot;generated_at&quot;: &quot;2026-12-30T14:09:48Z&quot;,
-  &quot;request_id&quot;: &quot;a15608c7-9dbc-44af-8d69-9f5b540cf3f2&quot;,
+  &quot;api_version&quot;: &quot;7.11.0&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T12:54:34Z&quot;,
+  &quot;request_id&quot;: &quot;10ec1ae9-072d-4908-8aea-d9b241dc8dbc&quot;,
   &quot;endpoint&quot;: &quot;/v1/securities/{symbol}/intraday-prices&quot;,
   &quot;params&quot;: {
     &quot;symbol&quot;: &quot;APU&quot;,
@@ -65,10 +61,12 @@
     &quot;limit&quot;: 100,
     &quot;cursor&quot;: null
   },
-  &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
+  &quot;access&quot;: { &quot;tier&quot;: &quot;public&quot; }
 }</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Талбар</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Талбар"><code>data.<wbr>snapshots[].<wbr>date</code><small>string | null</small></td> <td data-label="Утга">Улаанбаатарын цагаар арилжааны өдөр.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>snapshots[].<wbr>observed_at</code><small>string | null</small></td> <td data-label="Утга">Ханшийг анх бүртгэсэн цаг, UTC.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>snapshots[].<wbr>session_phase</code><small>string | null</small></td> <td data-label="Утга">Арилжааны үе. <code>pre_open</code>, <code>in_session</code>, <code>post_close</code>.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>snapshots[].<wbr>log_index</code><small>integer | null</small></td> <td data-label="Утга">Лог дахь байрлал, <span class="whole">0-ээс</span>. Логт бүртгэгдээгүй бол <code>null</code>.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>snapshots[].<wbr>log_leaf</code><small>string | null</small></td> <td data-label="Утга">Логт бүртгэсэн элемент, canonical JSON хэлбэрээр. Логт бүртгэгдээгүй эсвэл түвшинд багтаагүй бол <code>null</code>.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>snapshots[].<wbr>prices[].<wbr>price</code><small>number | null</small></td> <td data-label="Утга">Албан ёсны хаалтаас өмнөх, арилжааны үеийн ханш. Хувьцааны ханш төгрөгөөр.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>snapshots[].<wbr>prices[].<wbr>change</code><small>number | null</small></td> <td data-label="Утга">Өмнөх хаалтаас өөрчлөгдсөн дүн. <code>post_close</code> үед албан ёсны хаалтын ханшаар тооцно.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>snapshots[].<wbr>prices[].<wbr>change_percent</code><small>number | null</small></td> <td data-label="Утга">Өмнөх хаалтаас өөрчлөгдсөн хувь.</td></tr>
@@ -87,4 +85,4 @@
 <li><a href="/docs/guides/mcp/">MCP</a></li></ul></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>
+ <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/stock-market-data-api/">Хувьцааны өгөгдлийн API</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

@@ -11,10 +11,9 @@
   <div class="api-operation">
  <p class="api-method"><code>GET <wbr>/v1<wbr>/companies<wbr>/{symbol}<wbr>/corporate-actions</code></p>
  <p>Dividends, resolutions, and shareholder meetings of Mongolian companies, newest event first.</p>
- <p class="api-access"><span>Open · <code>open:read</code> · dividends for the last 90 days, all resolutions and meetings</span> <span><a href="/en/docs/access/">Pro and Enterprise</a> · <code>disclosures:read</code></span></p>
+ <p class="api-access"><span>No API key required for APU.</span> <span>Other securities</span> <span>Open · <code>open:read</code> · dividends for the last 90 days, all resolutions and meetings</span> <span><a href="/en/docs/access/">Pro and Enterprise</a> · <code>disclosures:read</code></span></p>
  <h2>Request</h2>
- <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/companies/APU/corporate-actions?limit=5&quot; \
-  -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
+ <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/companies/APU/corporate-actions?limit=5&quot;</code></pre>
  <h2>Parameters</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Name"><code>symbol</code><small>path · required</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Trading symbol. URL-encode bond symbols.</td></tr>
 <tr><td data-label="Name"><code>observed_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Data as of this time. Date or time, ISO 8601. A date alone means the end of that day, UTC. Omit for the latest data.</td></tr>
 <tr><td data-label="Name"><code>limit</code><small>query · optional</small></td> <td data-label="Type">integer · 1–1000</td> <td data-label="Meaning">Maximum rows per page. Default <code>100</code>.</td></tr>
@@ -75,11 +74,11 @@
     &quot;observed_by&quot;: null,
     &quot;has_more&quot;: true,
     &quot;next_cursor&quot;: &quot;W1siMjAyNS0wNy0zMSIsImV2ZW50OmNvcnBvcmF0ZV9hY3Rpb246ZGl2aWRlbmRfZGVjbGFyZWQ6YXB1OjIwMjVfMDdfMzE6MjAyNV8wN18zMToyMDI1XzA4XzE4OjIwMjZfMDJfMTA6NjU6NjkxNzE4MDA5NDUiXSwxLCJiMjZkZjQ4NWY5YWIxNTEyIl0&quot;,
-    &quot;captured_at&quot;: &quot;2026-12-30T05:32:10Z&quot;
+    &quot;captured_at&quot;: &quot;2027-01-01T05:32:12Z&quot;
   },
-  &quot;api_version&quot;: &quot;7.3.0&quot;,
-  &quot;generated_at&quot;: &quot;2026-12-30T14:09:47Z&quot;,
-  &quot;request_id&quot;: &quot;d36d6816-6807-4398-8533-328cd75dd8ef&quot;,
+  &quot;api_version&quot;: &quot;7.11.0&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T12:56:02Z&quot;,
+  &quot;request_id&quot;: &quot;85dfc0d4-2d08-4c7b-ba41-bbcb271fd444&quot;,
   &quot;endpoint&quot;: &quot;/v1/companies/{symbol}/corporate-actions&quot;,
   &quot;params&quot;: {
     &quot;symbol&quot;: &quot;APU&quot;,
@@ -87,7 +86,7 @@
     &quot;limit&quot;: 5,
     &quot;cursor&quot;: null
   },
-  &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
+  &quot;access&quot;: { &quot;tier&quot;: &quot;public&quot; }
 }</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Field"><code>data.<wbr>corporate_actions[].<wbr>event_type</code><small>string</small></td> <td data-label="Meaning">Event type.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>corporate_actions[].<wbr>event_date</code><small>string</small></td> <td data-label="Meaning">Event date.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>corporate_actions[].<wbr>record_date</code><small>string | null</small></td> <td data-label="Meaning">Record date for dividend eligibility.</td></tr>
@@ -112,4 +111,4 @@
 <li><a href="/en/docs/guides/mcp/">MCP</a></li></ul></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>
+ <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/stock-market-data-api/">Stock market data API</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

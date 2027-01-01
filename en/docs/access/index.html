@@ -18,16 +18,17 @@
 <h2>Scopes</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Scope</th><th scope="col">Data covered</th></tr></thead><tbody>
 <tr><td data-label="Scope"><code>open:read</code></td><td data-label="Data covered">Data on the Open plan. Granted to every account.</td></tr>
-<tr><td data-label="Scope"><code>reference:read</code></td><td data-label="Data covered">Securities, identifiers, and company profiles</td></tr>
+<tr><td data-label="Scope"><code>reference:read</code></td><td data-label="Data covered">Securities, identifiers, company profiles, and the policy rate</td></tr>
 <tr><td data-label="Scope"><code>market:read</code></td><td data-label="Data covered">Prices, trading history, block trades, indices, risk measures, and total return</td></tr>
 <tr><td data-label="Scope"><code>financials:read</code></td><td data-label="Data covered">Financial statements and quarterly summaries</td></tr>
 <tr><td data-label="Scope"><code>ownership:read</code></td><td data-label="Data covered">Shareholders, boards, and executives</td></tr>
-<tr><td data-label="Scope"><code>analytics:read</code></td><td data-label="Data covered">Financial ratios, valuations, statement reconciliation, ownership concentration, price history checks, and the knowledge graph</td></tr>
+<tr><td data-label="Scope"><code>analytics:read</code></td><td data-label="Data covered">Financial ratios, valuations, ownership concentration, price history checks, and the knowledge graph</td></tr>
 <tr><td data-label="Scope"><code>disclosures:read</code></td><td data-label="Data covered">Announcements, dividends, and corporate actions</td></tr>
 <tr><td data-label="Scope"><code>files:read</code></td><td data-label="Data covered">Full dataset files</td></tr>
 </tbody></table></div>
 <p>Request more scopes in the Developer Platform. After approval, create a new key with the scope.</p>
 <h2>Plans</h2>
+<p>No API key required for APU. Valuation inputs require <code>analytics:read</code>.</p>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Data</th><th scope="col">Open</th><th scope="col">Pro and Enterprise</th></tr></thead><tbody>
 <tr><td data-label="Data">Securities, company profiles, market capitalization, announcements, shareholder meetings, and resolutions</td><td data-label="Open">All</td><td data-label="Pro and Enterprise">All</td></tr>
 <tr><td data-label="Data">Daily prices, intraday prices, trading history, block trades, indices, and dividends</td><td data-label="Open">Last 90 days</td><td data-label="Pro and Enterprise">Full history</td></tr>
@@ -35,10 +36,10 @@
 <tr><td data-label="Data">Shareholders and governance</td><td data-label="Open">Current information</td><td data-label="Pro and Enterprise">Full history</td></tr>
 <tr><td data-label="Data">Official statistics</td><td data-label="Open">All</td><td data-label="Pro and Enterprise">All</td></tr>
 <tr><td data-label="Data">Dataset files</td><td data-label="Open">Up to 100 rows per file</td><td data-label="Pro and Enterprise">Full history</td></tr>
-<tr><td data-label="Data">Financial ratios, valuation history, total return, risk measures, ownership concentration, and statement reconciliation</td><td data-label="Open">Not included</td><td data-label="Pro and Enterprise">All</td></tr>
-<tr><td data-label="Data">MCP</td><td data-label="Open">Official statistics and the dataset catalog</td><td data-label="Pro and Enterprise">All tools</td></tr>
+<tr><td data-label="Data">Financial ratios, valuation history, total return, risk measures, and ownership concentration</td><td data-label="Open">Not included</td><td data-label="Pro and Enterprise">All</td></tr>
+<tr><td data-label="Data">MCP</td><td data-label="Open">APU data, official statistics, and the dataset catalog</td><td data-label="Pro and Enterprise">All tools</td></tr>
 </tbody></table></div>
-<p>On Open, a request for a date before the last 90 days returns HTTP 403 with <code>outside_open_access</code>. <a href="/en/pricing/">Pricing</a></p>
+<p>For other securities on Open, a request for a date before the last 90 days returns HTTP 403 with <code>outside_open_access</code>. <a href="/en/pricing/">Pricing</a></p>
 <p>Split-adjusted prices require the <code>market:read</code> scope. With <code>ownership:read</code>, the <code>shareholders</code> response also includes rankings and concentration measures.</p>
 <p>On Open, the 90-day limit on corporate actions applies only to dividends. <code>paid_from</code> requires the <code>disclosures:read</code> scope and is <code>null</code> on Open.</p>
 <h2><code>access</code> in a response</h2>
@@ -63,7 +64,7 @@
 <li>Service status: <code>GET /v1/system/health</code></li>
 </ul>
 <h2>Rate limits</h2>
-<p>Per-minute limits apply per project with full access, per account on Open, and per IP address for requests that need no API key.</p>
+<p>Requests per minute: 10 per IP address for APU data without a key, 30 per Open account, and 120 per Pro or Enterprise project.</p>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Header</th><th scope="col">Meaning</th></tr></thead><tbody>
 <tr><td data-label="Header"><code>X-RateLimit-Limit</code></td><td data-label="Meaning">Requests allowed in a minute</td></tr>
 <tr><td data-label="Header"><code>X-RateLimit-Remaining</code></td><td data-label="Meaning">Requests remaining in the current minute</td></tr>
@@ -78,4 +79,4 @@
 <p>The response contains <code>access_token</code>, <code>token_type</code>, <code>expires_in</code>, and <code>scopes</code>. Send the token in the same header as an API key. It is a PASETO <code>v4.public</code> token (Ed25519).</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>
+ <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/stock-market-data-api/">Stock market data API</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

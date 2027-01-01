@@ -6,16 +6,16 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 
 ## Mongolian market data
 
-- [Монголын хувьцааны өгөгдлийн API](https://t21.one/stock-market-data-api/). Монголын хөрөнгийн биржид бүртгэлтэй хувьцааны өдрийн ханш 1999 оноос, компанийн санхүүгийн тайлан 2011 оноос, ногдол ашиг 2013 оноос.
+- [Монголын хувьцааны өгөгдлийн API](https://t21.one/stock-market-data-api/). Монголын хөрөнгийн бирж (МХБ)-д бүртгэлтэй хувьцааны өдрийн ханш 1999 оноос, компанийн санхүүгийн тайлан 2011 оноос, ногдол ашиг 2013 оноос.
 - [API for Mongolian stock data](https://t21.one/en/stock-market-data-api/). Mongolian Stock Exchange (MSE) daily prices from 1999, company financial statements from 2011, and dividends from 2013.
 - [Өгөгдлийн каталог](https://t21.one/data/). Монголын санхүүгийн өгөгдөл. Өдрийн ханш 1999 оноос, компанийн санхүүгийн тайлан 2011 оноос, ногдол ашиг 2013 оноос. Хувь эзэмшил, макро эдийн засаг, тооцоолол.
 - [Data catalog](https://t21.one/en/data/). Mongolian financial data. Daily prices from 1999, company financial statements from 2011, and dividends from 2013. Ownership, macroeconomic data, and analytics. Sources include exchanges, securities issuers, and Mongolia’s National Statistics Office.
 - [Хамрах хүрээ](https://t21.one/docs/data-catalog/#coverage) · [Data coverage](https://t21.one/en/docs/data-catalog/#coverage): Start years, updates, and public file lists with row counts.
 - [Securities](https://api.t21.one/v1/coverage) and [financial reports](https://api.t21.one/v1/coverage/census). Public coverage counts.
-- [Хувьцааны түүхэн ханш](https://t21.one/docs/guides/price-history/) · [Historical stock prices](https://t21.one/en/docs/guides/price-history/). Daily prices for Mongolian securities since 1999. API key required. `open:read` covers the last 90 days of unadjusted prices. `market:read` covers the full history and split-adjusted prices.
+- [Хувьцааны түүхэн ханш](https://t21.one/docs/guides/price-history/) · [Historical stock prices](https://t21.one/en/docs/guides/price-history/). Daily prices for Mongolian securities since 1999. No API key required for APU. For other securities, `open:read` covers the last 90 days of unadjusted prices. `market:read` covers the full history and split-adjusted prices.
 - [Санхүүгийн тайлан](https://t21.one/docs/guides/financial-statements/) · [Financial statements](https://t21.one/en/docs/guides/financial-statements/). Read statement lines and verify the original document using its source URL and SHA-256 hash.
 - [Үнэлгээний түүх](https://t21.one/docs/guides/valuation-history/) · [Historical valuations](https://t21.one/en/docs/guides/valuation-history/). Market capitalization, P/E, P/B, and earnings per share for each trading day, calculated from financial statements published before that day. The inputs endpoint returns the calculation inputs and result together.
-- [MCP guide](https://t21.one/en/docs/guides/mcp/): Connect an AI agent to T21. Tools that need no API key: `list_datasets`, `list_macro_tables`, `get_macro_statistics`.
+- [MCP guide](https://t21.one/en/docs/guides/mcp/): Connect an AI agent to T21. Tools that need no API key: `list_datasets`, `list_macro_tables`, `get_macro_statistics`, `get_security`, `get_company`, `get_price_history`, `get_financial_statements`, `get_financial_ratios`, `get_valuation_history`, `list_shareholders`, `list_dividends`, `get_total_return`, `get_risk_measures`, `get_governance`.
 
 ## Interfaces
 
@@ -25,7 +25,7 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - [Developer Platform](https://platform.t21.one/): Projects and API keys.
 - Token endpoint: `https://platform.t21.one/v1/token`. POST: exchange an API key for a five-minute token.
 - [Python client](https://platform.t21.one/sdk/python/t21.py): One-file client for the T21 API.
-- Public MCP (Streamable HTTP): `https://mcp.t21.one/mcp`. National Statistics Office tables and the dataset catalog. No API key required.
+- Public MCP (Streamable HTTP): `https://mcp.t21.one/mcp`. APU data, National Statistics Office tables, and the dataset catalog. No API key required.
 - Authenticated MCP (Streamable HTTP): `https://mcp.t21.one/mcp/authenticated`. Tools for AI agents. Requires an API key with the scope of each tool, on the Pro or Enterprise plan.
 - Authenticated MCP (SSE): `https://mcp.t21.one/sse`. Tools for AI agents. Requires an API key with the scope of each tool, on the Pro or Enterprise plan.
 - [Dataset pages](https://t21.one/docs/datasets.json): DCAT JSON-LD for the datasets published on this site.
@@ -34,7 +34,7 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 
 ## Access
 
-- The API catalog, dataset file lists, and National Statistics Office [tables](https://api.t21.one/v1/macro/statistics) and files need no API key.
+- API requests for APU, the API catalog, dataset file lists, and National Statistics Office [tables](https://api.t21.one/v1/macro/statistics) and files need no API key. Valuation inputs require `analytics:read`.
 - [Dataset files](https://t21.one/en/docs/guides/dataset-files/): `files:read`: full history. `open:read`: up to 100 rows per file.
 - For authenticated requests, send a Developer Platform API key as `Authorization: Bearer <API key>` or `x-api-key: <API key>`. The Open plan is free. Pricing: https://t21.one/en/pricing/
 
@@ -49,7 +49,7 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - [Point-in-time](https://t21.one/en/docs/concepts/point-in-time/): Data as of a given date.
 - [Data provenance](https://t21.one/en/docs/concepts/provenance/): Source URL and SHA-256 hash for a financial statement, and retrieval times.
 - [Data quality](https://t21.one/en/docs/concepts/data-quality/): The status of each price row, and the reasons for missing values.
-- [Data integrity](https://t21.one/en/docs/concepts/data-integrity/): SHA-256, correction history, transparency log, and statement reconciliation.
+- [Data integrity](https://t21.one/en/docs/concepts/data-integrity/): SHA-256, correction history, and transparency log.
 - [Data contracts](https://t21.one/en/docs/concepts/data-contracts/): Response structure, pagination, and versions.
 - [API endpoints and scopes](https://t21.one/en/docs/data-catalog/): The endpoints of each dataset and the scope for its full history.
 
@@ -59,7 +59,6 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - [Өдрийн доторх ханшийн API](https://t21.one/docs/api/intraday-prices/) · [Intraday stock prices API](https://t21.one/en/docs/api/intraday-prices/)
 - [Компанийн санхүүгийн тайлангийн API](https://t21.one/docs/api/financial-statements/) · [Company financial statements API](https://t21.one/en/docs/api/financial-statements/)
 - [Улирлын санхүүгийн хураангуйн API](https://t21.one/docs/api/financial-summary/) · [Quarterly financial summary API](https://t21.one/en/docs/api/financial-summary/)
-- [Санхүүгийн тайлангийн тулгалтын API](https://t21.one/docs/api/statement-reconciliation/) · [Financial statement reconciliation API](https://t21.one/en/docs/api/statement-reconciliation/)
 - [Санхүүгийн харьцааны API](https://t21.one/docs/api/financial-ratios/) · [Financial ratios API](https://t21.one/en/docs/api/financial-ratios/)
 - [Өдрийн үнэлгээний API](https://t21.one/docs/api/valuation-history/) · [Daily valuation history API](https://t21.one/en/docs/api/valuation-history/)
 - [Үнэлгээний эх өгөгдлийн API](https://t21.one/docs/api/valuation-inputs/) · [Valuation inputs API](https://t21.one/en/docs/api/valuation-inputs/)
@@ -93,7 +92,7 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - [Securities and identifiers](https://t21.one/en/data/securities/): Listed securities, with ISIN, company code, and market identifier. (updates: when the information changes; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV; file list: [ds_231zc0dx](https://api.t21.one/v1/datasets/ds_231zc0dx/files); Mongolian page: [Үнэт цаас, таних код](https://t21.one/data/securities/))
 - [Company profiles](https://t21.one/en/data/company-profiles/): Registered name, ISIN, founding and listing dates, chief executive, number of employees, and contact details. (updates: when the information changes; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV; file list: [ds_z6st3gpr](https://api.t21.one/v1/datasets/ds_z6st3gpr/files); Mongolian page: [Компанийн танилцуулга](https://t21.one/data/company-profiles/))
 - [Daily prices](https://t21.one/en/data/prices/): Daily open, high, low, and close prices, volume, and turnover for each listed security. (history: from 1999-12-09; updates: every trading day; source: Mongolian Stock Exchange; delivery: API, MCP, Parquet, CSV; file list: [ds_q48yyrcx](https://api.t21.one/v1/datasets/ds_q48yyrcx/files); Mongolian page: [Өдрийн ханш](https://t21.one/data/prices/))
-- [Intraday prices](https://t21.one/en/data/intraday-prices/): Prices during the trading session, every five minutes, with the change from the previous close. (history: from 2026-11-20; updates: every 5 minutes during trading hours; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV; file list: [ds_y2vgqr7g](https://api.t21.one/v1/datasets/ds_y2vgqr7g/files); Mongolian page: [Өдрийн доторх ханш](https://t21.one/data/intraday-prices/))
+- [Intraday prices](https://t21.one/en/data/intraday-prices/): Prices at five-minute intervals during the trading session, with the change from the previous close. (history: from 2026-11-20; updates: every 5 minutes during trading hours; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV; file list: [ds_y2vgqr7g](https://api.t21.one/v1/datasets/ds_y2vgqr7g/files); Mongolian page: [Өдрийн доторх ханш](https://t21.one/data/intraday-prices/))
 - [Market indices](https://t21.one/en/data/indices/): Daily levels of the TOP-20, MSE-A, and MSE-B indices. (updates: every trading day; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV; file list: [ds_bsv42rbf](https://api.t21.one/v1/datasets/ds_bsv42rbf/files); Mongolian page: [Индекс](https://t21.one/data/indices/))
 - [Market capitalization](https://t21.one/en/data/market-capitalization/): Market capitalization and last price of each listed company. (updates: every trading day; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV; file list: [ds_hbcvec6t](https://api.t21.one/v1/datasets/ds_hbcvec6t/files); Mongolian page: [Зах зээлийн үнэлгээ](https://t21.one/data/market-capitalization/))
 - [Block trades](https://t21.one/en/data/trades/): Price, volume, and turnover of block trades, by security and day. (updates: each day with a block trade; source: Mongolian Stock Exchange; delivery: API, Parquet, CSV; file list: [ds_acen4d0x](https://api.t21.one/v1/datasets/ds_acen4d0x/files); Mongolian page: [Багцын арилжаа](https://t21.one/data/trades/))
@@ -107,5 +106,5 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - [Ownership concentration](https://t21.one/en/data/ownership-concentration/): Largest holder’s share, combined shares of the top three and top five holders, and the HHI. (updates: when the shareholder list is updated; delivery: API, MCP, Parquet, CSV; file list: [ds_mw8eahq6](https://api.t21.one/v1/datasets/ds_mw8eahq6/files); Mongolian page: [Эзэмшлийн төвлөрөл](https://t21.one/data/ownership-concentration/))
 - [Risk measures](https://t21.one/en/data/risk-measures/): Volatility, maximum drawdown, the largest daily move, and return outliers. (updates: every trading day; delivery: API, Parquet, CSV; file list: [ds_fjk0z3k2](https://api.t21.one/v1/datasets/ds_fjk0z3k2/files); Mongolian page: [Эрсдэлийн хэмжүүр](https://t21.one/data/risk-measures/))
 - [Total return](https://t21.one/en/data/total-return/): Price return and total return by trading day. (updates: every trading day; delivery: API, Parquet, CSV; file list: [ds_bb73y133](https://api.t21.one/v1/datasets/ds_bb73y133/files); Mongolian page: [Нийт өгөөж](https://t21.one/data/total-return/))
-- [Statement reconciliation](https://t21.one/en/data/statement-reconciliation/): Financial statement figures, quarterly summary figures, and the differences. (updates: when a new statement is published; delivery: API, Parquet, CSV; file list: [ds_apw1yjdm](https://api.t21.one/v1/datasets/ds_apw1yjdm/files); Mongolian page: [Санхүүгийн тайлангийн тулгалт](https://t21.one/data/statement-reconciliation/))
-- [Official statistics](https://t21.one/en/data/official-statistics/): Prices, money, banking, exchange rates, securities, GDP, debt, budget, and balance of payments. (updates: monthly and quarterly; source: National Statistics Office of Mongolia; delivery: API, MCP, Parquet, CSV; file list: [ds_t9tbh2ze](https://api.t21.one/v1/datasets/ds_t9tbh2ze/files); Mongolian page: [Албан ёсны статистик](https://t21.one/data/official-statistics/))
+- [Official statistics](https://t21.one/en/data/official-statistics/): Prices, money, banking, insurance, pensions, exchange rates, securities, housing, direct investment, GDP, debt, budget, balance of payments, and other indicators. (updates: monthly and quarterly; source: National Statistics Office of Mongolia; delivery: API, MCP, Parquet, CSV; file list: [ds_t9tbh2ze](https://api.t21.one/v1/datasets/ds_t9tbh2ze/files); Mongolian page: [Албан ёсны статистик](https://t21.one/data/official-statistics/))
+- [Policy rate](https://t21.one/en/data/policy-rates/): The policy rate of the Bank of Mongolia, by decision date. (history: from 2017-03-17; updates: when a decision is announced; source: Bank of Mongolia; delivery: API, Parquet, CSV; file list: [ds_v3p8kq6d](https://api.t21.one/v1/datasets/ds_v3p8kq6d/files); Mongolian page: [Бодлогын хүү](https://t21.one/data/policy-rates/))

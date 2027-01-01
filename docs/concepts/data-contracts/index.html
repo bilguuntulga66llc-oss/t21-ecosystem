@@ -9,20 +9,21 @@
   <nav class="docs-nav" aria-label="Баримт бичгийн цэс"><a class="docs-nav-home" href="/docs/">Баримт бичиг</a><ul><li class="docs-nav-single"><a href="/docs/get-started/">Эхлэх</a></li><li><span class="docs-nav-group">Заавар</span><ul><li><a href="/docs/guides/price-history/">Ханшийн түүх авах</a></li><li><a href="/docs/guides/financial-statements/">Санхүүгийн тайлан авах</a></li><li><a href="/docs/guides/valuation-history/">Үнэлгээний түүх авах</a></li><li><a href="/docs/guides/ownership/">Хувь эзэмшлийн мэдээлэл авах</a></li><li><a href="/docs/guides/official-statistics/">Албан ёсны статистик авах</a></li><li><a href="/docs/guides/dataset-files/">Өгөгдлийг файлаар татах</a></li><li><a href="/docs/guides/mcp/"><span class="whole">MCP-ээр</span> холбох</a></li></ul></li><li><span class="docs-nav-group">Ойлголт</span><ul><li><a href="/docs/concepts/architecture/">Системийн бүтэц</a></li><li><a href="/docs/concepts/point-in-time/">Тухайн үеийн өгөгдөл</a></li><li><a href="/docs/concepts/provenance/">Өгөгдлийн гарал үүсэл</a></li><li><a href="/docs/concepts/data-quality/">Өгөгдлийн чанар</a></li><li><a href="/docs/concepts/data-integrity/">Өгөгдлийн бүрэн бүтэн байдал</a></li><li><a href="/docs/concepts/data-contracts/" aria-current="page">Хариуны бүтэц ба хувилбар</a></li></ul></li><li class="docs-nav-single"><a href="/docs/access/">Хандалт</a></li><li class="docs-nav-single"><a href="/docs/data-catalog/">API endpoint ба scope</a></li><li><span class="docs-nav-group">Лавлах</span><ul><li><a href="https://api.t21.one/docs">API лавлах <span aria-hidden="true">↗</span></a></li><li><a href="/docs/errors/">Алдааны код</a></li><li><a href="/docs/changelog/">Өөрчлөлтийн түүх</a></li></ul></li></ul></nav>
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Байршил"><a href="/docs/">Баримт бичиг</a> <span aria-hidden="true">/</span> Ойлголт <span aria-hidden="true">/</span> <span aria-current="page">Хариуны бүтэц ба хувилбар</span></nav><div class="docs-title"><h1>Хариуны бүтэц ба хувилбар</h1></div>
   <h2>JSON хариуны бүтэц</h2>
-<p><a href="https://api.t21.one/v1/coverage"><code>GET /v1/coverage</code></a></p>
+<p><a href="/docs/api/log-head/"><code>GET /v1/transparency-log/head</code></a></p>
 <pre class="doc-code" tabindex="0"><code>{
-  "api_version": "&lt;version&gt;",
-  "generated_at": "2026-12-28T15:44:48Z",
-  "request_id": "coverage-example",
-  "endpoint": "/v1/coverage",
-  "params": {},
-  "access": { "tier": "public" },
-  "data": {
-    "securities_total": 577,
-    "securities_with_prices": 457,
-    "coverage_percent": 79.2,
-    "latest_price_date": "2026-12-25"
-  }
+  &quot;data&quot;: {
+    &quot;schema_version&quot;: &quot;t21_log_head.v1&quot;,
+    &quot;available&quot;: true,
+    &quot;tree_size&quot;: 757239,
+    &quot;root_hash&quot;: &quot;b6c858d10fec5b6431a3e2c91f4df2709cca7dbb6c6c6add758f2002a6c8a3f6&quot;,
+    &quot;as_of&quot;: &quot;2027-01-01T11:43:50.632770Z&quot;
+  },
+  &quot;api_version&quot;: &quot;7.9.0&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T11:46:42Z&quot;,
+  &quot;request_id&quot;: &quot;0b690a46-5c4b-40ff-8b63-8131f53c0873&quot;,
+  &quot;endpoint&quot;: &quot;/v1/transparency-log/head&quot;,
+  &quot;params&quot;: {},
+  &quot;access&quot;: { &quot;tier&quot;: &quot;public&quot; }
 }</code></pre>
 <h2>Жагсаалт</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Параметр, талбар</th><th scope="col">Утга</th></tr></thead><tbody>
@@ -46,4 +47,4 @@
 <p>Өгөгдөл нэмэх, засахад хувилбар өөрчлөгдөхгүй.</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>
+ <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/stock-market-data-api/">Хувьцааны өгөгдлийн API</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

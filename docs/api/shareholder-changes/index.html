@@ -11,10 +11,9 @@
   <div class="api-operation">
  <p class="api-method"><code>GET <wbr>/v1<wbr>/companies<wbr>/{symbol}<wbr>/shareholders<wbr>/changes</code></p>
  <p>Монголын компаниудын одоогийн хувьцаа эзэмшигчид, эзэмшлийн түүх, нийтэлсэн өөрчлөлтийг тусад нь буцаана.</p>
- <p class="api-access"><a href="/docs/access/">Pro, Enterprise</a> · <code>ownership:read</code></p>
+ <p class="api-access"><span><span class="whole">APU-д</span> API түлхүүр шаардахгүй.</span> <span>Бусад үнэт цаас</span> <a href="/docs/access/">Pro, Enterprise</a> · <code>ownership:read</code></p>
  <h2>Хүсэлт</h2>
- <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/companies/APU/shareholders/changes&quot; \
-  -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
+ <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/companies/APU/shareholders/changes&quot;</code></pre>
  <h2>Параметр</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Нэр</th><th scope="col">Төрөл</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Нэр"><code>symbol</code><small>path · заавал</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Үнэт цаасны код. Бондын кодыг URL форматаар кодолно.</td></tr>
 <tr><td data-label="Нэр"><code>include_history</code><small>query · сонголттой</small></td> <td data-label="Төрөл">boolean</td> <td data-label="Утга">Огноотой түүхийг оруулах эсэх. Анхдагч утга <code>true</code>.</td></tr>
 <tr><td data-label="Нэр"><code>include_movement</code><small>query · сонголттой</small></td> <td data-label="Төрөл">boolean</td> <td data-label="Утга">Өөрчлөлтийн жагсаалтыг оруулах эсэх. Анхдагч утга <code>true</code>.</td></tr>
@@ -25,7 +24,7 @@
   &quot;data&quot;: {
     &quot;schema_version&quot;: &quot;ownership_movement.v1&quot;,
     &quot;symbol&quot;: &quot;APU&quot;,
-    &quot;captured_at&quot;: &quot;2026-12-30T05:32:07Z&quot;,
+    &quot;captured_at&quot;: &quot;2027-01-01T05:32:09Z&quot;,
     &quot;current_holders&quot;: [
       {
         &quot;symbol&quot;: &quot;APU&quot;,
@@ -123,9 +122,9 @@
     ],
     &quot;observed_by&quot;: null
   },
-  &quot;api_version&quot;: &quot;7.3.0&quot;,
-  &quot;generated_at&quot;: &quot;2026-12-30T14:09:47Z&quot;,
-  &quot;request_id&quot;: &quot;2700b7a3-ae74-4428-8588-2b1c33a8f905&quot;,
+  &quot;api_version&quot;: &quot;7.11.0&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T12:55:43Z&quot;,
+  &quot;request_id&quot;: &quot;4f99d7b4-deac-4017-837f-ecd2d65b7211&quot;,
   &quot;endpoint&quot;: &quot;/v1/companies/{symbol}/shareholders/changes&quot;,
   &quot;params&quot;: {
     &quot;symbol&quot;: &quot;APU&quot;,
@@ -134,7 +133,7 @@
     &quot;include_additional&quot;: true,
     &quot;observed_by&quot;: null
   },
-  &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
+  &quot;access&quot;: { &quot;tier&quot;: &quot;public&quot; }
 }</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Талбар</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Талбар"><code>data.<wbr>current_holders</code><small>array</small></td> <td data-label="Утга">Хамгийн сүүлийн жагсаалт.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>history_observations</code><small>array</small></td> <td data-label="Утга">Огноотой эзэмшлийн түүх.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>history_observations[].<wbr>percent</code><small>number | null</small></td> <td data-label="Утга">Эзэмшлийн хувь.</td></tr>
@@ -160,4 +159,4 @@
 <li><a href="/docs/guides/mcp/">MCP</a></li></ul></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>
+ <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/stock-market-data-api/">Хувьцааны өгөгдлийн API</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

@@ -10,15 +10,6 @@
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Байршил"><a href="/docs/">Баримт бичиг</a> <span aria-hidden="true">/</span> Лавлах <span aria-hidden="true">/</span> <span aria-current="page">Алдааны код</span></nav><div class="docs-title"><h1>Алдааны код</h1></div>
   <h2>Алдааны бүтэц</h2>
 <p>Алдааг RFC 9457 (Problem Details) хэлбэрээр буцаана. <code>Content-Type</code> нь <code>application/problem+json</code>.</p>
-<pre class="doc-code" tabindex="0"><code>{
-  "type": "https://t21.one/docs/errors#scope_missing",
-  "title": "Forbidden",
-  "status": 403,
-  "detail": "This API key doesn’t have the required scope. Request the scope in the Developer Platform, then create a key with it.",
-  "instance": "/v1/financial-ratios",
-  "code": "scope_missing",
-  "request_id": "&lt;request ID&gt;"
-}</code></pre>
 <ul>
 <li><code>code</code>: <code>/v1/</code> хувилбарт өөрчлөгдөхгүй.</li>
 <li><code>detail</code>: алдааны тайлбар. Үг хэллэг нь өөрчлөгдөж болно.</li>
@@ -60,7 +51,6 @@
 <tr><td data-label="Код"><span id="rate_limit_exceeded"></span><code>rate_limit_exceeded</code></td><td data-label="HTTP">429</td><td data-label="Тайлбар">Минутын хүсэлтийн хязгаар хэтэрсэн. <code>Retry-After</code> <span class="whole">header-т</span> заасан секундийн дараа дахин илгээнэ.</td></tr>
 <tr><td data-label="Код"><span id="internal_server_error"></span><code>internal_server_error</code></td><td data-label="HTTP">500</td><td data-label="Тайлбар">Серверийн дотоод алдаа. Алдаа давтагдвал <code>request_id</code>-г хавсарган мэдэгдэнэ үү.</td></tr>
 <tr><td data-label="Код"><span id="stored_data_invalid"></span><code>stored_data_invalid</code></td><td data-label="HTTP">500</td><td data-label="Тайлбар">Серверийн дотоод алдаа. <code>request_id</code>-г хавсарган мэдэгдэнэ үү.</td></tr>
-<tr><td data-label="Код"><span id="conflicting_source_data"></span><code>conflicting_source_data</code></td><td data-label="HTTP">502</td><td data-label="Тайлбар">Эх сурвалжийн өгөгдөл зөрүүтэй. <code>request_id</code>-г хавсарган мэдэгдэнэ үү.</td></tr>
 <tr><td data-label="Код"><span id="service_unavailable"></span><code>service_unavailable</code></td><td data-label="HTTP">503</td><td data-label="Тайлбар">Үйлчилгээ түр ажиллахгүй байна. Хүсэлтийг дахин илгээнэ.</td></tr>
 <tr><td data-label="Код"><span id="key_check_unavailable"></span><code>key_check_unavailable</code></td><td data-label="HTTP">503</td><td data-label="Тайлбар">API түлхүүр шалгах үйлчилгээ түр ажиллахгүй байна. Хүсэлтийг дахин илгээнэ.</td></tr>
 </tbody></table></div>
@@ -76,4 +66,4 @@
 </tbody></table></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>
+ <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/stock-market-data-api/">Хувьцааны өгөгдлийн API</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

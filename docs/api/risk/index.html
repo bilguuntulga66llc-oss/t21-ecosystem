@@ -11,10 +11,9 @@
   <div class="api-operation">
  <p class="api-method"><code>GET <wbr>/v1<wbr>/securities<wbr>/{symbol}<wbr>/risk</code></p>
  <p>Монголын хувьцааны хэлбэлзэл, хамгийн их уналт, өдрийн хамгийн их өөрчлөлт, хэвийн бус өгөөжийг хуваалтаар тохируулсан хаалтын ханшаас тооцно.</p>
- <p class="api-access"><a href="/docs/access/">Pro, Enterprise</a> · <code>market:read</code></p>
+ <p class="api-access"><span><span class="whole">APU-д</span> API түлхүүр шаардахгүй.</span> <span>Бусад үнэт цаас</span> <a href="/docs/access/">Pro, Enterprise</a> · <code>market:read</code></p>
  <h2>Хүсэлт</h2>
- <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/securities/APU/risk&quot; \
-  -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
+ <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/securities/APU/risk&quot;</code></pre>
  <h2>Параметр</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Нэр</th><th scope="col">Төрөл</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Нэр"><code>symbol</code><small>path · заавал</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Үнэт цаасны код. Бондын кодыг URL форматаар кодолно.</td></tr>
 <tr><td data-label="Нэр"><code>as_of</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Сүүлийн арилжааны өдөр, <code>YYYY-MM-DD</code>. Үүнээс хойш зарласан хуваалтыг тооцохгүй.</td></tr>
 <tr><td data-label="Нэр"><code>window</code><small>query · сонголттой</small></td> <td data-label="Төрөл">integer · 2–2000</td> <td data-label="Утга">Тооцоонд орох сүүлийн өдрийн өгөөжийн тоо. Анхдагч утга <code>250</code>.</td></tr>
@@ -28,10 +27,10 @@
     &quot;basis&quot;: &quot;split_adjusted&quot;,
     &quot;splits_known&quot;: true,
     &quot;method_version&quot;: &quot;risk_measures.v2&quot;,
-    &quot;sessions&quot;: { &quot;count&quot;: 251, &quot;first&quot;: &quot;2025-12-22&quot;, &quot;last&quot;: &quot;2026-12-28&quot; },
+    &quot;sessions&quot;: { &quot;count&quot;: 251, &quot;first&quot;: &quot;2025-12-24&quot;, &quot;last&quot;: &quot;2026-12-31&quot; },
     &quot;volatility&quot;: {
-      &quot;daily&quot;: 0.01118766,
-      &quot;annualized&quot;: 0.17759857,
+      &quot;daily&quot;: 0.01119443,
+      &quot;annualized&quot;: 0.17770612,
       &quot;annualization_factor&quot;: 252,
       &quot;returns&quot;: 250,
       &quot;definition&quot;: &quot;Sample standard deviation (n - 1) of the window&#39;s daily returns; annualized by the square root of the annualization factor.&quot;
@@ -88,11 +87,11 @@
     },
     &quot;nulls&quot;: {},
     &quot;order_book&quot;: &quot;regular&quot;,
-    &quot;captured_at&quot;: &quot;2026-12-29T01:01:23Z&quot;
+    &quot;captured_at&quot;: &quot;2027-01-01T01:01:20Z&quot;
   },
-  &quot;api_version&quot;: &quot;7.3.0&quot;,
-  &quot;generated_at&quot;: &quot;2026-12-30T14:09:50Z&quot;,
-  &quot;request_id&quot;: &quot;050f78ef-6bde-4aa6-9964-3d3dca0a575e&quot;,
+  &quot;api_version&quot;: &quot;7.11.0&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T12:54:47Z&quot;,
+  &quot;request_id&quot;: &quot;5a7a0cc6-93b8-45ee-92d6-ec7bcff25566&quot;,
   &quot;endpoint&quot;: &quot;/v1/securities/{symbol}/risk&quot;,
   &quot;params&quot;: {
     &quot;symbol&quot;: &quot;APU&quot;,
@@ -102,7 +101,7 @@
     &quot;anomaly_threshold&quot;: 3.5,
     &quot;anomaly_min_periods&quot;: 15
   },
-  &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
+  &quot;access&quot;: { &quot;tier&quot;: &quot;public&quot; }
 }</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Талбар</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Талбар"><code>data.<wbr>splits_known</code><small>boolean</small></td> <td data-label="Утга">Хуваалтын мэдээлэл байгаа эсэх.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>sessions.<wbr>count</code><small>integer</small></td> <td data-label="Утга">Арилжааны өдрийн тоо.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>volatility.<wbr>daily</code><small>number | null</small></td> <td data-label="Утга">Өдрийн өгөөжийн түүврийн стандарт хазайлт, аравтын бутархайгаар.</td></tr>
@@ -124,4 +123,4 @@
 <li><a href="/docs/guides/mcp/">MCP</a></li></ul></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>
+ <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/stock-market-data-api/">Хувьцааны өгөгдлийн API</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

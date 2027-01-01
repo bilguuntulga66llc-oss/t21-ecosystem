@@ -11,10 +11,9 @@
   <div class="api-operation">
  <p class="api-method"><code>GET <wbr>/v1<wbr>/companies<wbr>/{symbol}<wbr>/shareholders<wbr>/changes</code></p>
  <p>Current shareholders of Mongolian companies, dated holdings, and published changes in ownership, in separate lists.</p>
- <p class="api-access"><a href="/en/docs/access/">Pro and Enterprise</a> · <code>ownership:read</code></p>
+ <p class="api-access"><span>No API key required for APU.</span> <span>Other securities</span> <a href="/en/docs/access/">Pro and Enterprise</a> · <code>ownership:read</code></p>
  <h2>Request</h2>
- <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/companies/APU/shareholders/changes&quot; \
-  -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
+ <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/companies/APU/shareholders/changes&quot;</code></pre>
  <h2>Parameters</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Name"><code>symbol</code><small>path · required</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Trading symbol. URL-encode bond symbols.</td></tr>
 <tr><td data-label="Name"><code>include_history</code><small>query · optional</small></td> <td data-label="Type">boolean</td> <td data-label="Meaning">Include dated holdings. Default <code>true</code>.</td></tr>
 <tr><td data-label="Name"><code>include_movement</code><small>query · optional</small></td> <td data-label="Type">boolean</td> <td data-label="Meaning">Include published changes. Default <code>true</code>.</td></tr>
@@ -25,7 +24,7 @@
   &quot;data&quot;: {
     &quot;schema_version&quot;: &quot;ownership_movement.v1&quot;,
     &quot;symbol&quot;: &quot;APU&quot;,
-    &quot;captured_at&quot;: &quot;2026-12-30T05:32:07Z&quot;,
+    &quot;captured_at&quot;: &quot;2027-01-01T05:32:09Z&quot;,
     &quot;current_holders&quot;: [
       {
         &quot;symbol&quot;: &quot;APU&quot;,
@@ -123,9 +122,9 @@
     ],
     &quot;observed_by&quot;: null
   },
-  &quot;api_version&quot;: &quot;7.3.0&quot;,
-  &quot;generated_at&quot;: &quot;2026-12-30T14:09:47Z&quot;,
-  &quot;request_id&quot;: &quot;2700b7a3-ae74-4428-8588-2b1c33a8f905&quot;,
+  &quot;api_version&quot;: &quot;7.11.0&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T12:55:43Z&quot;,
+  &quot;request_id&quot;: &quot;4f99d7b4-deac-4017-837f-ecd2d65b7211&quot;,
   &quot;endpoint&quot;: &quot;/v1/companies/{symbol}/shareholders/changes&quot;,
   &quot;params&quot;: {
     &quot;symbol&quot;: &quot;APU&quot;,
@@ -134,7 +133,7 @@
     &quot;include_additional&quot;: true,
     &quot;observed_by&quot;: null
   },
-  &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
+  &quot;access&quot;: { &quot;tier&quot;: &quot;public&quot; }
 }</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Field"><code>data.<wbr>current_holders</code><small>array</small></td> <td data-label="Meaning">Latest shareholder list.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>history_observations</code><small>array</small></td> <td data-label="Meaning">Dated holdings.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>history_observations[].<wbr>percent</code><small>number | null</small></td> <td data-label="Meaning">Percentage held.</td></tr>
@@ -160,4 +159,4 @@
 <li><a href="/en/docs/guides/mcp/">MCP</a></li></ul></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>
+ <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/stock-market-data-api/">Stock market data API</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>

@@ -15,6 +15,7 @@
 <tr><td data-label="Өгөгдөл">Компанийн танилцуулга</td> <td data-label="Endpoint"><div><code>/v1<wbr>/companies</code></div>
 <div><code>/v1<wbr>/companies<wbr>/{symbol}</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>reference:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Зах зээлийн үнэлгээ</td> <td data-label="Endpoint"><div><code>/v1<wbr>/companies</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>reference:read</code></td></tr>
+<tr><td data-label="Өгөгдөл">Бодлогын хүү</td> <td data-label="Endpoint"><div><code>/v1<wbr>/macro<wbr>/policy-rates</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>reference:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Өдрийн ханш</td> <td data-label="Endpoint"><div><code>/v1<wbr>/prices</code></div>
 <div><a href="/docs/api/prices/"><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/prices</code></a></div></td> <td data-label="Scope (бүтэн түүх)"><code>market:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Өдрийн арилжааны дэлгэрэнгүй</td> <td data-label="Endpoint"><div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/trading-history</code></div>
@@ -38,8 +39,6 @@
 <div><a href="/docs/api/valuation-inputs/"><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/valuation-history<wbr>/inputs</code></a></div></td> <td data-label="Scope (бүтэн түүх)"><code>analytics:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Эзэмшлийн төвлөрөл</td> <td data-label="Endpoint"><div><code>/v1<wbr>/ownership-concentration</code></div>
 <div><a href="/docs/api/ownership-concentration/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/ownership-concentration</code></a></div></td> <td data-label="Scope (бүтэн түүх)"><code>analytics:read</code></td></tr>
-<tr><td data-label="Өгөгдөл">Тайлангийн тулгалт</td> <td data-label="Endpoint"><div><code>/v1<wbr>/statement-reconciliation</code></div>
-<div><a href="/docs/api/statement-reconciliation/"><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/statement-reconciliation</code></a></div></td> <td data-label="Scope (бүтэн түүх)"><code>analytics:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Мэдлэгийн граф</td> <td data-label="Endpoint"><div><code>/v1<wbr>/companies<wbr>/{symbol}<wbr>/knowledge-graph</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>analytics:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Ханшийн түүхийн шалгалт</td> <td data-label="Endpoint"><div><code>/v1<wbr>/securities<wbr>/{symbol}<wbr>/price-integrity</code></div></td> <td data-label="Scope (бүтэн түүх)"><code>analytics:read</code></td></tr>
 <tr><td data-label="Өгөгдөл">Мэдэгдэл</td> <td data-label="Endpoint"><div><code>/v1<wbr>/disclosures</code></div>
@@ -77,9 +76,9 @@
 <tr><td data-label="Өгөгдлийн багц"><a href="/data/ownership-concentration/">Эзэмшлийн төвлөрөл</a></td> <td data-label="Шинэчлэлт">Эзэмшлийн жагсаалт шинэчлэгдэх бүрд</td> <td data-label="Файлын жагсаалт · JSON"><a href="https://api.t21.one/v1/datasets/ds_mw8eahq6/files">ds_mw8eahq6</a></td></tr>
 <tr><td data-label="Өгөгдлийн багц"><a href="/data/risk-measures/">Эрсдэлийн хэмжүүр</a></td> <td data-label="Шинэчлэлт">Арилжааны өдөр бүр</td> <td data-label="Файлын жагсаалт · JSON"><a href="https://api.t21.one/v1/datasets/ds_fjk0z3k2/files">ds_fjk0z3k2</a></td></tr>
 <tr><td data-label="Өгөгдлийн багц"><a href="/data/total-return/">Нийт өгөөж</a></td> <td data-label="Шинэчлэлт">Арилжааны өдөр бүр</td> <td data-label="Файлын жагсаалт · JSON"><a href="https://api.t21.one/v1/datasets/ds_bb73y133/files">ds_bb73y133</a></td></tr>
-<tr><td data-label="Өгөгдлийн багц"><a href="/data/statement-reconciliation/">Санхүүгийн тайлангийн тулгалт</a></td> <td data-label="Шинэчлэлт">Шинэ тайлан гарах бүрд</td> <td data-label="Файлын жагсаалт · JSON"><a href="https://api.t21.one/v1/datasets/ds_apw1yjdm/files">ds_apw1yjdm</a></td></tr>
 <tr><td data-label="Өгөгдлийн багц"><a href="/data/official-statistics/">Албан ёсны статистик</a></td> <td data-label="Шинэчлэлт">Сар, улирал бүр</td> <td data-label="Файлын жагсаалт · JSON"><a href="https://api.t21.one/v1/datasets/ds_t9tbh2ze/files">ds_t9tbh2ze</a></td></tr>
+<tr><td data-label="Өгөгдлийн багц"><a href="/data/policy-rates/">Бодлогын хүү</a> · 2017 оноос</td> <td data-label="Шинэчлэлт">Шийдвэр зарлагдах бүрд</td> <td data-label="Файлын жагсаалт · JSON"><a href="https://api.t21.one/v1/datasets/ds_v3p8kq6d/files">ds_v3p8kq6d</a></td></tr>
 </tbody></table></section></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>
+ <nav aria-label="Нэмэлт цэс" class="footnav"><a href="/data/">Өгөгдөл</a><a href="/developers/">Хөгжүүлэгчдэд</a><a href="/docs/">Баримт бичиг</a><a href="/pricing/">Үнэ</a><a href="/about/">T21-ийн тухай</a><a href="/stock-market-data-api/">Хувьцааны өгөгдлийн API</a><a href="/docs/changelog/">Өөрчлөлтийн түүх</a><a href="/terms/">Үйлчилгээний нөхцөл</a><a href="/privacy/">Нууцлал</a><a href="/contact/">Холбоо барих</a></nav></div></footer></body></html>

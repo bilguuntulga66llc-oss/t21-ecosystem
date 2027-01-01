@@ -11,10 +11,9 @@
   <div class="api-operation">
  <p class="api-method"><code>GET <wbr>/v1<wbr>/securities<wbr>/{symbol}<wbr>/total-return</code></p>
  <p>Daily price and total returns for Mongolian stocks, adjusted for splits. Gross dividends are included on the ex-dividend date.</p>
- <p class="api-access"><a href="/en/docs/access/">Pro and Enterprise</a> · <code>market:read</code></p>
+ <p class="api-access"><span>No API key required for APU.</span> <span>Other securities</span> <a href="/en/docs/access/">Pro and Enterprise</a> · <code>market:read</code></p>
  <h2>Request</h2>
- <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/securities/APU/total-return?limit=5&quot; \
-  -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
+ <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/securities/APU/total-return?limit=5&quot;</code></pre>
  <h2>Parameters</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Name"><code>symbol</code><small>path · required</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Trading symbol. URL-encode bond symbols.</td></tr>
 <tr><td data-label="Name"><code>as_of</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Last trading day, <code>YYYY-MM-DD</code>. Excludes dividends and splits announced later.</td></tr>
 <tr><td data-label="Name"><code>observed_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Data as of this time. Date or time, ISO 8601. A date alone means the end of that day, UTC. Omit for the latest data.</td></tr>
@@ -34,7 +33,6 @@
       &quot;dividends&quot;: &quot;Before tax, per share held at the start of the period, and reinvested at the close of the ex-dividend date.&quot;,
       &quot;ex_date&quot;: &quot;The first trading day on which a purchase settles after the record date.&quot;,
       &quot;settlement_source&quot;: &quot;Mongolian Stock Exchange, 2023 annual report: T+2 settlement introduced 2023-05-03&quot;,
-      &quot;amounts&quot;: &quot;A dividend is excluded when another record contradicts its amount. The total return of that day is null.&quot;,
       &quot;index&quot;: &quot;Starts at 1 on the trading day before the first known total return, then compounds.&quot;
     },
     &quot;coverage&quot;: {
@@ -73,7 +71,8 @@
         &quot;applied_date&quot;: &quot;2025-08-15&quot;,
         &quot;settlement_days&quot;: 2,
         &quot;per_share_adjusted&quot;: 65,
-        &quot;status&quot;: &quot;taken&quot;
+        &quot;status&quot;: &quot;taken&quot;,
+        &quot;condition&quot;: &quot;available&quot;
       },
       {
         &quot;record_date&quot;: &quot;2026-04-02&quot;,
@@ -92,7 +91,8 @@
         &quot;applied_date&quot;: &quot;2026-04-01&quot;,
         &quot;settlement_days&quot;: 2,
         &quot;per_share_adjusted&quot;: 65,
-        &quot;status&quot;: &quot;taken&quot;
+        &quot;status&quot;: &quot;taken&quot;,
+        &quot;condition&quot;: &quot;available&quot;
       },
       {
         &quot;record_date&quot;: &quot;2026-09-03&quot;,
@@ -114,10 +114,35 @@
         &quot;applied_date&quot;: &quot;2026-09-02&quot;,
         &quot;settlement_days&quot;: 2,
         &quot;per_share_adjusted&quot;: 80,
-        &quot;status&quot;: &quot;taken&quot;
+        &quot;status&quot;: &quot;taken&quot;,
+        &quot;condition&quot;: &quot;available&quot;
       }
     ],
     &quot;returns&quot;: [
+      {
+        &quot;date&quot;: &quot;2026-12-31&quot;,
+        &quot;close&quot;: 1079,
+        &quot;previous_date&quot;: &quot;2026-12-30&quot;,
+        &quot;split_ratio&quot;: 1,
+        &quot;dividend&quot;: 0,
+        &quot;price_return&quot;: 0,
+        &quot;total_return&quot;: 0,
+        &quot;total_return_index&quot;: 3.7830600824945964,
+        &quot;index_base&quot;: &quot;2018-02-19&quot;,
+        &quot;nulls&quot;: {}
+      },
+      {
+        &quot;date&quot;: &quot;2026-12-30&quot;,
+        &quot;close&quot;: 1079,
+        &quot;previous_date&quot;: &quot;2026-12-28&quot;,
+        &quot;split_ratio&quot;: 1,
+        &quot;dividend&quot;: 0,
+        &quot;price_return&quot;: 0.008411214953271129,
+        &quot;total_return&quot;: 0.008411214953271129,
+        &quot;total_return_index&quot;: 3.7830600824945964,
+        &quot;index_base&quot;: &quot;2018-02-19&quot;,
+        &quot;nulls&quot;: {}
+      },
       {
         &quot;date&quot;: &quot;2026-12-28&quot;,
         &quot;close&quot;: 1070,
@@ -153,39 +178,15 @@
         &quot;total_return_index&quot;: 3.747999284695758,
         &quot;index_base&quot;: &quot;2018-02-19&quot;,
         &quot;nulls&quot;: {}
-      },
-      {
-        &quot;date&quot;: &quot;2026-12-23&quot;,
-        &quot;close&quot;: 1068,
-        &quot;previous_date&quot;: &quot;2026-12-22&quot;,
-        &quot;split_ratio&quot;: 1,
-        &quot;dividend&quot;: 0,
-        &quot;price_return&quot;: 0.0028169014084507005,
-        &quot;total_return&quot;: 0.0028169014084507005,
-        &quot;total_return_index&quot;: 3.744493204915875,
-        &quot;index_base&quot;: &quot;2018-02-19&quot;,
-        &quot;nulls&quot;: {}
-      },
-      {
-        &quot;date&quot;: &quot;2026-12-22&quot;,
-        &quot;close&quot;: 1065,
-        &quot;previous_date&quot;: &quot;2026-12-21&quot;,
-        &quot;split_ratio&quot;: 1,
-        &quot;dividend&quot;: 0,
-        &quot;price_return&quot;: -0.006529850746268662,
-        &quot;total_return&quot;: -0.006529850746268662,
-        &quot;total_return_index&quot;: 3.7339749655762233,
-        &quot;index_base&quot;: &quot;2018-02-19&quot;,
-        &quot;nulls&quot;: {}
       }
     ],
     &quot;has_more&quot;: true,
-    &quot;next_cursor&quot;: &quot;W1siMjAyNi0xMi0yMiJdLDEsIjA2OTFlOTgxMTk0NWU3NGEiXQ&quot;,
-    &quot;captured_at&quot;: &quot;2026-12-29T01:01:23Z&quot;
+    &quot;next_cursor&quot;: &quot;W1siMjAyNi0xMi0yNCJdLDEsIjA2OTFlOTgxMTk0NWU3NGEiXQ&quot;,
+    &quot;captured_at&quot;: &quot;2027-01-01T01:01:20Z&quot;
   },
-  &quot;api_version&quot;: &quot;7.3.0&quot;,
-  &quot;generated_at&quot;: &quot;2026-12-30T14:09:50Z&quot;,
-  &quot;request_id&quot;: &quot;88a0735c-6cfc-4ff5-995d-50a988c3a532&quot;,
+  &quot;api_version&quot;: &quot;7.11.0&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T12:54:41Z&quot;,
+  &quot;request_id&quot;: &quot;ad9006ce-f58d-45bc-b22e-a6f47444506f&quot;,
   &quot;endpoint&quot;: &quot;/v1/securities/{symbol}/total-return&quot;,
   &quot;params&quot;: {
     &quot;symbol&quot;: &quot;APU&quot;,
@@ -196,7 +197,7 @@
     &quot;limit&quot;: 5,
     &quot;cursor&quot;: null
   },
-  &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
+  &quot;access&quot;: { &quot;tier&quot;: &quot;public&quot; }
 }</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Field"><code>data.<wbr>returns[].<wbr>date</code><small>string</small></td> <td data-label="Meaning">Trading date.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>returns[].<wbr>previous_date</code><small>string | null</small></td> <td data-label="Meaning">Previous date with a trade.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>returns[].<wbr>split_ratio</code><small>number</small></td> <td data-label="Meaning">Split ratio: new shares per old share. 1 without a split.</td></tr>
@@ -209,6 +210,7 @@
 <tr><td data-label="Field"><code>data.<wbr>returns[].<wbr>index_base</code><small>string | null</small></td> <td data-label="Meaning">Base date of the index.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>distributions[].<wbr>ex_date</code><small>string | null</small></td> <td data-label="Meaning">Ex-dividend date.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>distributions[].<wbr>applied_date</code><small>string | null</small></td> <td data-label="Meaning">Date the dividend is included in the return.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>distributions[].<wbr>condition</code><small>string</small></td> <td data-label="Meaning">Condition of the data. <code>available</code>: no known issues. <code>degraded</code>: data may be missing or incorrect.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>next_cursor</code><small>string | null</small></td> <td data-label="Meaning">Cursor for the next page. Null on the last page.</td></tr></tbody></table></div>
  <h2>Errors</h2>
  <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">HTTP</th><th scope="col">Error</th></tr></thead><tbody><tr><td data-label="HTTP">401</td> <td data-label="Error"><a href="/en/docs/errors/#api_key_required"><code>api_key_required</code></a>, <a href="/en/docs/errors/#credential_invalid"><code>credential_invalid</code></a></td></tr>
@@ -224,4 +226,4 @@
 <li><a href="/en/docs/guides/mcp/">MCP</a></li></ul></div></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/en/" aria-label="T21 home"><span class="brand-symbol">T21</span></a><small>© T21</small></div>
- <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>
+ <nav aria-label="More" class="footnav"><a href="/en/data/">Data</a><a href="/en/developers/">Developers</a><a href="/en/docs/">Docs</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a href="/en/stock-market-data-api/">Stock market data API</a><a href="/en/docs/changelog/">Changelog</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy</a><a href="/en/contact/">Contact</a></nav></div></footer></body></html>
