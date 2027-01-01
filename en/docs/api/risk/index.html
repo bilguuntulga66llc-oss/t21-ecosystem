@@ -103,13 +103,13 @@
     &quot;anomaly_min_periods&quot;: 15
   },
   &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
-}</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Field"><code>data.<wbr>splits_known</code><small>boolean</small></td> <td data-label="Meaning">Whether split information is available. Without it, a split can appear as a large price move.</td></tr>
+}</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Field"><code>data.<wbr>splits_known</code><small>boolean</small></td> <td data-label="Meaning">Whether split data is available.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>sessions.<wbr>count</code><small>integer</small></td> <td data-label="Meaning">Trading sessions.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>volatility.<wbr>daily</code><small>number | null</small></td> <td data-label="Meaning">Sample standard deviation of daily returns as a fraction.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>volatility.<wbr>annualized</code><small>number | null</small></td> <td data-label="Meaning">Annualized volatility as a fraction.</td></tr>
-<tr><td data-label="Field"><code>data.<wbr>max_drawdown.<wbr>value</code><small>number | null</small></td> <td data-label="Meaning">Largest peak-to-trough decline as a negative fraction.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>max_drawdown.<wbr>value</code><small>number | null</small></td> <td data-label="Meaning">Maximum drawdown, as a negative fraction.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>largest_move.<wbr>value</code><small>number | null</small></td> <td data-label="Meaning">Daily return of greatest magnitude as a fraction.</td></tr>
-<tr><td data-label="Field"><code>data.<wbr>return_anomalies.<wbr>items</code><small>array</small></td> <td data-label="Meaning">Days with absolute <code>robust_z</code> at or above the threshold.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>return_anomalies.<wbr>items</code><small>array</small></td> <td data-label="Meaning">Days with outlier returns.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>nulls</code><small>object</small></td> <td data-label="Meaning">Reason for each null measure.</td></tr></tbody></table></div>
  <h2>Errors</h2>
  <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">HTTP</th><th scope="col">Error</th></tr></thead><tbody><tr><td data-label="HTTP">401</td> <td data-label="Error"><a href="/en/docs/errors/#api_key_required"><code>api_key_required</code></a>, <a href="/en/docs/errors/#credential_invalid"><code>credential_invalid</code></a></td></tr>

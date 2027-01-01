@@ -17,7 +17,7 @@
   -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
  <h2>Parameters</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Name"><code>symbol</code><small>path · required</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Trading symbol. URL-encode bond symbols.</td></tr>
 <tr><td data-label="Name"><code>published_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Reports published on or before this date, <code>YYYY-MM-DD</code>. <small>Scope · <code>financials:read</code></small></td></tr>
-<tr><td data-label="Name"><code>observed_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">ISO 8601 date or timestamp. Returns data known by that instant or the end of that UTC day. Omit for the latest data. <small>Scope · <code>financials:read</code></small></td></tr></tbody></table></div>
+<tr><td data-label="Name"><code>observed_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Data as of this time. Date or time, ISO 8601. A date alone means the end of that day, UTC. Omit for the latest data. <small>Scope · <code>financials:read</code></small></td></tr></tbody></table></div>
  <h2 id="response">Response</h2>
  <p class="api-abridged">Abridged.</p><div class="api-json"><pre class="doc-code" tabindex="0"><code>{
   &quot;data&quot;: {
@@ -63,9 +63,9 @@
   &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
 }</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Field"><code>data.<wbr>periods[].<wbr>period_key</code><small>string</small></td> <td data-label="Meaning">Reporting period key.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>periods[].<wbr>first_published_date</code><small>string | null</small></td> <td data-label="Meaning">First publication date.</td></tr>
-<tr><td data-label="Field"><code>data.<wbr>periods[].<wbr>values</code><small>object</small></td> <td data-label="Meaning">Figure for each item. The source publishes the figures without a unit.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>periods[].<wbr>values</code><small>object</small></td> <td data-label="Meaning">Published figure for each item. No unit is stated.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>periods[].<wbr>refiled_after_published_by</code><small>boolean | null</small></td> <td data-label="Meaning">Whether the company filed again for that period after <code>published_by</code>.</td></tr>
-<tr><td data-label="Field"><code>data.<wbr>periods[].<wbr>stated_items</code><small>array</small></td> <td data-label="Meaning">Items as published.</td></tr></tbody></table></div>
+<tr><td data-label="Field"><code>data.<wbr>periods[].<wbr>stated_items</code><small>array</small></td> <td data-label="Meaning">All published items.</td></tr></tbody></table></div>
  <h2>Errors</h2>
  <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">HTTP</th><th scope="col">Error</th></tr></thead><tbody><tr><td data-label="HTTP">401</td> <td data-label="Error"><a href="/en/docs/errors/#api_key_required"><code>api_key_required</code></a>, <a href="/en/docs/errors/#credential_invalid"><code>credential_invalid</code></a></td></tr>
 <tr><td data-label="HTTP">403</td> <td data-label="Error"><a href="/en/docs/errors/#scope_missing"><code>scope_missing</code></a>, <a href="/en/docs/errors/#outside_open_access"><code>outside_open_access</code></a></td></tr>

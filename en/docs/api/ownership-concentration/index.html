@@ -18,8 +18,8 @@
  <h2>Parameters</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Name"><code>symbol</code><small>path · required</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Trading symbol. URL-encode bond symbols.</td></tr>
 <tr><td data-label="Name"><code>top_n</code><small>query · optional</small></td> <td data-label="Type">integer · 1–100</td> <td data-label="Meaning">Maximum shareholders to rank. Default <code>10</code>.</td></tr>
 <tr><td data-label="Name"><code>recent_days</code><small>query · optional</small></td> <td data-label="Type">integer · 1–3650</td> <td data-label="Meaning">Length of the disclosure period in days. Default <code>180</code>.</td></tr>
-<tr><td data-label="Name"><code>as_of</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">End of the disclosure period, <code>YYYY-MM-DD</code>. Holdings use the latest list.</td></tr>
-<tr><td data-label="Name"><code>observed_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">ISO 8601 date or timestamp. Returns data known by that instant or the end of that UTC day. Omit for the latest data.</td></tr></tbody></table></div>
+<tr><td data-label="Name"><code>as_of</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">End of the disclosure period, <code>YYYY-MM-DD</code>. Does not apply to holdings.</td></tr>
+<tr><td data-label="Name"><code>observed_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Data as of this time. Date or time, ISO 8601. A date alone means the end of that day, UTC. Omit for the latest data.</td></tr></tbody></table></div>
  <h2 id="response">Response</h2>
  <p class="api-abridged">Abridged.</p><div class="api-json"><pre class="doc-code" tabindex="0"><code>{
   &quot;data&quot;: {

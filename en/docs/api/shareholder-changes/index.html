@@ -19,7 +19,7 @@
 <tr><td data-label="Name"><code>include_history</code><small>query · optional</small></td> <td data-label="Type">boolean</td> <td data-label="Meaning">Include dated holdings. Default <code>true</code>.</td></tr>
 <tr><td data-label="Name"><code>include_movement</code><small>query · optional</small></td> <td data-label="Type">boolean</td> <td data-label="Meaning">Include published changes. Default <code>true</code>.</td></tr>
 <tr><td data-label="Name"><code>include_additional</code><small>query · optional</small></td> <td data-label="Type">boolean</td> <td data-label="Meaning">Include additional holdings. Default <code>true</code>.</td></tr>
-<tr><td data-label="Name"><code>observed_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">ISO 8601 date or timestamp. Returns data known by that instant or the end of that UTC day. Omit for the latest data.</td></tr></tbody></table></div>
+<tr><td data-label="Name"><code>observed_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Data as of this time. Date or time, ISO 8601. A date alone means the end of that day, UTC. Omit for the latest data.</td></tr></tbody></table></div>
  <h2 id="response">Response</h2>
  <p class="api-abridged">Abridged.</p><div class="api-json"><pre class="doc-code" tabindex="0"><code>{
   &quot;data&quot;: {
@@ -141,7 +141,7 @@
 <tr><td data-label="Field"><code>data.<wbr>history_observations[].<wbr>shares</code><small>number | null</small></td> <td data-label="Meaning">Shares held.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>movement_observations</code><small>array</small></td> <td data-label="Meaning">Published changes.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>additional_observations</code><small>array</small></td> <td data-label="Meaning">Holdings from the additional list.</td></tr>
-<tr><td data-label="Field"><code>data.<wbr>snapshots</code><small>array</small></td> <td data-label="Meaning">Holdings grouped by date. Only the current list is complete.</td></tr></tbody></table></div>
+<tr><td data-label="Field"><code>data.<wbr>snapshots</code><small>array</small></td> <td data-label="Meaning">Holdings updated on each date, and the current list.</td></tr></tbody></table></div>
  <h2>Errors</h2>
  <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">HTTP</th><th scope="col">Error</th></tr></thead><tbody><tr><td data-label="HTTP">401</td> <td data-label="Error"><a href="/en/docs/errors/#api_key_required"><code>api_key_required</code></a>, <a href="/en/docs/errors/#credential_invalid"><code>credential_invalid</code></a></td></tr>
 <tr><td data-label="HTTP">403</td> <td data-label="Error"><a href="/en/docs/errors/#scope_missing"><code>scope_missing</code></a>, <a href="/en/docs/errors/#outside_open_access"><code>outside_open_access</code></a></td></tr>

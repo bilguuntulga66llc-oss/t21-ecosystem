@@ -17,7 +17,7 @@
   -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
  <h2>Параметр</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Нэр</th><th scope="col">Төрөл</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Нэр"><code>symbol</code><small>path · заавал</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Үнэт цаасны код. Бондын кодыг URL форматаар кодолно.</td></tr>
 <tr><td data-label="Нэр"><code>as_of</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Сүүлийн арилжааны өдөр, <code>YYYY-MM-DD</code>. Үүнээс хойш зарласан ногдол ашиг, хуваалтыг тооцохгүй.</td></tr>
-<tr><td data-label="Нэр"><code>observed_by</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">ISO 8601 огноо эсвэл цаг. Тухайн үед мэдэгдэж байсан өгөгдлийг буцаана. Огноог UTC өдрийн төгсгөлөөр тооцно. Заагаагүй бол сүүлийн өгөгдлийг авна.</td></tr>
+<tr><td data-label="Нэр"><code>observed_by</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Тухайн үеийн байдлаарх өгөгдөл. Огноо эсвэл цаг, ISO 8601. Зөвхөн огноо заасан бол өдрийн төгсгөл, UTC. Заагаагүй бол сүүлийн өгөгдлийг буцаана.</td></tr>
 <tr><td data-label="Нэр"><code>date_from</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Эхний арилжааны өдөр, <code>YYYY-MM-DD</code>.</td></tr>
 <tr><td data-label="Нэр"><code>date_to</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Сүүлийн арилжааны өдөр, <code>YYYY-MM-DD</code>.</td></tr>
 <tr><td data-label="Нэр"><code>limit</code><small>query · сонголттой</small></td> <td data-label="Төрөл">integer · 1–1000</td> <td data-label="Утга">Нэг хуудасны мөрийн дээд тоо. Анхдагч утга <code>100</code>.</td></tr>
@@ -199,15 +199,15 @@
   &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
 }</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Талбар</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Талбар"><code>data.<wbr>returns[].<wbr>date</code><small>string</small></td> <td data-label="Утга">Арилжааны өдөр.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>returns[].<wbr>previous_date</code><small>string | null</small></td> <td data-label="Утга">Арилжаа хийгдсэн өмнөх өдөр.</td></tr>
-<tr><td data-label="Талбар"><code>data.<wbr>returns[].<wbr>split_ratio</code><small>number</small></td> <td data-label="Утга">Хуваалтын дараа хуучин нэг хувьцаанд ногдох хувьцааны тоо. Хуваалтгүй бол 1.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>returns[].<wbr>split_ratio</code><small>number</small></td> <td data-label="Утга">Хуваалтын харьцаа: хуучин нэг хувьцаанд ногдох шинэ хувьцаа. Хуваалтгүй бол 1.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>returns[].<wbr>close</code><small>number</small></td> <td data-label="Утга">Тохируулаагүй хаалтын ханш.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>returns[].<wbr>price_return</code><small>number | null</small></td> <td data-label="Утга">Ханшийн өгөөж, аравтын бутархайгаар.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>returns[].<wbr>dividend</code><small>number</small></td> <td data-label="Утга"><code>previous_date</code> өдөр эзэмшсэн нэгж хувьцаанд ногдох дүн, төгрөгөөр.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>returns[].<wbr>total_return</code><small>number | null</small></td> <td data-label="Утга">Ногдол ашиг орсон өгөөж, аравтын бутархайгаар.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>returns[].<wbr>total_return_index</code><small>number | null</small></td> <td data-label="Утга">Нийт өгөөжийн индекс.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>returns[].<wbr>nulls</code><small>object</small></td> <td data-label="Утга">Хоосон утгын шалтгаан, талбарын нэрээр.</td></tr>
-<tr><td data-label="Талбар"><code>data.<wbr>returns[].<wbr>index_base</code><small>string | null</small></td> <td data-label="Утга">Индекс эхэлсэн өдөр. Нийт өгөөж тасарвал индекс дахин эхэлнэ.</td></tr>
-<tr><td data-label="Талбар"><code>data.<wbr>distributions[].<wbr>ex_date</code><small>string | null</small></td> <td data-label="Утга">Тухайн ногдол ашгийг авах эрхгүйгээр хувьцаа худалдан авах арилжааны эхний өдөр.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>returns[].<wbr>index_base</code><small>string | null</small></td> <td data-label="Утга">Индексийн суурь өдөр.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>distributions[].<wbr>ex_date</code><small>string | null</small></td> <td data-label="Утга">Ногдол ашгийн эрхгүй арилжих эхний өдөр (ex-dividend date).</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>distributions[].<wbr>applied_date</code><small>string | null</small></td> <td data-label="Утга">Ногдол ашгийг өгөөжид тооцсон огноо.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>next_cursor</code><small>string | null</small></td> <td data-label="Утга">Дараагийн хуудасны <code>cursor</code>. Сүүлийн хуудсанд <code>null</code>.</td></tr></tbody></table></div>
  <h2>Алдаа</h2>

@@ -32,9 +32,8 @@ for row in t21.prices("APU", limit=5).rows:
 <h2>Response</h2>
 <p><code>data.prices</code> starts with the latest day. Share prices are in tugrik.</p>
 <ul>
-<li><code>open</code>, <code>high</code>, <code>low</code>, <code>close</code>: <code>null</code> if there is no price.</li>
-<li><code>change</code>, <code>change_percent</code>: the change from the previous close, as an amount and a percentage (1.5 = 1.5%). Both are <code>null</code> if either closing price is missing.</li>
-<li><code>report_url</code>: the URL of the day’s trading report, or <code>null</code> if the prices do not come from that report.</li>
+<li><code>change</code>, <code>change_percent</code>: the change from the previous close, as an amount and a percentage (1.5 = 1.5%).</li>
+<li><code>report_url</code>: the URL of the day’s trading report.</li>
 <li><a href="/en/docs/concepts/data-quality/"><code>quality.status</code></a>: for any status other than <code>pass</code>, <code>quality.reasons</code> lists the reasons.</li>
 </ul>
 <p>Block trades: <code>GET /v1/securities/{symbol}/block-trades</code>.</p>

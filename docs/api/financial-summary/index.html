@@ -17,7 +17,7 @@
   -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
  <h2>Параметр</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Нэр</th><th scope="col">Төрөл</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Нэр"><code>symbol</code><small>path · заавал</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Үнэт цаасны код. Бондын кодыг URL форматаар кодолно.</td></tr>
 <tr><td data-label="Нэр"><code>published_by</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Энэ өдөр болон түүнээс өмнө нийтэлсэн тайлан, <code>YYYY-MM-DD</code>. <small>Scope · <code>financials:read</code></small></td></tr>
-<tr><td data-label="Нэр"><code>observed_by</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">ISO 8601 огноо эсвэл цаг. Тухайн үед мэдэгдэж байсан өгөгдлийг буцаана. Огноог UTC өдрийн төгсгөлөөр тооцно. Заагаагүй бол сүүлийн өгөгдлийг авна. <small>Scope · <code>financials:read</code></small></td></tr></tbody></table></div>
+<tr><td data-label="Нэр"><code>observed_by</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Тухайн үеийн байдлаарх өгөгдөл. Огноо эсвэл цаг, ISO 8601. Зөвхөн огноо заасан бол өдрийн төгсгөл, UTC. Заагаагүй бол сүүлийн өгөгдлийг буцаана. <small>Scope · <code>financials:read</code></small></td></tr></tbody></table></div>
  <h2 id="response">Хариу</h2>
  <p class="api-abridged">Товчилсон хариу.</p><div class="api-json"><pre class="doc-code" tabindex="0"><code>{
   &quot;data&quot;: {
@@ -61,11 +61,11 @@
   &quot;endpoint&quot;: &quot;/v1/companies/{symbol}/financial-summary&quot;,
   &quot;params&quot;: { &quot;symbol&quot;: &quot;APU&quot;, &quot;published_by&quot;: &quot;&quot;, &quot;observed_by&quot;: null },
   &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
-}</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Талбар</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Талбар"><code>data.<wbr>periods[].<wbr>period_key</code><small>string</small></td> <td data-label="Утга">Тайлангийн үеийн түлхүүр.</td></tr>
+}</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Талбар</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Талбар"><code>data.<wbr>periods[].<wbr>period_key</code><small>string</small></td> <td data-label="Утга">Тайлант үеийн түлхүүр.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>periods[].<wbr>first_published_date</code><small>string | null</small></td> <td data-label="Утга">Анх нийтлэгдсэн огноо.</td></tr>
-<tr><td data-label="Талбар"><code>data.<wbr>periods[].<wbr>values</code><small>object</small></td> <td data-label="Утга">Үзүүлэлт тус бүрийн дүн. Эх сурвалж дүнгийн нэгжийг заагаагүй.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>periods[].<wbr>values</code><small>object</small></td> <td data-label="Утга">Үзүүлэлт бүрийн нийтлэгдсэн дүн. Нэгж заагаагүй.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>periods[].<wbr>refiled_after_published_by</code><small>boolean | null</small></td> <td data-label="Утга"><code>published_by</code> огнооноос хойш тухайн үеийн тайланг дахин нийтэлсэн эсэх.</td></tr>
-<tr><td data-label="Талбар"><code>data.<wbr>periods[].<wbr>stated_items</code><small>array</small></td> <td data-label="Утга">Эх сурвалжид заасан үзүүлэлтүүд.</td></tr></tbody></table></div>
+<tr><td data-label="Талбар"><code>data.<wbr>periods[].<wbr>stated_items</code><small>array</small></td> <td data-label="Утга">Нийтлэгдсэн бүх үзүүлэлт.</td></tr></tbody></table></div>
  <h2>Алдаа</h2>
  <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">HTTP</th><th scope="col">Алдаа</th></tr></thead><tbody><tr><td data-label="HTTP">401</td> <td data-label="Алдаа"><a href="/docs/errors/#api_key_required"><code>api_key_required</code></a>, <a href="/docs/errors/#credential_invalid"><code>credential_invalid</code></a></td></tr>
 <tr><td data-label="HTTP">403</td> <td data-label="Алдаа"><a href="/docs/errors/#scope_missing"><code>scope_missing</code></a>, <a href="/docs/errors/#outside_open_access"><code>outside_open_access</code></a></td></tr>

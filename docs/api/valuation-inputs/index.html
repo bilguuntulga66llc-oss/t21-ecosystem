@@ -18,7 +18,7 @@
  <h2>Параметр</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Нэр</th><th scope="col">Төрөл</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Нэр"><code>symbol</code><small>path · заавал</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Үнэт цаасны код. Бондын кодыг URL форматаар кодолно.</td></tr>
 <tr><td data-label="Нэр"><code>date_from</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Эхний арилжааны өдөр, <code>YYYY-MM-DD</code>.</td></tr>
 <tr><td data-label="Нэр"><code>date_to</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Сүүлийн арилжааны өдөр, <code>YYYY-MM-DD</code>.</td></tr>
-<tr><td data-label="Нэр"><code>observed_by</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">ISO 8601 огноо эсвэл цаг. Тухайн үед мэдэгдэж байсан өгөгдлийг буцаана. Огноог UTC өдрийн төгсгөлөөр тооцно. Заагаагүй бол сүүлийн өгөгдлийг авна.</td></tr></tbody></table></div>
+<tr><td data-label="Нэр"><code>observed_by</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Тухайн үеийн байдлаарх өгөгдөл. Огноо эсвэл цаг, ISO 8601. Зөвхөн огноо заасан бол өдрийн төгсгөл, UTC. Заагаагүй бол сүүлийн өгөгдлийг буцаана.</td></tr></tbody></table></div>
  <h2 id="response">Хариу</h2>
  <p class="api-abridged">Товчилсон хариу.</p><div class="api-json"><pre class="doc-code" tabindex="0"><code>{
   &quot;data&quot;: {
@@ -320,7 +320,7 @@
 <tr><td data-label="Талбар"><code>data.<wbr>captures.<wbr>trading_history</code><small>array</small></td> <td data-label="Утга">Арилжааны түүх.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>captures.<wbr>trading_snapshots</code><small>array</small></td> <td data-label="Утга">Өдрийн арилжааны өгөгдөл.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>captures.<wbr>financial_summary</code><small>array</small></td> <td data-label="Утга">Санхүүгийн хураангуй.</td></tr>
-<tr><td data-label="Талбар"><code>data.<wbr>result</code><small>object</small></td> <td data-label="Утга">Тооцооллын үр дүн. Талбарын нэр нь <code>valuation-history</code> хариунаас ялгаатай.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>result</code><small>object</small></td> <td data-label="Утга">Тооцооллын үр дүн.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>result_sha256</code><small>string</small></td> <td data-label="Утга">Үр дүнгийн SHA-256 хэш.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>bundle_id</code><small>string</small></td> <td data-label="Утга">Параметр, эх өгөгдөл, үр дүнгийн багцын ID.</td></tr></tbody></table></div>
  <h2>Алдаа</h2>

@@ -18,7 +18,7 @@
  <h2>Параметр</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Нэр</th><th scope="col">Төрөл</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Нэр"><code>symbol</code><small>path · заавал</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Үнэт цаасны код. Бондын кодыг URL форматаар кодолно.</td></tr>
 <tr><td data-label="Нэр"><code>date_from</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Эхний арилжааны өдөр, <code>YYYY-MM-DD</code>.</td></tr>
 <tr><td data-label="Нэр"><code>date_to</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Сүүлийн арилжааны өдөр, <code>YYYY-MM-DD</code>.</td></tr>
-<tr><td data-label="Нэр"><code>basis</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга"><code>raw</code> нь тохируулаагүй ханш, ширхэг. <code>split_adjusted</code> нь хуваалтаар сүүлийн арилжааны өдрийн суурьт тохируулсан ханш, ширхэг. <code>split_adjusted</code> сонголтод <code>market:read</code> scope хэрэглэнэ. Анхдагч утга <code>raw</code>.</td></tr>
+<tr><td data-label="Нэр"><code>basis</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга"><code>raw</code> нь тохируулаагүй ханш, ширхэг. <code>split_adjusted</code> нь хуваалтаар сүүлийн арилжааны өдрийн суурьт тохируулсан ханш, ширхэг. <code>split_adjusted</code> сонголтод <code>market:read</code> scope шаардлагатай. Анхдагч утга <code>raw</code>.</td></tr>
 <tr><td data-label="Нэр"><code>limit</code><small>query · сонголттой</small></td> <td data-label="Төрөл">integer · 1–1000</td> <td data-label="Утга">Нэг хуудасны мөрийн дээд тоо. Анхдагч утга <code>100</code>.</td></tr>
 <tr><td data-label="Нэр"><code>cursor</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Өмнөх хариуны <code>data.next_cursor</code> утгыг хэвээр дамжуулна. Хуудас хооронд зөвхөн <code>limit</code> өөрчилж болно. 2048 хүртэл тэмдэгт.</td></tr></tbody></table></div>
  <h2 id="response">Хариу</h2>
@@ -137,16 +137,16 @@
 <tr><td data-label="Талбар"><code>data.<wbr>prices[].<wbr>open</code><small>number | null</small></td> <td data-label="Утга">Нээлтийн ханш.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>prices[].<wbr>high</code><small>number | null</small></td> <td data-label="Утга">Өдрийн дээд ханш.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>prices[].<wbr>low</code><small>number | null</small></td> <td data-label="Утга">Өдрийн доод ханш.</td></tr>
-<tr><td data-label="Талбар"><code>data.<wbr>prices[].<wbr>close</code><small>number | null</small></td> <td data-label="Утга">Албан ёсны хаалтын ханш. Ханшгүй бол <code>null</code>.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>prices[].<wbr>close</code><small>number | null</small></td> <td data-label="Утга">Албан ёсны хаалтын ханш.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>prices[].<wbr>previous_close</code><small>number | null</small></td> <td data-label="Утга">Өмнөх хаалтын ханш.</td></tr>
-<tr><td data-label="Талбар"><code>data.<wbr>prices[].<wbr>change</code><small>number | null</small></td> <td data-label="Утга"><code>close</code>, <code>previous_close</code> хоёрын зөрүү. Аль нэг ханш байхгүй бол <code>null</code>.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>prices[].<wbr>change</code><small>number | null</small></td> <td data-label="Утга">Өмнөх хаалтын ханшаас өөрчлөгдсөн дүн.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>prices[].<wbr>change_percent</code><small>number | null</small></td> <td data-label="Утга">Өмнөх хаалтын ханшаас өөрчлөгдсөн хувь.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>prices[].<wbr>volume</code><small>integer | number | null</small></td> <td data-label="Утга">Арилжсан ширхэг.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>prices[].<wbr>quality.<wbr>status</code><small>string</small></td> <td data-label="Утга">Ханшийн төлөв.</td></tr>
-<tr><td data-label="Талбар"><code>data.<wbr>prices[].<wbr>quality.<wbr>reasons</code><small>array</small></td> <td data-label="Утга">Төлөв <code>pass</code> биш бол шалтгааныг буцаана.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>prices[].<wbr>quality.<wbr>reasons</code><small>array</small></td> <td data-label="Утга"><code>pass</code> биш төлөвийн шалтгаан.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>prices[].<wbr>report_url</code><small>string | null</small></td> <td data-label="Утга">Тухайн өдрийн арилжааны тайлангийн холбоос.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>basis</code><small>string</small></td> <td data-label="Утга">Ханш, ширхэгийн тохируулга.</td></tr>
-<tr><td data-label="Талбар"><code>data.<wbr>share_splits</code><small>object</small></td> <td data-label="Утга"><code>split_adjusted</code> үед тооцсон хуваалт, зарласан мэдэгдэл.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>share_splits</code><small>object</small></td> <td data-label="Утга"><code>split_adjusted</code> ханшид тооцсон хуваалт, түүний мэдэгдэл.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>next_cursor</code><small>string | null</small></td> <td data-label="Утга">Дараагийн хуудасны <code>cursor</code>. Сүүлийн хуудсанд <code>null</code>.</td></tr></tbody></table></div>
  <h2>Алдаа</h2>
  <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">HTTP</th><th scope="col">Алдаа</th></tr></thead><tbody><tr><td data-label="HTTP">401</td> <td data-label="Алдаа"><a href="/docs/errors/#api_key_required"><code>api_key_required</code></a>, <a href="/docs/errors/#credential_invalid"><code>credential_invalid</code></a></td></tr>

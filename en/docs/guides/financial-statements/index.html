@@ -29,9 +29,9 @@ for filing in response["data"]["financial_statements"]:
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Parameter</th><th scope="col">Meaning</th></tr></thead><tbody>
 <tr><td data-label="Parameter"><code>symbol</code></td><td data-label="Meaning">Trading symbol.</td></tr>
 <tr><td data-label="Parameter"><code>year</code></td><td data-label="Meaning">Financial year, 1990–2100.</td></tr>
-<tr><td data-label="Parameter"><code>quarter</code></td><td data-label="Meaning">The quarter in which the period ends, 1–4. An annual statement is quarter 4. Omit <code>year</code> to select that quarter across all years.</td></tr>
+<tr><td data-label="Parameter"><code>quarter</code></td><td data-label="Meaning">Financial quarter, 1–4. An annual statement is quarter 4. Omit <code>year</code> to select that quarter across all years.</td></tr>
 <tr><td data-label="Parameter"><code>published_by</code></td><td data-label="Meaning">Statements published on or before this date, <code>YYYY-MM-DD</code>.</td></tr>
-<tr><td data-label="Parameter"><code>observed_by</code></td><td data-label="Meaning">Date or time (ISO 8601). Returns the data as it was known then.</td></tr>
+<tr><td data-label="Parameter"><code>observed_by</code></td><td data-label="Meaning">Data as of this time. Date or time, ISO 8601.</td></tr>
 </tbody></table></div>
 <p><code>year</code>, <code>quarter</code>, <code>published_by</code>, and <code>observed_by</code> require the <code>financials:read</code> scope.</p>
 <p>Omit both <code>year</code> and <code>quarter</code> to get the latest statement.</p>

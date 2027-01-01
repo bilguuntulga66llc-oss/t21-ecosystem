@@ -662,6 +662,28 @@
 .inner .contact-form + .text-link {
   margin-bottom: 60px;
 }
+.inner .contact-form .legal-consent {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+  font-weight: 400;
+  line-height: 1.55;
+  cursor: pointer;
+}
+.inner .contact-form .legal-consent input {
+  width: 20px;
+  height: 20px;
+  margin: 2px 0 0;
+  padding: 0;
+  accent-color: var(--blue);
+  cursor: pointer;
+}
+.inner .legal-consent a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: var(--blue);
+}
 .inner .contact-form button {
   min-height: 50px;
 }

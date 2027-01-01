@@ -18,7 +18,7 @@
  <h2>Parameters</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Name"><code>symbol</code><small>path · required</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Trading symbol. URL-encode bond symbols.</td></tr>
 <tr><td data-label="Name"><code>date_from</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">First trading day, <code>YYYY-MM-DD</code>.</td></tr>
 <tr><td data-label="Name"><code>date_to</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Last trading day, <code>YYYY-MM-DD</code>.</td></tr>
-<tr><td data-label="Name"><code>observed_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">ISO 8601 date or timestamp. Returns data known by that instant or the end of that UTC day. Omit for the latest data.</td></tr></tbody></table></div>
+<tr><td data-label="Name"><code>observed_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Data as of this time. Date or time, ISO 8601. A date alone means the end of that day, UTC. Omit for the latest data.</td></tr></tbody></table></div>
  <h2 id="response">Response</h2>
  <p class="api-abridged">Abridged.</p><div class="api-json"><pre class="doc-code" tabindex="0"><code>{
   &quot;data&quot;: {
@@ -320,7 +320,7 @@
 <tr><td data-label="Field"><code>data.<wbr>captures.<wbr>trading_history</code><small>array</small></td> <td data-label="Meaning">Trading history.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>captures.<wbr>trading_snapshots</code><small>array</small></td> <td data-label="Meaning">Daily trading snapshots.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>captures.<wbr>financial_summary</code><small>array</small></td> <td data-label="Meaning">Financial summaries.</td></tr>
-<tr><td data-label="Field"><code>data.<wbr>result</code><small>object</small></td> <td data-label="Meaning">Calculation result. Field names differ from the <code>valuation-history</code> response.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>result</code><small>object</small></td> <td data-label="Meaning">Calculation result.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>result_sha256</code><small>string</small></td> <td data-label="Meaning">SHA-256 hash of the result.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>bundle_id</code><small>string</small></td> <td data-label="Meaning">Identifier for the parameters, inputs, and result together.</td></tr></tbody></table></div>
  <h2>Errors</h2>

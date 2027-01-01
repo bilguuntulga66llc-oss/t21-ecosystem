@@ -32,9 +32,8 @@ for row in t21.prices("APU", limit=5).rows:
 <h2>Хариу</h2>
 <p><code>data.prices</code> жагсаалт хамгийн сүүлийн өдрөөс эхэлнэ. Хувьцааны ханшийг төгрөгөөр буцаана.</p>
 <ul>
-<li><code>open</code>, <code>high</code>, <code>low</code>, <code>close</code>: ханш байхгүй бол <code>null</code> буцаана.</li>
-<li><code>change</code>, <code>change_percent</code>: өмнөх хаалтын ханшаас өөрчлөгдсөн дүн, хувь (1.5 = 1.5%). Аль нэг хаалтын ханш нь байхгүй бол <code>null</code> буцаана.</li>
-<li><code>report_url</code>: тухайн өдрийн арилжааны тайлангийн холбоос. Ханшийг тайлангаас аваагүй бол <code>null</code> буцаана.</li>
+<li><code>change</code>, <code>change_percent</code>: өмнөх хаалтын ханшаас өөрчлөгдсөн дүн, хувь (1.5 = 1.5%).</li>
+<li><code>report_url</code>: тухайн өдрийн арилжааны тайлангийн холбоос.</li>
 <li><a href="/docs/concepts/data-quality/"><code>quality.status</code></a>: <code>pass</code> биш бол <code>quality.reasons</code> шалтгааныг буцаана.</li>
 </ul>
 <p>Багцын арилжаа: <code>GET /v1/securities/{symbol}/block-trades</code>.</p>

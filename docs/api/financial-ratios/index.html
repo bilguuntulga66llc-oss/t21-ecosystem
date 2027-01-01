@@ -16,7 +16,7 @@
  <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/companies/APU/financial-ratios&quot; \
   -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
  <h2>Параметр</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Нэр</th><th scope="col">Төрөл</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Нэр"><code>symbol</code><small>path · заавал</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Үнэт цаасны код. Бондын кодыг URL форматаар кодолно.</td></tr>
-<tr><td data-label="Нэр"><code>observed_by</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">ISO 8601 огноо эсвэл цаг. Тухайн үед мэдэгдэж байсан өгөгдлийг буцаана. Огноог UTC өдрийн төгсгөлөөр тооцно. Заагаагүй бол сүүлийн өгөгдлийг авна.</td></tr></tbody></table></div>
+<tr><td data-label="Нэр"><code>observed_by</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Тухайн үеийн байдлаарх өгөгдөл. Огноо эсвэл цаг, ISO 8601. Зөвхөн огноо заасан бол өдрийн төгсгөл, UTC. Заагаагүй бол сүүлийн өгөгдлийг буцаана.</td></tr></tbody></table></div>
  <h2 id="response">Хариу</h2>
  <p class="api-abridged">Товчилсон хариу.</p><div class="api-json"><pre class="doc-code" tabindex="0"><code>{
   &quot;data&quot;: {
@@ -266,10 +266,10 @@
   &quot;endpoint&quot;: &quot;/v1/companies/{symbol}/financial-ratios&quot;,
   &quot;params&quot;: { &quot;symbol&quot;: &quot;APU&quot;, &quot;observed_by&quot;: null },
   &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
-}</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Талбар</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Талбар"><code>data.<wbr>fiscal_years[].<wbr>figures</code><small>object</small></td> <td data-label="Утга"><code>unit_stated</code> нь <code>true</code> бол тооцоонд орсон дүн төгрөгөөр байна.</td></tr>
+}</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Талбар</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Талбар"><code>data.<wbr>fiscal_years[].<wbr>figures</code><small>object</small></td> <td data-label="Утга">Тооцоонд ашигласан дүн. <code>unit_stated</code> нь <code>true</code> бол төгрөгөөр.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>fiscal_years[].<wbr>cells</code><small>object</small></td> <td data-label="Утга">Дүн бүрийг авсан тайлангийн хуудас, нүд, мөрийн нэр.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>fiscal_years[].<wbr>measures</code><small>object</small></td> <td data-label="Утга">Харьцаа, өсөлт аравтын бутархайгаар. <code>roe</code> нь цэвэр ашгийг жилийн эцсийн өөрийн хөрөнгөд хуваасан утга.</td></tr>
-<tr><td data-label="Талбар"><code>data.<wbr>fiscal_years[].<wbr>nulls</code><small>object</small></td> <td data-label="Утга">Утгагүй үзүүлэлт бүрийн шалтгаан.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>fiscal_years[].<wbr>nulls</code><small>object</small></td> <td data-label="Утга">Хоосон үзүүлэлт бүрийн шалтгаан.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>valuation</code><small>object</small></td> <td data-label="Утга">Сүүлийн жилийн тайлангаар тооцсон үнэлгээ.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>valuation_ttm</code><small>object | null</small></td> <td data-label="Утга">Сүүлийн дөрвөн улирлын дүнгээр тооцсон үнэлгээ.</td></tr></tbody></table></div>
  <h2>Алдаа</h2>

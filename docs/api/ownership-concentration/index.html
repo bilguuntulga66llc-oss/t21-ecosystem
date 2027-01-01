@@ -18,8 +18,8 @@
  <h2>Параметр</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Нэр</th><th scope="col">Төрөл</th><th scope="col">Утга</th></tr></thead><tbody><tr><td data-label="Нэр"><code>symbol</code><small>path · заавал</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Үнэт цаасны код. Бондын кодыг URL форматаар кодолно.</td></tr>
 <tr><td data-label="Нэр"><code>top_n</code><small>query · сонголттой</small></td> <td data-label="Төрөл">integer · 1–100</td> <td data-label="Утга">Эрэмбэд багтах эзэмшигчийн дээд тоо. Анхдагч утга <code>10</code>.</td></tr>
 <tr><td data-label="Нэр"><code>recent_days</code><small>query · сонголттой</small></td> <td data-label="Төрөл">integer · 1–3650</td> <td data-label="Утга">Мэдэгдэл хамрах хоногийн тоо. Анхдагч утга <code>180</code>.</td></tr>
-<tr><td data-label="Нэр"><code>as_of</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Мэдэгдэл хамрах сүүлийн өдөр, <code>YYYY-MM-DD</code>. Эзэмшлийн сүүлийн жагсаалтыг хэрэглэнэ.</td></tr>
-<tr><td data-label="Нэр"><code>observed_by</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">ISO 8601 огноо эсвэл цаг. Тухайн үед мэдэгдэж байсан өгөгдлийг буцаана. Огноог UTC өдрийн төгсгөлөөр тооцно. Заагаагүй бол сүүлийн өгөгдлийг авна.</td></tr></tbody></table></div>
+<tr><td data-label="Нэр"><code>as_of</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Мэдэгдэл хамрах сүүлийн өдөр, <code>YYYY-MM-DD</code>. Эзэмшилд үйлчлэхгүй.</td></tr>
+<tr><td data-label="Нэр"><code>observed_by</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Тухайн үеийн байдлаарх өгөгдөл. Огноо эсвэл цаг, ISO 8601. Зөвхөн огноо заасан бол өдрийн төгсгөл, UTC. Заагаагүй бол сүүлийн өгөгдлийг буцаана.</td></tr></tbody></table></div>
  <h2 id="response">Хариу</h2>
  <p class="api-abridged">Товчилсон хариу.</p><div class="api-json"><pre class="doc-code" tabindex="0"><code>{
   &quot;data&quot;: {
@@ -59,8 +59,8 @@
 <tr><td data-label="Талбар"><code>data.<wbr>ownership.<wbr>hhi</code><small>number | null</small></td> <td data-label="Утга">Жагсаалтад багтсан эзэмшигчдийн эзэмшлийн хувийн квадратуудын нийлбэр, 0–10,000.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>ownership.<wbr>record_complete</code><small>boolean</small></td> <td data-label="Утга">Эзэмшигч бүрийн хувь нийтлэгдсэн эсэх.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>governance.<wbr>role_overlap_count</code><small>integer</small></td> <td data-label="Утга"><span class="whole">ТУЗ-ийн</span> гишүүн бөгөөд эрх бүхий албан тушаалтан хүний тоо.</td></tr>
-<tr><td data-label="Талбар"><code>data.<wbr>disclosure.<wbr>latest_disclosure_date</code><small>string | null</small></td> <td data-label="Утга">Сүүлийн мэдээллийн огноо.</td></tr>
-<tr><td data-label="Талбар"><code>data.<wbr>disclosure.<wbr>recent_row_count</code><small>integer</small></td> <td data-label="Утга"><code>recent_days</code> хугацаанд гаргасан мэдээллийн тоо.</td></tr></tbody></table></div>
+<tr><td data-label="Талбар"><code>data.<wbr>disclosure.<wbr>latest_disclosure_date</code><small>string | null</small></td> <td data-label="Утга">Сүүлийн мэдэгдлийн огноо.</td></tr>
+<tr><td data-label="Талбар"><code>data.<wbr>disclosure.<wbr>recent_row_count</code><small>integer</small></td> <td data-label="Утга"><code>recent_days</code> хугацаанд гаргасан мэдэгдлийн тоо.</td></tr></tbody></table></div>
  <h2>Алдаа</h2>
  <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">HTTP</th><th scope="col">Алдаа</th></tr></thead><tbody><tr><td data-label="HTTP">401</td> <td data-label="Алдаа"><a href="/docs/errors/#api_key_required"><code>api_key_required</code></a>, <a href="/docs/errors/#credential_invalid"><code>credential_invalid</code></a></td></tr>
 <tr><td data-label="HTTP">403</td> <td data-label="Алдаа"><a href="/docs/errors/#scope_missing"><code>scope_missing</code></a>, <a href="/docs/errors/#outside_open_access"><code>outside_open_access</code></a></td></tr>

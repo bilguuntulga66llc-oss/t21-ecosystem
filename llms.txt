@@ -46,7 +46,7 @@ The site is in Mongolian (https://t21.one/) and in English (https://t21.one/en/)
 - [Access](https://t21.one/en/docs/access/): API keys, scopes, plans, and rate limits.
 - [Error codes](https://t21.one/en/docs/errors/): Cause and fix of every error code.
 - [Өгөгдлийг файлаар татах](https://t21.one/docs/guides/dataset-files/) · [Download dataset files](https://t21.one/en/docs/guides/dataset-files/): 19+ datasets, 1,000,000+ rows in Parquet and CSV for quantitative research, backtesting, and machine learning. Daily prices start in 1999. Financial statements since 2011. Total returns include dividends. Daily valuations use only statements published before the trading day.
-- [Point-in-time](https://t21.one/en/docs/concepts/point-in-time/): The data as it was known on a given date.
+- [Point-in-time](https://t21.one/en/docs/concepts/point-in-time/): Data as of a given date.
 - [Data provenance](https://t21.one/en/docs/concepts/provenance/): Source URL and SHA-256 hash for a financial statement, and retrieval times.
 - [Data quality](https://t21.one/en/docs/concepts/data-quality/): The status of each price row, and the reasons for missing values.
 - [Data integrity](https://t21.one/en/docs/concepts/data-integrity/): SHA-256, correction history, transparency log, and statement reconciliation.

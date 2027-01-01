@@ -10,17 +10,17 @@
   <article class="docs-article"><nav class="docs-breadcrumb" aria-label="Байршил"><a href="/docs/">Баримт бичиг</a> <span aria-hidden="true">/</span> Ойлголт <span aria-hidden="true">/</span> <span aria-current="page">Өгөгдлийн бүрэн бүтэн байдал</span></nav><div class="docs-title"><h1>Өгөгдлийн бүрэн бүтэн байдал</h1></div>
   <h2>Шалгалт</h2>
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Шалгалт</th><th scope="col">Тайлбар</th></tr></thead><tbody>
-<tr><td data-label="Шалгалт">SHA-256</td><td data-label="Тайлбар">Агуулга бүрийг SHA-256 хэштэй хамт хадгална.</td></tr>
-<tr><td data-label="Шалгалт">Засварын түүх</td><td data-label="Тайлбар">Анхны болон зассан утгыг хамт хадгална.</td></tr>
-<tr><td data-label="Шалгалт">Transparency log</td><td data-label="Тайлбар">Өгөгдлийг Merkle модонд бүртгэнэ.</td></tr>
+<tr><td data-label="Шалгалт">SHA-256</td><td data-label="Тайлбар">Агуулга бүрийн хэш.</td></tr>
+<tr><td data-label="Шалгалт">Засварын түүх</td><td data-label="Тайлбар">Эх сурвалжийн анх нийтэлсэн болон зассан утга.</td></tr>
+<tr><td data-label="Шалгалт">Transparency log</td><td data-label="Тайлбар">Merkle мод (RFC 9162).</td></tr>
 </tbody></table></div>
 <h2>Transparency <span class="whole">log-ийг</span> шалгах</h2>
 <ol class="doc-links">
-<li><a href="/docs/api/log-head/"><code>GET /v1/transparency-log/head</code></a> логийн <code>tree_size</code>, <code>root_hash</code>-ийг буцаана. Хоёр утгыг дараагийн шалгалтад ашиглахаар хадгална.</li>
+<li><a href="/docs/api/log-head/"><code>GET /v1/transparency-log/head</code></a> логийн <code>tree_size</code>, <code>root_hash</code>-ийг буцаана. Хоёр утгыг дараагийн шалгалтад ашиглана.</li>
 <li><a href="/docs/api/consistency-proof/"><code>GET /v1/transparency-log/proofs/consistency</code></a> хуучин лог шинэ логт өөрчлөлтгүй багтсаныг батлах нотолгоог буцаана. Параметр: <code>first</code> нь хуучин, <code>second</code> нь шинэ логийн <code>tree_size</code>.</li>
 <li><a href="/docs/api/inclusion-proof/"><code>GET /v1/transparency-log/proofs/inclusion</code></a> өгөгдөл логт бүртгэгдсэнийг батлах нотолгоог буцаана. Параметр: өгөгдлийн <code>index</code>, логийн <code>tree_size</code>.</li>
 </ol>
-<p>Нотолгоог RFC <span class="whole">9162-ын</span> дагуу гаргана. API түлхүүр шаардахгүй.</p>
+<p>API түлхүүр шаардахгүй.</p>
 <h2>Тайлангийн тулгалт</h2>
 <p><a href="/docs/api/statement-reconciliation/"><code>GET /v1/companies/{symbol}/statement-reconciliation</code></a> санхүүгийн тайлан, улирлын хураангуйн аль алинд нь байгаа үзүүлэлт бүрийн хоёр дүн, зөрүүг буцаана.</p>
 <p><code>GET /v1/statement-reconciliation</code> ижил үеийн тайлан, улирлын хураангуйтай компани бүрийн тохирсон, зөрсөн дүнгийн тоо, зөрүүг буцаана.</p>

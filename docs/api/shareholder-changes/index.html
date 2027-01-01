@@ -19,7 +19,7 @@
 <tr><td data-label="Нэр"><code>include_history</code><small>query · сонголттой</small></td> <td data-label="Төрөл">boolean</td> <td data-label="Утга">Огноотой түүхийг оруулах эсэх. Анхдагч утга <code>true</code>.</td></tr>
 <tr><td data-label="Нэр"><code>include_movement</code><small>query · сонголттой</small></td> <td data-label="Төрөл">boolean</td> <td data-label="Утга">Өөрчлөлтийн жагсаалтыг оруулах эсэх. Анхдагч утга <code>true</code>.</td></tr>
 <tr><td data-label="Нэр"><code>include_additional</code><small>query · сонголттой</small></td> <td data-label="Төрөл">boolean</td> <td data-label="Утга">Нэмэлт жагсаалтыг оруулах эсэх. Анхдагч утга <code>true</code>.</td></tr>
-<tr><td data-label="Нэр"><code>observed_by</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">ISO 8601 огноо эсвэл цаг. Тухайн үед мэдэгдэж байсан өгөгдлийг буцаана. Огноог UTC өдрийн төгсгөлөөр тооцно. Заагаагүй бол сүүлийн өгөгдлийг авна.</td></tr></tbody></table></div>
+<tr><td data-label="Нэр"><code>observed_by</code><small>query · сонголттой</small></td> <td data-label="Төрөл">string</td> <td data-label="Утга">Тухайн үеийн байдлаарх өгөгдөл. Огноо эсвэл цаг, ISO 8601. Зөвхөн огноо заасан бол өдрийн төгсгөл, UTC. Заагаагүй бол сүүлийн өгөгдлийг буцаана.</td></tr></tbody></table></div>
  <h2 id="response">Хариу</h2>
  <p class="api-abridged">Товчилсон хариу.</p><div class="api-json"><pre class="doc-code" tabindex="0"><code>{
   &quot;data&quot;: {
@@ -141,7 +141,7 @@
 <tr><td data-label="Талбар"><code>data.<wbr>history_observations[].<wbr>shares</code><small>number | null</small></td> <td data-label="Утга">Хувьцааны тоо.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>movement_observations</code><small>array</small></td> <td data-label="Утга">Нийтэлсэн өөрчлөлтүүд.</td></tr>
 <tr><td data-label="Талбар"><code>data.<wbr>additional_observations</code><small>array</small></td> <td data-label="Утга">Нэмэлт жагсаалтын эзэмшигчид.</td></tr>
-<tr><td data-label="Талбар"><code>data.<wbr>snapshots</code><small>array</small></td> <td data-label="Утга">Огноогоор бүлэглэсэн эзэмшил. Зөвхөн одоогийн жагсаалт бүрэн.</td></tr></tbody></table></div>
+<tr><td data-label="Талбар"><code>data.<wbr>snapshots</code><small>array</small></td> <td data-label="Утга">Огноо бүрд шинэчлэгдсэн эзэмшил болон одоогийн жагсаалт.</td></tr></tbody></table></div>
  <h2>Алдаа</h2>
  <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">HTTP</th><th scope="col">Алдаа</th></tr></thead><tbody><tr><td data-label="HTTP">401</td> <td data-label="Алдаа"><a href="/docs/errors/#api_key_required"><code>api_key_required</code></a>, <a href="/docs/errors/#credential_invalid"><code>credential_invalid</code></a></td></tr>
 <tr><td data-label="HTTP">403</td> <td data-label="Алдаа"><a href="/docs/errors/#scope_missing"><code>scope_missing</code></a>, <a href="/docs/errors/#outside_open_access"><code>outside_open_access</code></a></td></tr>

@@ -25,7 +25,7 @@ for row in t21.valuation_history("APU", limit=5).rows:
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Parameter</th><th scope="col">Meaning</th></tr></thead><tbody>
 <tr><td data-label="Parameter"><code>symbol</code></td><td data-label="Meaning">Trading symbol.</td></tr>
 <tr><td data-label="Parameter"><code>date_from</code>, <code>date_to</code></td><td data-label="Meaning">First and last trading days, <code>YYYY-MM-DD</code>.</td></tr>
-<tr><td data-label="Parameter"><code>observed_by</code></td><td data-label="Meaning">Date or time (ISO 8601). Returns the data as it was known then.</td></tr>
+<tr><td data-label="Parameter"><code>observed_by</code></td><td data-label="Meaning">Data as of this time. Date or time, ISO 8601.</td></tr>
 <tr><td data-label="Parameter"><code>limit</code></td><td data-label="Meaning">Rows per page, 1–1,000. Default: 100.</td></tr>
 <tr><td data-label="Parameter"><code>cursor</code></td><td data-label="Meaning"><code>data.next_cursor</code> from the previous response.</td></tr>
 </tbody></table></div>
@@ -36,7 +36,7 @@ for row in t21.valuation_history("APU", limit=5).rows:
 <li><code>measures</code>: <code>pe</code>, <code>pb</code>, and <code>earnings_yield</code> are ratios. <code>eps</code> and <code>book_value_per_share</code> are in tugrik.</li>
 <li><code>earnings_key</code>: the key of the earnings in <code>data.earnings</code>, or <code>null</code> if none were published before that day.</li>
 <li><code>balance_key</code>: the key of the balance sheet in <code>data.balances</code>, or <code>null</code> if none was published before that day.</li>
-<li><code>nulls</code>: the reason for each null field, by name.</li>
+<li><code>nulls</code>: the reason for each null value, by name.</li>
 </ul>
 <h2>Calculation inputs</h2>
 <p><a href="/en/docs/api/valuation-inputs/"><code>GET /v1/securities/{symbol}/valuation-history/inputs</code></a> returns the inputs needed to repeat the calculation. Parameters: <code>date_from</code>, <code>date_to</code>, <code>observed_by</code>.</p>

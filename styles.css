@@ -83,11 +83,17 @@ a[href^="https:"]>span[aria-hidden="true"]::after{width:15px;border-top:1.5px so
 .footer-copy{margin:0;white-space:nowrap}.register-project{margin:18px 0 0}.project-facts{display:flex;flex-wrap:wrap;gap:6px 24px;margin:10px 0 0;font-size:.85rem}.project-facts dt{display:inline;color:var(--muted)}.project-facts dt::after{content:": "}.project-facts dd{display:inline;margin:0}.institution{max-width:760px;padding-bottom:56px}.institution h2{font-size:1.15rem;margin:30px 0 10px}.institution p{margin:0 0 12px}
 
 .institution:has(.plans){max-width:none}.plans{display:grid;gap:16px}.plan{display:flex;flex-direction:column;background:white;border:1px solid var(--line);padding:26px 24px 12px}.plan h2{font-size:1.35rem;margin:0 0 6px}.plan p{color:var(--muted);font-size:.95rem;margin:0 0 20px}.plan ul{list-style:none;margin:22px 0 0;padding:0}.plan li{border-top:1px solid var(--line);padding:12px 0;font-size:.92rem;line-height:1.5}
-@media(min-width:901px){.plans{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:901px){.plans{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1200px){.plans{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(min-width:901px){@supports(grid-template-rows:subgrid){
-.plans:not(:has(li:nth-child(7))){grid-template-rows:repeat(9,auto);row-gap:0}
-.plans:not(:has(li:nth-child(7))) .plan{display:grid;grid-row:1/-1;grid-template-rows:subgrid;grid-template-columns:minmax(0,1fr)}
+.plans:not(:has(li:nth-child(7))){grid-template-rows:repeat(18,auto);row-gap:0}
+.plans:not(:has(li:nth-child(7))) .plan{display:grid;grid-row:1/10;grid-template-rows:subgrid;grid-template-columns:minmax(0,1fr)}
+.plans:not(:has(li:nth-child(7))) .plan:nth-child(n+3){grid-row:10/-1;margin-top:16px}
 .plans:not(:has(li:nth-child(7))) .plan ul{display:grid;grid-row:4/-1;grid-template-rows:subgrid}
+}}
+@media(min-width:1200px){@supports(grid-template-rows:subgrid){
+.plans:not(:has(li:nth-child(7))){grid-template-rows:repeat(9,auto)}
+.plans:not(:has(li:nth-child(7))) .plan:nth-child(n){grid-row:1/-1;margin-top:0}
 }}
 .docs-article .release-note{padding:24px 0;max-width:66ch}
 .release-note+.release-note{border-top:1px solid var(--line)}

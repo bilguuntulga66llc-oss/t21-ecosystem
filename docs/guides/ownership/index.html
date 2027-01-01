@@ -26,7 +26,7 @@ for holder in ownership["entities"]:
 <div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Параметр</th><th scope="col">Утга</th></tr></thead><tbody>
 <tr><td data-label="Параметр"><code>symbol</code></td><td data-label="Утга">Үнэт цаасны код.</td></tr>
 <tr><td data-label="Параметр"><code>top_n</code></td><td data-label="Утга"><code>top_holders</code> жагсаалтад багтах эзэмшигчийн тоо, 1–100. Анхдагч утга 10.</td></tr>
-<tr><td data-label="Параметр"><code>observed_by</code></td><td data-label="Утга">Огноо эсвэл цаг (ISO 8601). Тухайн үед мэдэгдэж байсан өгөгдлийг буцаана. Үүнд <code>ownership:read</code> scope шаардлагатай.</td></tr>
+<tr><td data-label="Параметр"><code>observed_by</code></td><td data-label="Утга">Тухайн үеийн байдлаарх өгөгдөл. Огноо эсвэл цаг, ISO 8601. Үүнд <code>ownership:read</code> scope шаардлагатай.</td></tr>
 </tbody></table></div>
 <h2>Хариу</h2>
 <ul>
@@ -34,9 +34,9 @@ for holder in ownership["entities"]:
 <li><code>data.ownership.top_holders</code>: эзэмшлийн хувиар буурах дарааллаар жагсаасан эзэмшигчид. Open түвшинд <code>[]</code> буцаана.</li>
 <li><code>data.ownership.hhi</code>: жагсаалтын эзэмшигчдээр тооцсон Херфиндаль-Хиршманы индекс, 0–10,000.</li>
 </ul>
-<p>Open түвшинд, мөн эзэмшлийн хувь дутуу эсвэл зөрүүтэй үед төвлөрлийн үзүүлэлт <code>null</code> байна. Зөвхөн төвлөрлийн үзүүлэлт авах хүсэлт: <a href="/docs/api/ownership-concentration/"><code>GET /v1/companies/{symbol}/ownership-concentration</code></a>, <code>analytics:read</code> scope.</p>
+<p>Төвлөрлийн үзүүлэлт: <a href="/docs/api/ownership-concentration/"><code>GET /v1/companies/{symbol}/ownership-concentration</code></a>, <code>analytics:read</code> scope.</p>
 <h2>Түүх</h2>
-<p><a href="/docs/api/shareholder-history/"><code>GET /v1/companies/{symbol}/shareholders/history</code></a> эзэмшлийн түүхийг огноогоор буцаана. Огноо бүрд зөвхөн тухайн өдөр эзэмшил нь шинэчлэгдсэн эзэмшигчид багтана. <code>as_of</code> заасан бол <code>data.holders_as_of</code> нэр нь тодорхой эзэмшигч бүрийн тухайн өдөр хүртэлх хамгийн сүүлийн эзэмшлийг буцаана.</p>
+<p><a href="/docs/api/shareholder-history/"><code>GET /v1/companies/{symbol}/shareholders/history</code></a> эзэмшлийн түүхийг огноогоор буцаана. Огноо бүрд тухайн өдөр шинэчлэгдсэн эзэмшил багтана. <code>as_of</code> заасан бол <code>data.holders_as_of</code> тухайн өдрийн байдлаарх эзэмшлийг буцаана.</p>
 <p><a href="/docs/api/shareholder-changes/"><code>GET /v1/companies/{symbol}/shareholders/changes</code></a> одоогийн жагсаалт, түүх, өөрчлөлтийг хамт буцаана. Хоёр хүсэлтэд <code>ownership:read</code> scope шаардлагатай.</p></article>
 </div></main>
   <footer class="bottom"><div class="wrap foot"><div class="signature"><a class="brand" href="/" aria-label="T21 нүүр"><span class="brand-symbol">T21</span></a><small>© T21</small></div>

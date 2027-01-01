@@ -16,8 +16,8 @@
  <pre class="doc-code" tabindex="0"><code>curl &quot;https://api.t21.one/v1/companies/APU/shareholders&quot; \
   -H &quot;Authorization: Bearer $T21_API_KEY&quot;</code></pre>
  <h2>Parameters</h2><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Name"><code>symbol</code><small>path · required</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Trading symbol. URL-encode bond symbols.</td></tr>
-<tr><td data-label="Name"><code>top_n</code><small>query · optional</small></td> <td data-label="Type">integer · 1–100</td> <td data-label="Meaning">Maximum rows in <code>top_holders</code>. Leaves <code>entities</code> and concentration measures unchanged. Default <code>10</code>.</td></tr>
-<tr><td data-label="Name"><code>observed_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">ISO 8601 date or timestamp. Returns data known by that instant or the end of that UTC day. Omit for the latest data. <small>Scope · <code>ownership:read</code></small></td></tr></tbody></table></div>
+<tr><td data-label="Name"><code>top_n</code><small>query · optional</small></td> <td data-label="Type">integer · 1–100</td> <td data-label="Meaning">Maximum rows in <code>top_holders</code>. Default <code>10</code>.</td></tr>
+<tr><td data-label="Name"><code>observed_by</code><small>query · optional</small></td> <td data-label="Type">string</td> <td data-label="Meaning">Data as of this time. Date or time, ISO 8601. A date alone means the end of that day, UTC. Omit for the latest data. <small>Scope · <code>ownership:read</code></small></td></tr></tbody></table></div>
  <h2 id="response">Response</h2>
  <p class="api-abridged">Abridged.</p><div class="api-json"><pre class="doc-code" tabindex="0"><code>{
   &quot;data&quot;: {
@@ -71,10 +71,10 @@
   &quot;endpoint&quot;: &quot;/v1/companies/{symbol}/shareholders&quot;,
   &quot;params&quot;: { &quot;symbol&quot;: &quot;APU&quot;, &quot;top_n&quot;: 10, &quot;observed_by&quot;: null },
   &quot;access&quot;: { &quot;tier&quot;: &quot;full&quot; }
-}</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Field"><code>data.<wbr>ownership.<wbr>entities</code><small>array</small></td> <td data-label="Meaning">Holdings returned regardless of <code>top_n</code>.</td></tr>
+}</code></pre></div><div class="table-scroll" tabindex="0"><table class="doc-table"><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-label="Field"><code>data.<wbr>ownership.<wbr>entities</code><small>array</small></td> <td data-label="Meaning">Shareholders.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>ownership.<wbr>entities[].<wbr>percent</code><small>number | null</small></td> <td data-label="Meaning">Percentage held.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>ownership.<wbr>entities[].<wbr>shares</code><small>number | null</small></td> <td data-label="Meaning">Shares held.</td></tr>
-<tr><td data-label="Field"><code>data.<wbr>ownership.<wbr>entities[].<wbr>numeric_conflict</code><small>boolean</small></td> <td data-label="Meaning">Whether the same name has conflicting figures.</td></tr>
+<tr><td data-label="Field"><code>data.<wbr>ownership.<wbr>entities[].<wbr>numeric_conflict</code><small>boolean</small></td> <td data-label="Meaning">Whether the holder has conflicting figures.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>ownership.<wbr>top_holders</code><small>array</small></td> <td data-label="Meaning">Ranked holdings. Empty on Open.</td></tr>
 <tr><td data-label="Field"><code>data.<wbr>ownership.<wbr>hhi</code><small>number | null</small></td> <td data-label="Meaning">Concentration index. Concentration measures are <code>null</code> on Open.</td></tr></tbody></table></div>
  <h2>Errors</h2>
